@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.2.20/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 8234232,
-      "sha256": "4e01cd3819d28a4ed0a37decd0910ef173053e6ac1db4baf36d85c875feae433",
+      "file": "releases/0.2.21/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 8234105,
+      "sha256": "0e3e990d4982ae3494f66b29a3b2f996deb5fc9d94a01eccdc73c7c0985ab347",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,29 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.2.20/AriaMCP-Setup.exe",
-      "sizeBytes": 7966524,
-      "sha256": "a98b0b5b0b4a2db649c6125cb864fc8cd453ec6a8495dfc0a32d3483a9234f34"
+      "file": "releases/0.2.21/AriaMCP-Setup.exe",
+      "sizeBytes": 7967247,
+      "sha256": "6a997128dfbd3f7331c5d64d240011e2b21679946042493f88688ad773716a67"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.2.20/AriaMCP-Portable.zip",
-      "sizeBytes": 7912169,
-      "sha256": "0bac99e6ae0b59f947bfef1d30006dccec270e0dfeef8dbef916adde31eea772"
+      "file": "releases/0.2.21/AriaMCP-Portable.zip",
+      "sizeBytes": 7912188,
+      "sha256": "a1910877632ec205f2d37509cb70f8fd2ca844324b50a09065d9c9af29794c07"
     }
   ],
   "channel": "stable",
   "notes": [
     {
-      "title": "Up-to-date-message"
+      "title": "Dummy-release-to-test-the-update-notification"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-03T20:58:09Z",
-  "releaseSequence": 2,
+  "publishedAt": "2026-12-03T21:07:35Z",
+  "releaseSequence": 3,
   "released": "2026-12-03",
   "schemaVersion": 1,
-  "version": "0.2.20"
+  "version": "0.2.21"
 }
