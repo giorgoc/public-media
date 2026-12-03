@@ -1,0 +1,42 @@
+{
+  "artifacts": [
+    {
+      "type": "update",
+      "platform": "windows",
+      "architecture": "amd64",
+      "file": "releases/0.2.19/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 8216272,
+      "sha256": "427010f336f8f6f19c790cad9c4c9d994c935b169bac6197cc43fdcc72690bff",
+      "encrypted": true,
+      "encryptionAlgorithm": "AES-256-GCM"
+    },
+    {
+      "type": "installer",
+      "platform": "windows",
+      "architecture": "amd64",
+      "file": "releases/0.2.19/AriaMCP-Setup.exe",
+      "sizeBytes": 8008011,
+      "sha256": "90871af41f5ef28064d67a7c7868afa18dcf082724eba52dca7f9876ae4d1e44"
+    },
+    {
+      "type": "portable",
+      "platform": "windows",
+      "architecture": "amd64",
+      "file": "releases/0.2.19/AriaMCP-Portable.zip",
+      "sizeBytes": 7911520,
+      "sha256": "a56710e2fdb21dba488bfda5ffbdccea1badcf43f942de8e94d69c1e1bd5222c"
+    }
+  ],
+  "channel": "stable",
+  "notes": [
+    {
+      "title": "First-installer-release"
+    }
+  ],
+  "product": "AriaMCP",
+  "publishedAt": "2026-12-03T20:33:33Z",
+  "releaseSequence": 1,
+  "released": "2026-12-03",
+  "schemaVersion": 1,
+  "version": "0.2.19"
+}
