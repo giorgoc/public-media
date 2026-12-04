@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.1/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 8292825,
-      "sha256": "683dcc3f3d166236d16929e758c0642c917cce31fd11cb9f0ee2697e0414bcb1",
+      "file": "releases/0.3.2/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 8281946,
+      "sha256": "c280bb28b05953af7f509d92d9409f71cb82e00546dddeae77f1d80f306ab785",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,29 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.1/AriaMCP-Setup.exe",
-      "sizeBytes": 8024653,
-      "sha256": "9c816236284be47832949d2aaf443d2669bc47ba338dc5d33f957eb9360e6a23"
+      "file": "releases/0.3.2/AriaMCP-Setup.exe",
+      "sizeBytes": 8025046,
+      "sha256": "9356cb26779bda8a32b2ef8e11d5abe3e43a0f8b41b81a349ab5bc5904ce2580"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.1/AriaMCP-Portable.zip",
-      "sizeBytes": 7805590,
-      "sha256": "555cea92ea1e658cddf2c1986cc6f6d89e47d4902a3f6f30c3571223a2f85949"
+      "file": "releases/0.3.2/AriaMCP-Portable.zip",
+      "sizeBytes": 7806827,
+      "sha256": "4cbe0db72438d19cc5edbfec8e16d704b095219e2cc49d480b80cdac891a7717"
     }
   ],
   "channel": "stable",
   "notes": [
     {
-      "title": "Default-roles-and-toolkit-version-format"
+      "title": "Marketplace-opens-by-itself"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-04T16:17:29Z",
-  "releaseSequence": 9,
+  "publishedAt": "2026-12-04T21:32:57Z",
+  "releaseSequence": 10,
   "released": "2026-12-04",
   "schemaVersion": 1,
-  "version": "0.3.1"
+  "version": "0.3.2"
 }
