@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.2.24/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 8242295,
-      "sha256": "526c8346678e8ed2b23305e011dd6da4ce8241c4a4fe719286d655f54f286395",
+      "file": "releases/0.2.25/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 8249627,
+      "sha256": "83b23c59864778dc27ea770a8b5fe5b32d5cf089f007943aad77ccc71371b5fc",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,29 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.2.24/AriaMCP-Setup.exe",
-      "sizeBytes": 7986392,
-      "sha256": "9fd65016454f7fe0565e468c8e15344221a456282013331b49a16b589092b4e9"
+      "file": "releases/0.2.25/AriaMCP-Setup.exe",
+      "sizeBytes": 7986997,
+      "sha256": "b3fb23fade3b2996f91361c1cc863aae2ec0c268fdfaede305b3fcc89ac76bd9"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.2.24/AriaMCP-Portable.zip",
-      "sizeBytes": 7751502,
-      "sha256": "58ef572edf226244afdc88ca87f7a5b87f9f713983c9d71c715d3acb9d01e5c4"
+      "file": "releases/0.2.25/AriaMCP-Portable.zip",
+      "sizeBytes": 7751527,
+      "sha256": "0625e04628ff1e595282892f856ea32caa8cea273a5d665e1a79803ee3ad6945"
     }
   ],
   "channel": "stable",
   "notes": [
     {
-      "title": "Tool-access-requests-role-menu-5min-check"
+      "title": "About-health-toolkit-version"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-04T07:17:16Z",
-  "releaseSequence": 6,
+  "publishedAt": "2026-12-04T07:41:20Z",
+  "releaseSequence": 7,
   "released": "2026-12-04",
   "schemaVersion": 1,
-  "version": "0.2.24"
+  "version": "0.2.25"
 }
