@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 1,
-  "generatedAt": "2026-12-05T20:02:12Z",
+  "sequence": 2,
+  "generatedAt": "2026-12-05T22:03:09Z",
   "apps": [
     {
       "id": "disk-space",
@@ -34,7 +34,19 @@
         "needsConnection": false,
         "needsAccessPaths": false
       },
-      "license": "MIT"
+      "license": "MIT",
+      "toolList": [
+        {
+          "name": "list_drives",
+          "title": "List drives",
+          "description": "Lists the local drives with their size and free space, in bytes. Use it to see which drives exist. It reads capacity only; it never lists or opens files."
+        },
+        {
+          "name": "get_free_space",
+          "title": "Free disk space",
+          "description": "Returns the total, used and free space of one local drive, in bytes and as a percentage. Use it to check whether a drive is running out of room. It reads capacity only."
+        }
+      ]
     },
     {
       "id": "server-tools",
@@ -67,7 +79,14 @@
         "needsConnection": false,
         "needsAccessPaths": false
       },
-      "license": "MIT"
+      "license": "MIT",
+      "toolList": [
+        {
+          "name": "ping_host",
+          "title": "Ping a host",
+          "description": "Pings a host name or IP address from this computer a few times and reports whether it answers and how long it takes, in milliseconds. It only sends ping requests."
+        }
+      ]
     },
     {
       "id": "system-health",
@@ -100,7 +119,29 @@
         "needsConnection": false,
         "needsAccessPaths": false
       },
-      "license": "MIT"
+      "license": "MIT",
+      "toolList": [
+        {
+          "name": "get_uptime",
+          "title": "Uptime",
+          "description": "Returns when the computer was last started and for how long it has been running. It only reads."
+        },
+        {
+          "name": "get_memory_usage",
+          "title": "Memory usage",
+          "description": "Returns the total, free and used physical memory of the computer, in megabytes, and the percentage in use. It only reads."
+        },
+        {
+          "name": "get_top_processes",
+          "title": "Busiest processes",
+          "description": "Lists the processes that use the most memory, largest first. Use it to see what is using the computer. It only reads and never stops a process."
+        },
+        {
+          "name": "get_recent_errors",
+          "title": "Recent system errors",
+          "description": "Lists the most recent errors, and optionally warnings, from the Windows System event log, newest first, at most 20. It only reads the log."
+        }
+      ]
     }
   ]
 }
