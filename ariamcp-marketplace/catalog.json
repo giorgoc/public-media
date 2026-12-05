@@ -1,0 +1,106 @@
+{
+  "schema": 1,
+  "sequence": 1,
+  "generatedAt": "2026-12-05T20:02:12Z",
+  "apps": [
+    {
+      "id": "disk-space",
+      "name": "Disk Space",
+      "description": "Read-only tools that report the drives of this computer and how much room is left on each.",
+      "version": "1.0.0",
+      "publisher": "AriaMCP",
+      "file": "packages/disk-space/1.0.0/disk-space-1.0.0.zip",
+      "size": 2486,
+      "sha256": "615e09127aa27c85a900233b7594252ad859bd4a19d975c680738d47e2f23575",
+      "icon": {
+        "type": "fontawesome",
+        "family": "classic",
+        "style": "solid",
+        "name": "hard-drive"
+      },
+      "tags": [
+        "disk",
+        "storage",
+        "windows"
+      ],
+      "tools": 2,
+      "discoveryTools": 1,
+      "types": [
+        "discovery",
+        "powershell"
+      ],
+      "risk": {
+        "changesSystem": false,
+        "needsConnection": false,
+        "needsAccessPaths": false
+      },
+      "license": "MIT"
+    },
+    {
+      "id": "server-tools",
+      "name": "Server Tools",
+      "description": "Read-only network checks from this computer, starting with ping.",
+      "version": "1.0.0",
+      "publisher": "AriaMCP",
+      "file": "packages/server-tools/1.0.0/server-tools-1.0.0.zip",
+      "size": 2416,
+      "sha256": "8e3d0fce163e0abef06e550bfe70ca6f805d62283c59876367642155ddf61078",
+      "icon": {
+        "type": "fontawesome",
+        "family": "classic",
+        "style": "solid",
+        "name": "server"
+      },
+      "tags": [
+        "network",
+        "ping",
+        "server"
+      ],
+      "tools": 1,
+      "discoveryTools": 1,
+      "types": [
+        "discovery",
+        "powershell"
+      ],
+      "risk": {
+        "changesSystem": false,
+        "needsConnection": false,
+        "needsAccessPaths": false
+      },
+      "license": "MIT"
+    },
+    {
+      "id": "system-health",
+      "name": "System Health",
+      "description": "Read-only tools that show uptime, memory use, the busiest processes and recent system errors.",
+      "version": "1.0.0",
+      "publisher": "AriaMCP",
+      "file": "packages/system-health/1.0.0/system-health-1.0.0.zip",
+      "size": 3121,
+      "sha256": "642dc011789ab985103430127f6e6f0665d548eeea49d288f9ce17fd0eadd13b",
+      "icon": {
+        "type": "fontawesome",
+        "family": "classic",
+        "style": "solid",
+        "name": "heart-pulse"
+      },
+      "tags": [
+        "health",
+        "monitoring",
+        "windows"
+      ],
+      "tools": 4,
+      "discoveryTools": 1,
+      "types": [
+        "discovery",
+        "powershell"
+      ],
+      "risk": {
+        "changesSystem": false,
+        "needsConnection": false,
+        "needsAccessPaths": false
+      },
+      "license": "MIT"
+    }
+  ]
+}
