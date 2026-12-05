@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.8/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 9022878,
-      "sha256": "58076c7fe362785a5bfad09830e94e44fcaa8ebbf50f05d748cf384f4c426aac",
+      "file": "releases/0.3.9/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 9014589,
+      "sha256": "1ba7ee79ff1abfe3c14f930e7b32657005fe05d2e074bdf81bba03ab776dd720",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,29 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.8/AriaMCP-Setup.exe",
-      "sizeBytes": 8505920,
-      "sha256": "b9404d738b326f3e4caaad2876955fd2d24811fb368b57a8eda534c36f780622"
+      "file": "releases/0.3.9/AriaMCP-Setup.exe",
+      "sizeBytes": 8504864,
+      "sha256": "e231c5e44a1cb9ebddcf21b7389714ea61245535b060f6a8a4b3915019a37d4d"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.8/AriaMCP-Portable.zip",
-      "sizeBytes": 8685550,
-      "sha256": "a106db714c6c4186358ce4183f5fbf2dc4c3b8d953db8baf550a92a6814856f7"
+      "file": "releases/0.3.9/AriaMCP-Portable.zip",
+      "sizeBytes": 8686877,
+      "sha256": "954b52eb1c44d4370632539774cf939a43478874e994087a2f97c79e9deeec70"
     }
   ],
   "channel": "stable",
   "notes": [
     {
-      "title": "Marketplace: catalog of signed app packages (Disk Space, System Health, Server Tools), Download, Install, Update, Import"
+      "title": "Edit Tool: Documentation first, PowerShell laid out while typing; Edit App: Basic Details, Tags, Test; the AriaMCP wave glyph as the default icon"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-05T20:01:25Z",
-  "releaseSequence": 16,
+  "publishedAt": "2026-12-05T21:13:00Z",
+  "releaseSequence": 17,
   "released": "2026-12-05",
   "schemaVersion": 1,
-  "version": "0.3.8"
+  "version": "0.3.9"
 }
