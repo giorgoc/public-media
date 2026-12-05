@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.5/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 8287176,
-      "sha256": "93f6eb35176eb8f0e02ea7212fed1db4cf128e15c25b5035a053ea907b3901c0",
+      "file": "releases/0.3.6/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 8355238,
+      "sha256": "6f12048f37d0e367ef1889beb2e21450e000c2dc76b40d9ccfe035a7b71c3cf6",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,29 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.5/AriaMCP-Setup.exe",
-      "sizeBytes": 7982384,
-      "sha256": "d4a7e37dbf65db1b8f98defacd47f6957615c37b7ea7ca04e562c257e2d0e1a2"
+      "file": "releases/0.3.6/AriaMCP-Setup.exe",
+      "sizeBytes": 8034852,
+      "sha256": "ac585aa43ec9604d9df06868aff3a2340abd007efb6abf1179df68990e68dd36"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.5/AriaMCP-Portable.zip",
-      "sizeBytes": 7801352,
-      "sha256": "3019b0245fcbbbb5574e5a968553880bd3dbd245f1cec4d0a61c4395eaecc65f"
+      "file": "releases/0.3.6/AriaMCP-Portable.zip",
+      "sizeBytes": 7872602,
+      "sha256": "7639494baa8f1794a48dfad1d3d814fac718a0a2ade8068fda33d237bf26f342"
     }
   ],
   "channel": "stable",
   "notes": [
     {
-      "title": "MCP client types (ChatGPT, Hermes Agent), Environment with Parameters and Connections subtabs"
+      "title": "App icons: App Icon selector (Font Awesome and custom PNG) for applications"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-05T07:23:42Z",
-  "releaseSequence": 13,
+  "publishedAt": "2026-12-05T07:48:28Z",
+  "releaseSequence": 14,
   "released": "2026-12-05",
   "schemaVersion": 1,
-  "version": "0.3.5"
+  "version": "0.3.6"
 }
