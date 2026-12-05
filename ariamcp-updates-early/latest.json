@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.9/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 9014589,
-      "sha256": "1ba7ee79ff1abfe3c14f930e7b32657005fe05d2e074bdf81bba03ab776dd720",
+      "file": "releases/0.3.10/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 9033856,
+      "sha256": "f425299eefc2b3ba9f877b01d109247eed1c260d4e25edef05bdddf1ee5be436",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,29 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.9/AriaMCP-Setup.exe",
-      "sizeBytes": 8504864,
-      "sha256": "e231c5e44a1cb9ebddcf21b7389714ea61245535b060f6a8a4b3915019a37d4d"
+      "file": "releases/0.3.10/AriaMCP-Setup.exe",
+      "sizeBytes": 8511972,
+      "sha256": "717c185097564bef756a3b8ba6236e9002ab4e6e7b6fdbce4f765dcb06152941"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.9/AriaMCP-Portable.zip",
-      "sizeBytes": 8686877,
-      "sha256": "954b52eb1c44d4370632539774cf939a43478874e994087a2f97c79e9deeec70"
+      "file": "releases/0.3.10/AriaMCP-Portable.zip",
+      "sizeBytes": 8690955,
+      "sha256": "ceb2bfaebf5e8f9927ec05dd8b8a6bb82770b6cbe146a6096c1e86d13cb1fc05"
     }
   ],
   "channel": "stable",
   "notes": [
     {
-      "title": "Edit Tool: Documentation first, PowerShell laid out while typing; Edit App: Basic Details, Tags, Test; the AriaMCP wave glyph as the default icon"
+      "title": "Marketplace: Delete an uninstalled application, tools in the catalog preview, no tree view, Edit in the app drawer"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-05T21:13:00Z",
-  "releaseSequence": 17,
+  "publishedAt": "2026-12-05T22:02:29Z",
+  "releaseSequence": 18,
   "released": "2026-12-05",
   "schemaVersion": 1,
-  "version": "0.3.9"
+  "version": "0.3.10"
 }
