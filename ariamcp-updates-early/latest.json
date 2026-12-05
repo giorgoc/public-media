@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.3/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 8266329,
-      "sha256": "1cf3e341708354c0dad07bc9ff2abb77e436257fb097f27784f93164a7688239",
+      "file": "releases/0.3.4/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 8280294,
+      "sha256": "7a32d4aa89cf7005589d4ec2db2a7f0ab99e146ce8581f25c9926e104b847f32",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,29 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.3/AriaMCP-Setup.exe",
-      "sizeBytes": 8022956,
-      "sha256": "702a0d656001d3e2844ca6d9f65f2ba1014e304d82128ba44d197ee2835e93aa"
+      "file": "releases/0.3.4/AriaMCP-Setup.exe",
+      "sizeBytes": 7981664,
+      "sha256": "2847fafbbc227cefee372f5f191fbf2704ce7496e8e141c4e1154b1c2f7256c8"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.3/AriaMCP-Portable.zip",
-      "sizeBytes": 7806955,
-      "sha256": "209fd97477856270625e2e230e8aa71c644afca027822193cf0ea18f77d938d6"
+      "file": "releases/0.3.4/AriaMCP-Portable.zip",
+      "sizeBytes": 7799391,
+      "sha256": "2a9a1cba6e8047559932ccd3b61d22895f6f1acce0e4a6d943631cbf3c6a635e"
     }
   ],
   "channel": "stable",
   "notes": [
     {
-      "title": "Marketplace-UI-pass"
+      "title": "Drawer from the left, toggles for project Apps and account Roles, Tree View clean-up, Incoming Requests in two cards, new branding"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-04T22:09:04Z",
-  "releaseSequence": 11,
-  "released": "2026-12-04",
+  "publishedAt": "2026-12-05T06:46:14Z",
+  "releaseSequence": 12,
+  "released": "2026-12-05",
   "schemaVersion": 1,
-  "version": "0.3.3"
+  "version": "0.3.4"
 }
