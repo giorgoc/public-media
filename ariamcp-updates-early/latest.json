@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.7/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 8965443,
-      "sha256": "26c0bb2971fab7b169b9ca44ceba11f144f1ea5a605badd1ec218ac5c1589443",
+      "file": "releases/0.3.8/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 9022878,
+      "sha256": "58076c7fe362785a5bfad09830e94e44fcaa8ebbf50f05d748cf384f4c426aac",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,29 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.7/AriaMCP-Setup.exe",
-      "sizeBytes": 8446200,
-      "sha256": "fa3492cd1ca7eaaf64e48cbfda09609364b25e604eff100a02e5479ceb5aa887"
+      "file": "releases/0.3.8/AriaMCP-Setup.exe",
+      "sizeBytes": 8505920,
+      "sha256": "b9404d738b326f3e4caaad2876955fd2d24811fb368b57a8eda534c36f780622"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.7/AriaMCP-Portable.zip",
-      "sizeBytes": 8602871,
-      "sha256": "32f7bef2fcc893b8d10c730780b4c743de4050c855b9d2b33e6b2322f4248c85"
+      "file": "releases/0.3.8/AriaMCP-Portable.zip",
+      "sizeBytes": 8685550,
+      "sha256": "a106db714c6c4186358ce4183f5fbf2dc4c3b8d953db8baf550a92a6814856f7"
     }
   ],
   "channel": "stable",
   "notes": [
     {
-      "title": "Icon Selector: the complete Font Awesome Free library (1992 icons)"
+      "title": "Marketplace: catalog of signed app packages (Disk Space, System Health, Server Tools), Download, Install, Update, Import"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-05T14:12:10Z",
-  "releaseSequence": 15,
+  "publishedAt": "2026-12-05T20:01:25Z",
+  "releaseSequence": 16,
   "released": "2026-12-05",
   "schemaVersion": 1,
-  "version": "0.3.7"
+  "version": "0.3.8"
 }
