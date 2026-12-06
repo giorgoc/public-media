@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.21/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 10346258,
-      "sha256": "b4018b97e62483fd71262570f20ee136723569915df6de8e6d14e661afa74b40",
+      "file": "releases/0.3.22/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 10369232,
+      "sha256": "3fd61060688b90ed972bb84a2a841dc64fcc38851e5ce715e0e738bdd055181a",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,29 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.21/AriaMCP-Setup.exe",
-      "sizeBytes": 9817012,
-      "sha256": "241add4a06418cbca574a822a2f7d332fc089acbe954b37e4746bc9db89210b7"
+      "file": "releases/0.3.22/AriaMCP-Setup.exe",
+      "sizeBytes": 9815595,
+      "sha256": "ba80c1f677ea7adaf8d3c898d3904f1b09df1dab62b0528703471b2a96dc4e99"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.21/AriaMCP-Portable.zip",
-      "sizeBytes": 9818906,
-      "sha256": "6e402eb788f7bf46c01355baf6c5e67437d7e6ef2403eb9d4c6baa7e01d7ca27"
+      "file": "releases/0.3.22/AriaMCP-Portable.zip",
+      "sizeBytes": 9818855,
+      "sha256": "b9f6f91e0228c468ed59b99a6cf2700a57f8daf87b8ac10a5fa35bc00a762583"
     }
   ],
   "channel": "stable",
   "notes": [
     {
-      "title": "Heartbeat from the service now carries the applications; Marketplace: Search button."
+      "title": "Marketplace drawer: Delete on the left, Install on the right."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-06T17:51:58Z",
-  "releaseSequence": 29,
+  "publishedAt": "2026-12-06T17:59:21Z",
+  "releaseSequence": 30,
   "released": "2026-12-06",
   "schemaVersion": 1,
-  "version": "0.3.21"
+  "version": "0.3.22"
 }
