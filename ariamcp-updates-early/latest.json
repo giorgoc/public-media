@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.12/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 9027047,
-      "sha256": "565945cf8309923b5134c71bd870dc601f2fda108ae56c4da418f2f7fcf8d913",
+      "file": "releases/0.3.13/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 9045681,
+      "sha256": "3d617326347d9bcd6d86a0aa779e3c429bb8f3f227158d8cdf0942f278f09620",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,29 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.12/AriaMCP-Setup.exe",
-      "sizeBytes": 8514164,
-      "sha256": "dc587491ec3073deaeac27798440ea1b945d74d151b437c8758b63faae4acce8"
+      "file": "releases/0.3.13/AriaMCP-Setup.exe",
+      "sizeBytes": 8513933,
+      "sha256": "d50d3696ad0cdd4723897e6059a61d449bfc4456564dc9edd6c64bb17b469a11"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.12/AriaMCP-Portable.zip",
-      "sizeBytes": 8503088,
-      "sha256": "566664777c70fb1f725df95c1a1ec82e51b1f749bfd1122e57f7ee59992d96c5"
+      "file": "releases/0.3.13/AriaMCP-Portable.zip",
+      "sizeBytes": 8503871,
+      "sha256": "b5f9df2b5c7b26ca1a12ae91696afa0086a90374ab26933347821ff63915d9ae"
     }
   ],
   "channel": "stable",
   "notes": [
     {
-      "title": "Fix: an update no longer fails with Access is denied when a window is still running from the previous program file"
+      "title": "The splash is shown first: the window is created hidden and appears when the splash is drawn"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-06T08:23:23Z",
-  "releaseSequence": 20,
+  "publishedAt": "2026-12-06T08:51:31Z",
+  "releaseSequence": 21,
   "released": "2026-12-06",
   "schemaVersion": 1,
-  "version": "0.3.12"
+  "version": "0.3.13"
 }
