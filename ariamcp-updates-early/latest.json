@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.19/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 10379259,
-      "sha256": "02f42bc55c14cfdaa4045fc48c30547207375c529c262143dc6402dd5b25f10e",
+      "file": "releases/0.3.20/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 10379581,
+      "sha256": "03138a873939c8aed0d5004ea45ae3551e2e371d319bcf82bcc6628cad1b1258",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,29 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.19/AriaMCP-Setup.exe",
-      "sizeBytes": 9815918,
-      "sha256": "1d16679b24e4569c6ad421df17450658e09f6ec9fc9ddd2bb27b8d23f00ff64e"
+      "file": "releases/0.3.20/AriaMCP-Setup.exe",
+      "sizeBytes": 9817563,
+      "sha256": "2a265bd1b52bdfc75fa3b147d5e377510facdb4e5d2b7303dd9f1436fa82bf96"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.19/AriaMCP-Portable.zip",
-      "sizeBytes": 9818816,
-      "sha256": "6d7b929b92d8782d3409c24ea19e98779aee2f646c7b5bae96cae8daaad11b7e"
+      "file": "releases/0.3.20/AriaMCP-Portable.zip",
+      "sizeBytes": 9818862,
+      "sha256": "d9f198a3ff6830f2e128b82587f8878917152ad81a50aa55e02d7133ed93ab65"
     }
   ],
   "channel": "stable",
   "notes": [
     {
-      "title": "A real splash window: the splash and its loader first, then the window opens when the start work is done."
+      "title": "About checks for updates when opened; a new version shows only Download and install."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-06T12:22:27Z",
-  "releaseSequence": 27,
+  "publishedAt": "2026-12-06T17:42:17Z",
+  "releaseSequence": 28,
   "released": "2026-12-06",
   "schemaVersion": 1,
-  "version": "0.3.19"
+  "version": "0.3.20"
 }
