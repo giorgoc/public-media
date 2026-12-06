@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.10/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 9033856,
-      "sha256": "f425299eefc2b3ba9f877b01d109247eed1c260d4e25edef05bdddf1ee5be436",
+      "file": "releases/0.3.11/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 9033858,
+      "sha256": "b4047054aaaf290457dd22bbb681c89cbdbd2e17bb255c290e406e1e4cbb1f1a",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,29 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.10/AriaMCP-Setup.exe",
-      "sizeBytes": 8511972,
-      "sha256": "717c185097564bef756a3b8ba6236e9002ab4e6e7b6fdbce4f765dcb06152941"
+      "file": "releases/0.3.11/AriaMCP-Setup.exe",
+      "sizeBytes": 8513035,
+      "sha256": "d2dacafa5a97f79c4070f35eb7a11967834ca682d27e532459fb21b589d231a4"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.10/AriaMCP-Portable.zip",
-      "sizeBytes": 8690955,
-      "sha256": "ceb2bfaebf5e8f9927ec05dd8b8a6bb82770b6cbe146a6096c1e86d13cb1fc05"
+      "file": "releases/0.3.11/AriaMCP-Portable.zip",
+      "sizeBytes": 8498273,
+      "sha256": "56b1748191726dd5f8a9923cf93a6e05716c3b0981737742cab36b7f323c9901"
     }
   ],
   "channel": "stable",
   "notes": [
     {
-      "title": "Marketplace: Delete an uninstalled application, tools in the catalog preview, no tree view, Edit in the app drawer"
+      "title": "Tests only: the two Managed Instances regression suites fixed (no product change)"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-05T22:02:29Z",
-  "releaseSequence": 18,
-  "released": "2026-12-05",
+  "publishedAt": "2026-12-06T06:38:34Z",
+  "releaseSequence": 19,
+  "released": "2026-12-06",
   "schemaVersion": 1,
-  "version": "0.3.10"
+  "version": "0.3.11"
 }
