@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.15/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 9064274,
-      "sha256": "e9bff3996572b2e2bdef7ec3f7a5f512e8c62774e621ec67170e5a261042ec4f",
+      "file": "releases/0.3.16/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 9093198,
+      "sha256": "bf9008fbfd8e8fad0704b431962dd7e3cf758ddf2c2b438cf19ac6bf0087b194",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,29 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.15/AriaMCP-Setup.exe",
-      "sizeBytes": 8525399,
-      "sha256": "c807c394677111b19027d065430e3a78983962dbf0ed390c4203d4ea15ac60f2"
+      "file": "releases/0.3.16/AriaMCP-Setup.exe",
+      "sizeBytes": 8524645,
+      "sha256": "5d660f8a2a942a51fb0342cec2da00eddabb12452e73fdd3246408a09e228898"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.15/AriaMCP-Portable.zip",
-      "sizeBytes": 8519685,
-      "sha256": "a3fe561232a9f607e5550f25a9bd74f649f96c2f8ad104b7d219800a36d5c8d5"
+      "file": "releases/0.3.16/AriaMCP-Portable.zip",
+      "sizeBytes": 8516960,
+      "sha256": "121501206b3705b44dc8506f1bbb2518fb9cb7e100eeb7cd77bd738888cbf74e"
     }
   ],
   "channel": "stable",
   "notes": [
     {
-      "title": "Settings \u003e Monitoring: a Heartbeat that sends the version, server name and installed applications to a web address you choose."
+      "title": "Marketplace: one list, always connected, a Manage drawer with filters, Create App menu with Import; no Marketplace settings."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-06T10:42:01Z",
-  "releaseSequence": 23,
+  "publishedAt": "2026-12-06T11:13:22Z",
+  "releaseSequence": 24,
   "released": "2026-12-06",
   "schemaVersion": 1,
-  "version": "0.3.15"
+  "version": "0.3.16"
 }
