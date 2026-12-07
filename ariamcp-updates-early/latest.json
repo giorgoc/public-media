@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.34/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 16905167,
-      "sha256": "37d35da8d940b9f9bbbd43efdb2466a91285dd75f3e16510aae47c40d943a5bd",
+      "file": "releases/0.3.35/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17014040,
+      "sha256": "2c19a38453a3b277cbb54d869f246f2dc607b941eb2dfdf20d221f9496769b1a",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,29 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.34/AriaMCP-Setup.exe",
-      "sizeBytes": 14068201,
-      "sha256": "564421fc426254fbc97a88eafae0e044a5cef8b5b49ec709c70ace8ce60866cf"
+      "file": "releases/0.3.35/AriaMCP-Setup.exe",
+      "sizeBytes": 14092362,
+      "sha256": "be1cbaf965bd4af560575e0c4e6aaaf6d593807c96278164cccf9e2116447853"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.34/AriaMCP-Portable.zip",
-      "sizeBytes": 15987900,
-      "sha256": "0a00ecbaa15b674d653a9fbeb50f23c98e5f4ff8186838fc4567917f0a1c41a4"
+      "file": "releases/0.3.35/AriaMCP-Portable.zip",
+      "sizeBytes": 16049146,
+      "sha256": "66c081e4cae9037a68c50fcdb4246fa63ec266b3aa0e5eb669f872c40ba5f90b"
     }
   ],
   "channel": "stable",
   "notes": [
     {
-      "title": "An agent can now move and re-propose the applications and tools it made, and move a tool into an application it made."
+      "title": "Skills: written instructions that tell an agent how to combine tools. A Skills page, Skills on projects and roles, discover_skills and get_skill for agents, and admin_skills in MCP Admin."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-07T21:19:39Z",
-  "releaseSequence": 42,
+  "publishedAt": "2026-12-07T22:48:24Z",
+  "releaseSequence": 43,
   "released": "2026-12-07",
   "schemaVersion": 1,
-  "version": "0.3.34"
+  "version": "0.3.35"
 }
