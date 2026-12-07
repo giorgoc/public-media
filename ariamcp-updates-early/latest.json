@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.29/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 10418010,
-      "sha256": "38607880895276fdc9f2a142873f33418cbf4b4e9bef6d96cfc7b744a9fd6b1d",
+      "file": "releases/0.3.30/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 16913026,
+      "sha256": "58ef33d9d8fa5f7fd76a83438a146134085ff94a9227847966efc4928f14cca0",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,29 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.29/AriaMCP-Setup.exe",
-      "sizeBytes": 9854702,
-      "sha256": "f280b6557e7239a5955b9d28fcd2cc1b412e7e309ce2f3ad4d41415697c6d13e"
+      "file": "releases/0.3.30/AriaMCP-Setup.exe",
+      "sizeBytes": 14068366,
+      "sha256": "4d399d6e9e9f282a9f39f694a771a0e8d683045878bb47f20313ecfddea04e1d"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.29/AriaMCP-Portable.zip",
-      "sizeBytes": 9870460,
-      "sha256": "7ec798ca63d9a7a21d2ab2262a4ccb592eab5b64671c234f1c261d71d3506cd6"
+      "file": "releases/0.3.30/AriaMCP-Portable.zip",
+      "sizeBytes": 15988833,
+      "sha256": "f3359c0da7e412667bf30aca618e72bbd70363eba46a2041d4ec1659e4f8c98a"
     }
   ],
   "channel": "stable",
   "notes": [
     {
-      "title": "Each Marketplace card now shows a cube and the number of tools under the short description."
+      "title": "The App Icon selector now has the complete Font Awesome Pro library: 4349 icons in 17 styles."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-07T18:21:41Z",
-  "releaseSequence": 37,
+  "publishedAt": "2026-12-07T18:41:44Z",
+  "releaseSequence": 38,
   "released": "2026-12-07",
   "schemaVersion": 1,
-  "version": "0.3.29"
+  "version": "0.3.30"
 }
