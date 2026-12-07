@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.32/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 16921366,
-      "sha256": "1caee870e35abb3730a04034e7d08015f1e358d1fac35f6c96c6f253c1e76e68",
+      "file": "releases/0.3.33/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 16938472,
+      "sha256": "409ca0942d7c6c0eeafea48bbb34761b3a933fb672d7df44a17c3afcc77213bc",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,29 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.32/AriaMCP-Setup.exe",
-      "sizeBytes": 14067254,
-      "sha256": "bf5ae43599b2fb03e08a8c9e1539f87674f3a270d87e3f1f5f627768c6bd7b1d"
+      "file": "releases/0.3.33/AriaMCP-Setup.exe",
+      "sizeBytes": 14067128,
+      "sha256": "27901da22c8e5db394de62dc47104da4c3f4dbb669f1d5dd326375cd3a4eaaa4"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.32/AriaMCP-Portable.zip",
-      "sizeBytes": 15986691,
-      "sha256": "b29747043922918ac7d8943dfb6c1ae4d7f0eef62e0281036faf1acb20324c25"
+      "file": "releases/0.3.33/AriaMCP-Portable.zip",
+      "sizeBytes": 15987238,
+      "sha256": "a39bf65da015ab042de9d84769c45aa57df20f7c13fea4b668a5a8e86a213b62"
     }
   ],
   "channel": "stable",
   "notes": [
     {
-      "title": "submit now finds the parent application by name ignoring case, spaces and the display title."
+      "title": "submit now says why a parent application was not found."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-07T20:22:59Z",
-  "releaseSequence": 40,
+  "publishedAt": "2026-12-07T20:53:44Z",
+  "releaseSequence": 41,
   "released": "2026-12-07",
   "schemaVersion": 1,
-  "version": "0.3.32"
+  "version": "0.3.33"
 }
