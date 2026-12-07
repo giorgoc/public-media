@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.26/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 10420256,
-      "sha256": "0e9ce6303f2060af8bfc3b17cba987978c3a7ea0d4d75a28fa397aa4ddc2ef53",
+      "file": "releases/0.3.27/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 10452096,
+      "sha256": "f1613ff9f16d9c3ca9cae36d635c980d0305c912614df944d0d8551c4bda16e3",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,29 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.26/AriaMCP-Setup.exe",
-      "sizeBytes": 9847659,
-      "sha256": "674ed8feed75255ce67a5d418fd23033303375703904908a2450fe8a4b7cd736"
+      "file": "releases/0.3.27/AriaMCP-Setup.exe",
+      "sizeBytes": 9849420,
+      "sha256": "33ac0343f331a5f14460b3b5de926cbbd83de9359b6557de2398e013a8382c41"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.26/AriaMCP-Portable.zip",
-      "sizeBytes": 9864058,
-      "sha256": "b3a8869c0d5a10aca506e3d3c283766569ccc3b26844b2504b69e95497b4b965"
+      "file": "releases/0.3.27/AriaMCP-Portable.zip",
+      "sizeBytes": 9864678,
+      "sha256": "5648cfaa441200bd5c2b32a235ae1b2038438e3397d4ff7edc6f4b424b9371c1"
     }
   ],
   "channel": "stable",
   "notes": [
     {
-      "title": "Change Requests show the whole script of a tool; a clear message when an update cannot write to Program Files."
+      "title": "The Tree View of the Marketplace is back as Settings \u003e General \u003e Show Tree View (off by default), with an App View / Tree View switch and drag and drop of tools between applications."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-07T13:58:43Z",
-  "releaseSequence": 34,
+  "publishedAt": "2026-12-07T15:51:48Z",
+  "releaseSequence": 35,
   "released": "2026-12-07",
   "schemaVersion": 1,
-  "version": "0.3.26"
+  "version": "0.3.27"
 }
