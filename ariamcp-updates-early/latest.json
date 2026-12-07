@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.25/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 10451403,
-      "sha256": "7ccd7a3492b0d2dd71c6ad1daa792c2cf0ef2bc7517503bd3beb3760a252f991",
+      "file": "releases/0.3.26/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 10420256,
+      "sha256": "0e9ce6303f2060af8bfc3b17cba987978c3a7ea0d4d75a28fa397aa4ddc2ef53",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,29 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.25/AriaMCP-Setup.exe",
-      "sizeBytes": 9848109,
-      "sha256": "a2a77784c9ca791c2e50d2b481c945fbfc423c167e0dbf85aa2eb303262fe403"
+      "file": "releases/0.3.26/AriaMCP-Setup.exe",
+      "sizeBytes": 9847659,
+      "sha256": "674ed8feed75255ce67a5d418fd23033303375703904908a2450fe8a4b7cd736"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.25/AriaMCP-Portable.zip",
-      "sizeBytes": 9864347,
-      "sha256": "ab1695bb793769bbaecc42c65a5132b635a0b0b88351afb505c91c2c0b00cf36"
+      "file": "releases/0.3.26/AriaMCP-Portable.zip",
+      "sizeBytes": 9864058,
+      "sha256": "b3a8869c0d5a10aca506e3d3c283766569ccc3b26844b2504b69e95497b4b965"
     }
   ],
   "channel": "stable",
   "notes": [
     {
-      "title": "MCP Admin can build and edit a complete application through one Change Request (create_app, edit_app)."
+      "title": "Change Requests show the whole script of a tool; a clear message when an update cannot write to Program Files."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-06T21:28:38Z",
-  "releaseSequence": 33,
-  "released": "2026-12-06",
+  "publishedAt": "2026-12-07T13:58:43Z",
+  "releaseSequence": 34,
+  "released": "2026-12-07",
   "schemaVersion": 1,
-  "version": "0.3.25"
+  "version": "0.3.26"
 }
