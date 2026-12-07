@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.28/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 10432658,
-      "sha256": "c81310637c8bd7731725eb2a006172b7bf6d2e7e1de664dd3accb737a94bcd7e",
+      "file": "releases/0.3.29/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 10418010,
+      "sha256": "38607880895276fdc9f2a142873f33418cbf4b4e9bef6d96cfc7b744a9fd6b1d",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,29 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.28/AriaMCP-Setup.exe",
-      "sizeBytes": 9852160,
-      "sha256": "a2321851d981f41555360b06d3fe399ed0584e19f96f9007e3d441e81e500394"
+      "file": "releases/0.3.29/AriaMCP-Setup.exe",
+      "sizeBytes": 9854702,
+      "sha256": "f280b6557e7239a5955b9d28fcd2cc1b412e7e309ce2f3ad4d41415697c6d13e"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.28/AriaMCP-Portable.zip",
-      "sizeBytes": 9870219,
-      "sha256": "b2a5878becf8cc2edc845c9908b9fcd10cb4da9a5f636c603f77a3346f269463"
+      "file": "releases/0.3.29/AriaMCP-Portable.zip",
+      "sizeBytes": 9870460,
+      "sha256": "7ec798ca63d9a7a21d2ab2262a4ccb592eab5b64671c234f1c261d71d3506cd6"
     }
   ],
   "channel": "stable",
   "notes": [
     {
-      "title": "An agent can now propose a new tool under an application (submit parent). Moving a tool in the Tree View into an application that widens access now asks for confirmation instead of failing."
+      "title": "Each Marketplace card now shows a cube and the number of tools under the short description."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-07T18:03:24Z",
-  "releaseSequence": 36,
+  "publishedAt": "2026-12-07T18:21:41Z",
+  "releaseSequence": 37,
   "released": "2026-12-07",
   "schemaVersion": 1,
-  "version": "0.3.28"
+  "version": "0.3.29"
 }
