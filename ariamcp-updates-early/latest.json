@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.27/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 10452096,
-      "sha256": "f1613ff9f16d9c3ca9cae36d635c980d0305c912614df944d0d8551c4bda16e3",
+      "file": "releases/0.3.28/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 10432658,
+      "sha256": "c81310637c8bd7731725eb2a006172b7bf6d2e7e1de664dd3accb737a94bcd7e",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,29 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.27/AriaMCP-Setup.exe",
-      "sizeBytes": 9849420,
-      "sha256": "33ac0343f331a5f14460b3b5de926cbbd83de9359b6557de2398e013a8382c41"
+      "file": "releases/0.3.28/AriaMCP-Setup.exe",
+      "sizeBytes": 9852160,
+      "sha256": "a2321851d981f41555360b06d3fe399ed0584e19f96f9007e3d441e81e500394"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.27/AriaMCP-Portable.zip",
-      "sizeBytes": 9864678,
-      "sha256": "5648cfaa441200bd5c2b32a235ae1b2038438e3397d4ff7edc6f4b424b9371c1"
+      "file": "releases/0.3.28/AriaMCP-Portable.zip",
+      "sizeBytes": 9870219,
+      "sha256": "b2a5878becf8cc2edc845c9908b9fcd10cb4da9a5f636c603f77a3346f269463"
     }
   ],
   "channel": "stable",
   "notes": [
     {
-      "title": "The Tree View of the Marketplace is back as Settings \u003e General \u003e Show Tree View (off by default), with an App View / Tree View switch and drag and drop of tools between applications."
+      "title": "An agent can now propose a new tool under an application (submit parent). Moving a tool in the Tree View into an application that widens access now asks for confirmation instead of failing."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-07T15:51:48Z",
-  "releaseSequence": 35,
+  "publishedAt": "2026-12-07T18:03:24Z",
+  "releaseSequence": 36,
   "released": "2026-12-07",
   "schemaVersion": 1,
-  "version": "0.3.27"
+  "version": "0.3.28"
 }
