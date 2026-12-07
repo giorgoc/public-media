@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.31/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 16944189,
-      "sha256": "8707d47b12294e5a8c2a26490f6262cda91e2085878c6bac169e7a47b626242b",
+      "file": "releases/0.3.32/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 16921366,
+      "sha256": "1caee870e35abb3730a04034e7d08015f1e358d1fac35f6c96c6f253c1e76e68",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,29 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.31/AriaMCP-Setup.exe",
-      "sizeBytes": 14066607,
-      "sha256": "44db4f32c7dd0e53df0c2e6f1a80b541a8ffaea6bdc06ba6d5c3a5e507b92096"
+      "file": "releases/0.3.32/AriaMCP-Setup.exe",
+      "sizeBytes": 14067254,
+      "sha256": "bf5ae43599b2fb03e08a8c9e1539f87674f3a270d87e3f1f5f627768c6bd7b1d"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.31/AriaMCP-Portable.zip",
-      "sizeBytes": 15985897,
-      "sha256": "d247a974830f91e20576a70e140fd0002d315e0324e712f21e4eb9b16a9e981c"
+      "file": "releases/0.3.32/AriaMCP-Portable.zip",
+      "sizeBytes": 15986691,
+      "sha256": "b29747043922918ac7d8943dfb6c1ae4d7f0eef62e0281036faf1acb20324c25"
     }
   ],
   "channel": "stable",
   "notes": [
     {
-      "title": "Every tool can now have an icon and a short description: in the Edit Tool dialog, in proposals and their review, in versions and export, and in the Marketplace and Tree View."
+      "title": "submit now finds the parent application by name ignoring case, spaces and the display title."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-07T19:25:10Z",
-  "releaseSequence": 39,
+  "publishedAt": "2026-12-07T20:22:59Z",
+  "releaseSequence": 40,
   "released": "2026-12-07",
   "schemaVersion": 1,
-  "version": "0.3.31"
+  "version": "0.3.32"
 }
