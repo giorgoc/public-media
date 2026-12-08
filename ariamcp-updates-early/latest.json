@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.48/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17036535,
-      "sha256": "171b517f22dd74c5c796f8d2cfb5914cd47ad3c189181952c14d3746a45fc28b",
+      "file": "releases/0.3.49/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17034812,
+      "sha256": "a6eb1ac70b4ad30f54a2432ff4f84c7ee104ae520354be5d1f7b61dafec13fc6",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.48/AriaMCP-Setup.exe",
-      "sizeBytes": 14120503,
-      "sha256": "f3a5b91c38cde36d8a4863de83744494aab8fe62564743ab9b5187eea1a50c78"
+      "file": "releases/0.3.49/AriaMCP-Setup.exe",
+      "sizeBytes": 14127516,
+      "sha256": "a2ab0bbc46b62f5075f7df0e21e22da3ec22ce093b47f7367d487d8c8a6f6e6e"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.48/AriaMCP-Portable.zip",
-      "sizeBytes": 16417925,
-      "sha256": "a10cfd1bc22c2546c4c2c29481e3c62c89961131762a40d5cf1cd0ad0f8a17ff"
+      "file": "releases/0.3.49/AriaMCP-Portable.zip",
+      "sizeBytes": 16420457,
+      "sha256": "fc3ac4dc243ee7f21f8690155e872bdb3cc2b9b560db7926c7191ea1ee0d8301"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.48",
+      "released": "2026-12-08",
+      "notes": [
+        {
+          "title": "Short Description is for applications only. MCP Admin: agents can cancel their own pending requests and the category rule for tools under an application is documented. The MCP Admin drawer shows Built-in Tools. Roles: one scrollbar. Labels are no longer selectable."
+        }
+      ]
+    },
     {
       "version": "0.3.47",
       "released": "2026-12-08",
@@ -98,13 +107,13 @@
   ],
   "notes": [
     {
-      "title": "Short Description is for applications only. MCP Admin: agents can cancel their own pending requests and the category rule for tools under an application is documented. The MCP Admin drawer shows Built-in Tools. Roles: one scrollbar. Labels are no longer selectable."
+      "title": "Fix: the Windows service now finds the applications created at the desktop, so an agent can submit a tool under an existing application and admin_apps list/get shows it."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-08T19:53:15Z",
-  "releaseSequence": 50,
+  "publishedAt": "2026-12-08T20:13:19Z",
+  "releaseSequence": 51,
   "released": "2026-12-08",
   "schemaVersion": 1,
-  "version": "0.3.48"
+  "version": "0.3.49"
 }
