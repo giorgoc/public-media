@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.49/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17034812,
-      "sha256": "a6eb1ac70b4ad30f54a2432ff4f84c7ee104ae520354be5d1f7b61dafec13fc6",
+      "file": "releases/0.3.50/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17061454,
+      "sha256": "4902de281c4aa0d8dad0a93113c4b612c53f6b74c4c4954aa08e3487061aa727",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.49/AriaMCP-Setup.exe",
-      "sizeBytes": 14127516,
-      "sha256": "a2ab0bbc46b62f5075f7df0e21e22da3ec22ce093b47f7367d487d8c8a6f6e6e"
+      "file": "releases/0.3.50/AriaMCP-Setup.exe",
+      "sizeBytes": 14156313,
+      "sha256": "28ebd4cebc85d6a288839960f519eb85aab5914d2a177804de914fe1814b9e53"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.49/AriaMCP-Portable.zip",
-      "sizeBytes": 16420457,
-      "sha256": "fc3ac4dc243ee7f21f8690155e872bdb3cc2b9b560db7926c7191ea1ee0d8301"
+      "file": "releases/0.3.50/AriaMCP-Portable.zip",
+      "sizeBytes": 16454684,
+      "sha256": "678dd38e08e34ebdb9b4b23ed35448ba2180d21881217cfd50a0f2dae6ac672f"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.49",
+      "released": "2026-12-08",
+      "notes": [
+        {
+          "title": "Fix: the Windows service now finds the applications created at the desktop, so an agent can submit a tool under an existing application and admin_apps list/get shows it."
+        }
+      ]
+    },
     {
       "version": "0.3.48",
       "released": "2026-12-08",
@@ -107,13 +116,13 @@
   ],
   "notes": [
     {
-      "title": "Fix: the Windows service now finds the applications created at the desktop, so an agent can submit a tool under an existing application and admin_apps list/get shows it."
+      "title": "File System: list_recursive and folder_size. MCP Admin: get_help."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-08T20:13:19Z",
-  "releaseSequence": 51,
+  "publishedAt": "2026-12-08T23:50:32Z",
+  "releaseSequence": 52,
   "released": "2026-12-08",
   "schemaVersion": 1,
-  "version": "0.3.49"
+  "version": "0.3.50"
 }
