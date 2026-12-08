@@ -1,53 +1,8 @@
 {
   "schema": 1,
-  "sequence": 2,
-  "generatedAt": "2026-12-05T22:03:09Z",
+  "sequence": 3,
+  "generatedAt": "2026-12-08T10:05:57Z",
   "apps": [
-    {
-      "id": "disk-space",
-      "name": "Disk Space",
-      "description": "Read-only tools that report the drives of this computer and how much room is left on each.",
-      "version": "1.0.0",
-      "publisher": "AriaMCP",
-      "file": "packages/disk-space/1.0.0/disk-space-1.0.0.zip",
-      "size": 2486,
-      "sha256": "615e09127aa27c85a900233b7594252ad859bd4a19d975c680738d47e2f23575",
-      "icon": {
-        "type": "fontawesome",
-        "family": "classic",
-        "style": "solid",
-        "name": "hard-drive"
-      },
-      "tags": [
-        "disk",
-        "storage",
-        "windows"
-      ],
-      "tools": 2,
-      "discoveryTools": 1,
-      "types": [
-        "discovery",
-        "powershell"
-      ],
-      "risk": {
-        "changesSystem": false,
-        "needsConnection": false,
-        "needsAccessPaths": false
-      },
-      "license": "MIT",
-      "toolList": [
-        {
-          "name": "list_drives",
-          "title": "List drives",
-          "description": "Lists the local drives with their size and free space, in bytes. Use it to see which drives exist. It reads capacity only; it never lists or opens files."
-        },
-        {
-          "name": "get_free_space",
-          "title": "Free disk space",
-          "description": "Returns the total, used and free space of one local drive, in bytes and as a percentage. Use it to check whether a drive is running out of room. It reads capacity only."
-        }
-      ]
-    },
     {
       "id": "server-tools",
       "name": "Server Tools",
