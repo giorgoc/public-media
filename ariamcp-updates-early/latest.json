@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.46/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 16969238,
-      "sha256": "3e5e88e6b35c3e500a7bcec122955cd3f1ee40af15d9360a67a9a35024b1f37d",
+      "file": "releases/0.3.47/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17032496,
+      "sha256": "518f15913d63d05885efde32eca7fd316e5b417c276d7ed7aacb7a3035c55613",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,33 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.46/AriaMCP-Setup.exe",
-      "sizeBytes": 14120143,
-      "sha256": "97e1ec99d095cb8f95f7cf6bcdf922d9a2771c77150c3a30c6cdbd4c2898211c"
+      "file": "releases/0.3.47/AriaMCP-Setup.exe",
+      "sizeBytes": 14122681,
+      "sha256": "ffe8f6f50174ed384664becd71fd27bb0512de9bb8a05dd060676a936d41e353"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.46/AriaMCP-Portable.zip",
-      "sizeBytes": 16415975,
-      "sha256": "38565715b9fa2977bb933d3f024aa16b8008afbcdb4fd32cfb605c718236835d"
+      "file": "releases/0.3.47/AriaMCP-Portable.zip",
+      "sizeBytes": 16415331,
+      "sha256": "f75ac72669376a9c9ade83f61f9bc4f3155d0f5616e1bca2e23c3e1bb276f375"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.46",
+      "released": "2026-12-08",
+      "notes": [
+        {
+          "title": "Permissions: a Discovery Tool is now shown whenever a tool under it is allowed, for discovery only (nothing is promoted to the top level any more)"
+        },
+        {
+          "title": "Roles tab: two states only (checked or not), a lighter check for a group that is only visible, and a count of the allowed tools per group"
+        }
+      ]
+    },
     {
       "version": "0.3.45",
       "released": "2026-12-08",
@@ -77,16 +89,13 @@
   ],
   "notes": [
     {
-      "title": "Permissions: a Discovery Tool is now shown whenever a tool under it is allowed, for discovery only (nothing is promoted to the top level any more)"
-    },
-    {
-      "title": "Roles tab: two states only (checked or not), a lighter check for a group that is only visible, and a count of the allowed tools per group"
+      "title": "Edit Project: Roles is one table with a Skill section; no Root row, no notice. Edit Tool and Edit App no longer have a Projects tab."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-08T13:11:29Z",
-  "releaseSequence": 48,
+  "publishedAt": "2026-12-08T18:41:19Z",
+  "releaseSequence": 49,
   "released": "2026-12-08",
   "schemaVersion": 1,
-  "version": "0.3.46"
+  "version": "0.3.47"
 }
