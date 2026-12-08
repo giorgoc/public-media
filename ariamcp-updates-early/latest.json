@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.35/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17014040,
-      "sha256": "2c19a38453a3b277cbb54d869f246f2dc607b941eb2dfdf20d221f9496769b1a",
+      "file": "releases/0.3.36/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 16989225,
+      "sha256": "4100570e7ad213537909753d7bfeff83e2d1bbac042c300f542c106976f054f1",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,29 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.35/AriaMCP-Setup.exe",
-      "sizeBytes": 14092362,
-      "sha256": "be1cbaf965bd4af560575e0c4e6aaaf6d593807c96278164cccf9e2116447853"
+      "file": "releases/0.3.36/AriaMCP-Setup.exe",
+      "sizeBytes": 14094076,
+      "sha256": "2bbf940924b4915cd35b68803a34fad3917b5fe5646df0e1c0bff0467490ce4d"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.35/AriaMCP-Portable.zip",
-      "sizeBytes": 16049146,
-      "sha256": "66c081e4cae9037a68c50fcdb4246fa63ec266b3aa0e5eb669f872c40ba5f90b"
+      "file": "releases/0.3.36/AriaMCP-Portable.zip",
+      "sizeBytes": 16375997,
+      "sha256": "166be8e0062c2c78faf81d25fd9591574ecc55c979fbbc2d6b48f8d0e450679f"
     }
   ],
   "channel": "stable",
   "notes": [
     {
-      "title": "Skills: written instructions that tell an agent how to combine tools. A Skills page, Skills on projects and roles, discover_skills and get_skill for agents, and admin_skills in MCP Admin."
+      "title": "Clearer message when an automatic update already installed the release (close and reopen AriaMCP)"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-07T22:48:24Z",
-  "releaseSequence": 43,
-  "released": "2026-12-07",
+  "publishedAt": "2026-12-08T05:38:12Z",
+  "releaseSequence": 44,
+  "released": "2026-12-08",
   "schemaVersion": 1,
-  "version": "0.3.35"
+  "version": "0.3.36"
 }
