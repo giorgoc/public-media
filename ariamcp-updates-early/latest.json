@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.45/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17034989,
-      "sha256": "1931efb8e57bdbc13656c8890f1c20df30d6b63f8200bf50a743ba4c95d30b46",
+      "file": "releases/0.3.46/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 16969238,
+      "sha256": "3e5e88e6b35c3e500a7bcec122955cd3f1ee40af15d9360a67a9a35024b1f37d",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.45/AriaMCP-Setup.exe",
-      "sizeBytes": 14124113,
-      "sha256": "1472cea0648d33758571d6908ceefd8c40ec904bfbbc549f48f782968fb23833"
+      "file": "releases/0.3.46/AriaMCP-Setup.exe",
+      "sizeBytes": 14120143,
+      "sha256": "97e1ec99d095cb8f95f7cf6bcdf922d9a2771c77150c3a30c6cdbd4c2898211c"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.45/AriaMCP-Portable.zip",
-      "sizeBytes": 16416442,
-      "sha256": "4569e8b83c22d010b07b57c39f93c1bd6968bde943549ed037d3fe4453015168"
+      "file": "releases/0.3.46/AriaMCP-Portable.zip",
+      "sizeBytes": 16415975,
+      "sha256": "38565715b9fa2977bb933d3f024aa16b8008afbcdb4fd32cfb605c718236835d"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.45",
+      "released": "2026-12-08",
+      "notes": [
+        {
+          "title": "Skills: the Title field fills the row beside Enable in Add and Edit Skill"
+        }
+      ]
+    },
     {
       "version": "0.3.44",
       "released": "2026-12-08",
@@ -68,13 +77,16 @@
   ],
   "notes": [
     {
-      "title": "Skills: the Title field fills the row beside Enable in Add and Edit Skill"
+      "title": "Permissions: a Discovery Tool is now shown whenever a tool under it is allowed, for discovery only (nothing is promoted to the top level any more)"
+    },
+    {
+      "title": "Roles tab: two states only (checked or not), a lighter check for a group that is only visible, and a count of the allowed tools per group"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-08T11:27:43Z",
-  "releaseSequence": 47,
+  "publishedAt": "2026-12-08T13:11:29Z",
+  "releaseSequence": 48,
   "released": "2026-12-08",
   "schemaVersion": 1,
-  "version": "0.3.45"
+  "version": "0.3.46"
 }
