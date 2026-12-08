@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.36/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 16989225,
-      "sha256": "4100570e7ad213537909753d7bfeff83e2d1bbac042c300f542c106976f054f1",
+      "file": "releases/0.3.43/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 16969575,
+      "sha256": "6fd412a7b97276eb20a12eaaa7bf8d802333a980af35f74173ed351bafc9bd29",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,29 +14,49 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.36/AriaMCP-Setup.exe",
-      "sizeBytes": 14094076,
-      "sha256": "2bbf940924b4915cd35b68803a34fad3917b5fe5646df0e1c0bff0467490ce4d"
+      "file": "releases/0.3.43/AriaMCP-Setup.exe",
+      "sizeBytes": 14121623,
+      "sha256": "ff88cb335f5c11852214007fb6436b7111da0ccee8ae96402ebcdea8cd430ca7"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.36/AriaMCP-Portable.zip",
-      "sizeBytes": 16375997,
-      "sha256": "166be8e0062c2c78faf81d25fd9591574ecc55c979fbbc2d6b48f8d0e450679f"
+      "file": "releases/0.3.43/AriaMCP-Portable.zip",
+      "sizeBytes": 16415434,
+      "sha256": "afd6867a073a466753dcbdce66ba2882db40960b7ab13a9d895f96028d89b4f6"
     }
   ],
   "channel": "stable",
+  "history": [
+    {
+      "version": "0.3.36",
+      "released": "2026-12-08",
+      "notes": [
+        {
+          "title": "Clearer message when an automatic update already installed the release (close and reopen AriaMCP)"
+        }
+      ]
+    }
+  ],
   "notes": [
     {
-      "title": "Clearer message when an automatic update already installed the release (close and reopen AriaMCP)"
+      "title": "Skills: tabbed Add/Edit Skill (General, Script, Tags, Dependencies)"
+    },
+    {
+      "title": "Skills: export and import, and a Markdown toolbar with a safe preview for Instructions"
+    },
+    {
+      "title": "What's new in About lists every release newer than the installed one"
+    },
+    {
+      "title": "Apps are visible to agents, MCP Admin app refinements, Disk Space no longer a standalone Marketplace app, deeper Marketplace keyword search"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-08T05:38:12Z",
-  "releaseSequence": 44,
+  "publishedAt": "2026-12-08T10:03:36Z",
+  "releaseSequence": 45,
   "released": "2026-12-08",
   "schemaVersion": 1,
-  "version": "0.3.36"
+  "version": "0.3.43"
 }
