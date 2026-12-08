@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.44/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17034654,
-      "sha256": "bf7545391b41373dc40010d90e0d32d7b03d8606ce422babf3af9dc7884eef0a",
+      "file": "releases/0.3.45/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17034989,
+      "sha256": "1931efb8e57bdbc13656c8890f1c20df30d6b63f8200bf50a743ba4c95d30b46",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.44/AriaMCP-Setup.exe",
-      "sizeBytes": 14123468,
-      "sha256": "a262650bb73fbd0bdd569eb7f56d8807d0d124f17e8fe65c421a0314fe2cf606"
+      "file": "releases/0.3.45/AriaMCP-Setup.exe",
+      "sizeBytes": 14124113,
+      "sha256": "1472cea0648d33758571d6908ceefd8c40ec904bfbbc549f48f782968fb23833"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.44/AriaMCP-Portable.zip",
-      "sizeBytes": 16416407,
-      "sha256": "ec6a3f9d8271f31c6cc27b961be93f22f2b47e4b87c0530d5049ba8b16f56f64"
+      "file": "releases/0.3.45/AriaMCP-Portable.zip",
+      "sizeBytes": 16416442,
+      "sha256": "4569e8b83c22d010b07b57c39f93c1bd6968bde943549ed037d3fe4453015168"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.44",
+      "released": "2026-12-08",
+      "notes": [
+        {
+          "title": "Skills: Search drawer, tabs with counts and a Create Skill menu (Create, Import), the same as the Marketplace; Export is in Edit Skill only"
+        }
+      ]
+    },
     {
       "version": "0.3.43",
       "released": "2026-12-08",
@@ -59,13 +68,13 @@
   ],
   "notes": [
     {
-      "title": "Skills: Search drawer, tabs with counts and a Create Skill menu (Create, Import), the same as the Marketplace; Export is in Edit Skill only"
+      "title": "Skills: the Title field fills the row beside Enable in Add and Edit Skill"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-08T10:54:51Z",
-  "releaseSequence": 46,
+  "publishedAt": "2026-12-08T11:27:43Z",
+  "releaseSequence": 47,
   "released": "2026-12-08",
   "schemaVersion": 1,
-  "version": "0.3.44"
+  "version": "0.3.45"
 }
