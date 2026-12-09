@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.50/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17061454,
-      "sha256": "4902de281c4aa0d8dad0a93113c4b612c53f6b74c4c4954aa08e3487061aa727",
+      "file": "releases/0.3.51/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17047095,
+      "sha256": "e436b505c801c97f533e2f02565f9e7c731b76937122c2161d3fc25eb887db31",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.50/AriaMCP-Setup.exe",
-      "sizeBytes": 14156313,
-      "sha256": "28ebd4cebc85d6a288839960f519eb85aab5914d2a177804de914fe1814b9e53"
+      "file": "releases/0.3.51/AriaMCP-Setup.exe",
+      "sizeBytes": 14156533,
+      "sha256": "c7b49c4283126f3fe98ade726d7b1d5ee176591a07e4c58f48f9e5fc891981ea"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.50/AriaMCP-Portable.zip",
-      "sizeBytes": 16454684,
-      "sha256": "678dd38e08e34ebdb9b4b23ed35448ba2180d21881217cfd50a0f2dae6ac672f"
+      "file": "releases/0.3.51/AriaMCP-Portable.zip",
+      "sizeBytes": 16454922,
+      "sha256": "5d46e4e51514659386d2ae96fac527800db7a8f60f9e919b673e0ff98fb2ffe9"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.50",
+      "released": "2026-12-08",
+      "notes": [
+        {
+          "title": "File System: list_recursive and folder_size. MCP Admin: get_help."
+        }
+      ]
+    },
     {
       "version": "0.3.49",
       "released": "2026-12-08",
@@ -116,13 +125,13 @@
   ],
   "notes": [
     {
-      "title": "File System: list_recursive and folder_size. MCP Admin: get_help."
+      "title": "A proposal sent again after a rejection keeps its application. System is not a Marketplace card."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-08T23:50:32Z",
-  "releaseSequence": 52,
-  "released": "2026-12-08",
+  "publishedAt": "2026-12-09T18:08:23Z",
+  "releaseSequence": 53,
+  "released": "2026-12-09",
   "schemaVersion": 1,
-  "version": "0.3.50"
+  "version": "0.3.51"
 }
