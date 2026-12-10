@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.55/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17084373,
-      "sha256": "f8322bedbe3cb4f1498280f22ace6d1f98ab31aa9718bf4d1a5741f936802f8c",
+      "file": "releases/0.3.56/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17085760,
+      "sha256": "5d8fce4dace21a4f82b5d8779596b192dd44d6c8b20ef769f260cb1cc9cd445b",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.55/AriaMCP-Setup.exe",
-      "sizeBytes": 14154616,
-      "sha256": "f406629b4faa6445f4b2118d1b513ab093586b70931fc466ecdd74d7b4a2087f"
+      "file": "releases/0.3.56/AriaMCP-Setup.exe",
+      "sizeBytes": 14153974,
+      "sha256": "1222880fbb018fc61daa8ba545b55be04e9f0b527b79b78e7a3ca86113f6e30e"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.55/AriaMCP-Portable.zip",
-      "sizeBytes": 16149224,
-      "sha256": "012760e8f1b2b9e3a44030aa4fbb28c5093ebc6d8427b84e68a415902a913f62"
+      "file": "releases/0.3.56/AriaMCP-Portable.zip",
+      "sizeBytes": 16149803,
+      "sha256": "f93bd53dcce00601ace6ba2bc21e237fd85cdd6297c8ccf0a59ad0b386986425"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.55",
+      "released": "2026-12-10",
+      "notes": [
+        {
+          "title": "Administrative tests take the project as context only"
+        }
+      ]
+    },
     {
       "version": "0.3.54",
       "released": "2026-12-10",
@@ -161,13 +170,13 @@
   ],
   "notes": [
     {
-      "title": "Administrative tests take the project as context only"
+      "title": "Administrator tests independent of MCP rules; project None"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-10T05:37:55Z",
-  "releaseSequence": 57,
+  "publishedAt": "2026-12-10T07:14:58Z",
+  "releaseSequence": 58,
   "released": "2026-12-10",
   "schemaVersion": 1,
-  "version": "0.3.55"
+  "version": "0.3.56"
 }
