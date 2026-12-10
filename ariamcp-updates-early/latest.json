@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.63/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17105840,
-      "sha256": "c4a5a8cfbf703b95b2ec29947141b69ea146e6ec739369955e68494e06a32c20",
+      "file": "releases/0.3.64/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17094479,
+      "sha256": "f3d555da29f88251ad5e6c516757e41d8e86216417e1f3b5fa605b02aeb9f29e",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.63/AriaMCP-Setup.exe",
-      "sizeBytes": 14173941,
-      "sha256": "3e121b3a15c4f1cc49336b4f6251a010b1acaddd883c934fadac18d33731e806"
+      "file": "releases/0.3.64/AriaMCP-Setup.exe",
+      "sizeBytes": 14171226,
+      "sha256": "29c55a42888d0fca5bac55a6dafe6031063a5b374480bb17b1449b2baf49db10"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.63/AriaMCP-Portable.zip",
-      "sizeBytes": 16166873,
-      "sha256": "9ae2df18f3cfeededeb9e854bfc52b0014635b5e71d7389bc95f6cebca16439d"
+      "file": "releases/0.3.64/AriaMCP-Portable.zip",
+      "sizeBytes": 16167261,
+      "sha256": "f63f5615c9d8ba769d4e36b63da2bc8a3cff6d52d67d458acb113243e40ed65e"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.63",
+      "released": "2026-12-10",
+      "notes": [
+        {
+          "title": "Roles tree: no allowed-tool counts"
+        }
+      ]
+    },
     {
       "version": "0.3.62",
       "released": "2026-12-10",
@@ -202,35 +211,17 @@
           "title": "Skills: Search drawer, tabs with counts and a Create Skill menu (Create, Import), the same as the Marketplace; Export is in Edit Skill only"
         }
       ]
-    },
-    {
-      "version": "0.3.43",
-      "released": "2026-12-08",
-      "notes": [
-        {
-          "title": "Skills: tabbed Add/Edit Skill (General, Script, Tags, Dependencies)"
-        },
-        {
-          "title": "Skills: export and import, and a Markdown toolbar with a safe preview for Instructions"
-        },
-        {
-          "title": "What's new in About lists every release newer than the installed one"
-        },
-        {
-          "title": "Apps are visible to agents, MCP Admin app refinements, Disk Space no longer a standalone Marketplace app, deeper Marketplace keyword search"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Roles tree: no allowed-tool counts"
+      "title": "Platform tools carry the sys_ prefix"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-10T22:32:32Z",
-  "releaseSequence": 65,
+  "publishedAt": "2026-12-10T23:11:21Z",
+  "releaseSequence": 66,
   "released": "2026-12-10",
   "schemaVersion": 1,
-  "version": "0.3.63"
+  "version": "0.3.64"
 }
