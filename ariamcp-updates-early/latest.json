@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.53/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17079350,
-      "sha256": "e226f1cbf14a8c149c92e3db4adc49c5b8640c29c14f1b7069ccbba9795f7e49",
+      "file": "releases/0.3.54/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17085864,
+      "sha256": "64af1e52a4e501f7db1e905ea07586ab4dfa7fb09f6d20b8c2e86e0020ccfd00",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.53/AriaMCP-Setup.exe",
-      "sizeBytes": 14161664,
-      "sha256": "8d420f249743afb9b5112409d29251d9b76559ff8626d54395b373995e5bddf0"
+      "file": "releases/0.3.54/AriaMCP-Setup.exe",
+      "sizeBytes": 14153366,
+      "sha256": "e55016aa823650304af78f9e2b23b15cc2d6c37c1d7abaf23be79bfd84461fea"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.53/AriaMCP-Portable.zip",
-      "sizeBytes": 16139942,
-      "sha256": "92f7815bf0a13a3fa2bd12e9b0fd081faaefb767b627448c8d5521e862ed9ba6"
+      "file": "releases/0.3.54/AriaMCP-Portable.zip",
+      "sizeBytes": 16147066,
+      "sha256": "8fa2b6ae55b9f31d09f24f3d50407b527bb6dfc695392e47a2b151dcaa9890b8"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.53",
+      "released": "2026-12-09",
+      "notes": [
+        {
+          "title": "Tool Tests and version tests run in the Windows service, with the execution context and account shown"
+        }
+      ]
+    },
     {
       "version": "0.3.52",
       "released": "2026-12-09",
@@ -143,13 +152,13 @@
   ],
   "notes": [
     {
-      "title": "Tool Tests and version tests run in the Windows service, with the execution context and account shown"
+      "title": "Unsaved drafts are tested in the Windows service; service audit log"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-09T20:56:35Z",
-  "releaseSequence": 55,
-  "released": "2026-12-09",
+  "publishedAt": "2026-12-10T05:13:48Z",
+  "releaseSequence": 56,
+  "released": "2026-12-10",
   "schemaVersion": 1,
-  "version": "0.3.53"
+  "version": "0.3.54"
 }
