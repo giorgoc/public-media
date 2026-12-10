@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.61/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17132109,
-      "sha256": "2c08a38c65a18ca85b557140006cb888b453a9ff68d9d8731b06158246aee5c5",
+      "file": "releases/0.3.62/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17126932,
+      "sha256": "fac3a12ff5e49dd51aeb5bafbfef2a29a0b223df13a69e262ef43d58ba302bab",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.61/AriaMCP-Setup.exe",
-      "sizeBytes": 14172377,
-      "sha256": "aa1b77f0d9416ff9df92c4a5ac1a76f89c20481eb09084ff243491b6900c6144"
+      "file": "releases/0.3.62/AriaMCP-Setup.exe",
+      "sizeBytes": 14170517,
+      "sha256": "4952516480e9ffe82f225f6a48004fb8f36a73557d3c06d265d4424edc2798bb"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.61/AriaMCP-Portable.zip",
-      "sizeBytes": 16167266,
-      "sha256": "59a892d70dd2e215c67e7665db4e98b7656821e7315dab6336ce35faec416d7f"
+      "file": "releases/0.3.62/AriaMCP-Portable.zip",
+      "sizeBytes": 16167071,
+      "sha256": "80ddef569191aba245d633f61c2ba5a2912afaba42a548584334ad5eb6f245a2"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.61",
+      "released": "2026-12-10",
+      "notes": [
+        {
+          "title": "MCP Admin is a built-in Discovery Tool (mcp_admin) with the administrative tools under it"
+        }
+      ]
+    },
     {
       "version": "0.3.60",
       "released": "2026-12-10",
@@ -215,13 +224,13 @@
   ],
   "notes": [
     {
-      "title": "MCP Admin is a built-in Discovery Tool (mcp_admin) with the administrative tools under it"
+      "title": "The five legacy management tools are no longer listed; mcp_admin is the only administrative surface"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-10T21:55:30Z",
-  "releaseSequence": 63,
+  "publishedAt": "2026-12-10T22:28:05Z",
+  "releaseSequence": 64,
   "released": "2026-12-10",
   "schemaVersion": 1,
-  "version": "0.3.61"
+  "version": "0.3.62"
 }
