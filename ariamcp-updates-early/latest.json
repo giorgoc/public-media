@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.57/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17087314,
-      "sha256": "2e36cf4a3575bf94d454a5b1aeb00f493b8cd462814d9ffab6a2d2f71c8b0fef",
+      "file": "releases/0.3.58/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17071276,
+      "sha256": "6bfea0f2fdd6deea302648a80c7699da29f0e31aac1eb32fae3ade53e401cda2",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.57/AriaMCP-Setup.exe",
-      "sizeBytes": 14156141,
-      "sha256": "57355a5e9ce010b60a90fcb63a4abb5884ac58f3995c875eeecb35fb38fbc8c5"
+      "file": "releases/0.3.58/AriaMCP-Setup.exe",
+      "sizeBytes": 14156902,
+      "sha256": "7bb8296c792bef899623f1aca8679b4e445f2855bb7d2e14bacf3172c02cffc1"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.57/AriaMCP-Portable.zip",
-      "sizeBytes": 16152364,
-      "sha256": "2e6310e86dc379ce3f2686d1aec9be6951226b2257e7e0d1d76dc44b370d89bc"
+      "file": "releases/0.3.58/AriaMCP-Portable.zip",
+      "sizeBytes": 16152245,
+      "sha256": "fe7377240640d7999a83195d600f766d0c8a874b6f4e8706d332e5a31987f1ae"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.57",
+      "released": "2026-12-10",
+      "notes": [
+        {
+          "title": "Phase 1 of dynamic project inheritance"
+        }
+      ]
+    },
     {
       "version": "0.3.56",
       "released": "2026-12-10",
@@ -179,13 +188,13 @@
   ],
   "notes": [
     {
-      "title": "Phase 1 of dynamic project inheritance"
+      "title": "Phase 2 of dynamic project inheritance"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-10T12:41:01Z",
-  "releaseSequence": 59,
+  "publishedAt": "2026-12-10T13:05:56Z",
+  "releaseSequence": 60,
   "released": "2026-12-10",
   "schemaVersion": 1,
-  "version": "0.3.57"
+  "version": "0.3.58"
 }
