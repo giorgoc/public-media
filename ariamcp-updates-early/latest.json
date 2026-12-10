@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.60/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17077276,
-      "sha256": "e19e9109a45bf6feeedce6a8fffc334fb655ce0b9322df1f819cc480b2c36ea4",
+      "file": "releases/0.3.61/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17132109,
+      "sha256": "2c08a38c65a18ca85b557140006cb888b453a9ff68d9d8731b06158246aee5c5",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.60/AriaMCP-Setup.exe",
-      "sizeBytes": 14167681,
-      "sha256": "95d7e50d63eb40d772b353afe090c2f04be7c78a6e23856c1024503e6bf0eacf"
+      "file": "releases/0.3.61/AriaMCP-Setup.exe",
+      "sizeBytes": 14172377,
+      "sha256": "aa1b77f0d9416ff9df92c4a5ac1a76f89c20481eb09084ff243491b6900c6144"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.60/AriaMCP-Portable.zip",
-      "sizeBytes": 16161331,
-      "sha256": "f1404901eab0603531ae8f3622df265eecdd000a0a4ca66931952b402df7cfdd"
+      "file": "releases/0.3.61/AriaMCP-Portable.zip",
+      "sizeBytes": 16167266,
+      "sha256": "59a892d70dd2e215c67e7665db4e98b7656821e7315dab6336ce35faec416d7f"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.60",
+      "released": "2026-12-10",
+      "notes": [
+        {
+          "title": "Roles tab: MCP Admin in the tree, collapsed by default, live search"
+        }
+      ]
+    },
     {
       "version": "0.3.59",
       "released": "2026-12-10",
@@ -206,13 +215,13 @@
   ],
   "notes": [
     {
-      "title": "Roles tab: MCP Admin in the tree, collapsed by default, live search"
+      "title": "MCP Admin is a built-in Discovery Tool (mcp_admin) with the administrative tools under it"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-10T21:22:33Z",
-  "releaseSequence": 62,
+  "publishedAt": "2026-12-10T21:55:30Z",
+  "releaseSequence": 63,
   "released": "2026-12-10",
   "schemaVersion": 1,
-  "version": "0.3.60"
+  "version": "0.3.61"
 }
