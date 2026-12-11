@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.77/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17213032,
-      "sha256": "08b2900b10c2dbf87ba76723e38ff2bc0246648d45ed59d885f01c77796c2e0d",
+      "file": "releases/0.3.78/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17239350,
+      "sha256": "b31e08d8ad8357db9e7f556b95036a9e69e0eaa8e7733992ce47063012119561",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.77/AriaMCP-Setup.exe",
-      "sizeBytes": 14233009,
-      "sha256": "d4d7e65736730370d0e8bd337ec9bad04d421d72790953ebc2e746ba010c9262"
+      "file": "releases/0.3.78/AriaMCP-Setup.exe",
+      "sizeBytes": 14231024,
+      "sha256": "b75cb269509675987eb4864a6dde45ce032f32da313a7f4e977aea2654bcbfd3"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.77/AriaMCP-Portable.zip",
-      "sizeBytes": 16267151,
-      "sha256": "61d7d16d5b77d3d15d49d9e1e40cdf9c7f138373027c41008a58008a78b10af1"
+      "file": "releases/0.3.78/AriaMCP-Portable.zip",
+      "sizeBytes": 16266984,
+      "sha256": "63776641ec26681244c984c273d530e1f5247d535297882f3654ca936e066ae7"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.77",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Desktop reads through the service (switch off by default), stopped-service banner"
+        }
+      ]
+    },
     {
       "version": "0.3.76",
       "released": "2026-12-11",
@@ -199,26 +208,17 @@
           "title": "Phase 1 of dynamic project inheritance"
         }
       ]
-    },
-    {
-      "version": "0.3.56",
-      "released": "2026-12-10",
-      "notes": [
-        {
-          "title": "Administrator tests independent of MCP rules; project None"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Desktop reads through the service (switch off by default), stopped-service banner"
+      "title": "Toolkit tree root reads Marketplace"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-11T12:32:01Z",
-  "releaseSequence": 78,
+  "publishedAt": "2026-12-11T12:44:24Z",
+  "releaseSequence": 79,
   "released": "2026-12-11",
   "schemaVersion": 1,
-  "version": "0.3.77"
+  "version": "0.3.78"
 }
