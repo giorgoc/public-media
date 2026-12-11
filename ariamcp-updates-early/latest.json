@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.64/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17094479,
-      "sha256": "f3d555da29f88251ad5e6c516757e41d8e86216417e1f3b5fa605b02aeb9f29e",
+      "file": "releases/0.3.65/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17122470,
+      "sha256": "5904b3c38a8b31d8062a3bd25f9735f24b9bf2582fff9421c76aa045dc6dbcf7",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.64/AriaMCP-Setup.exe",
-      "sizeBytes": 14171226,
-      "sha256": "29c55a42888d0fca5bac55a6dafe6031063a5b374480bb17b1449b2baf49db10"
+      "file": "releases/0.3.65/AriaMCP-Setup.exe",
+      "sizeBytes": 14172690,
+      "sha256": "1744b5be287cea3b1116c52af09be409cbb3882333114225e1b8277e7bdcfa63"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.64/AriaMCP-Portable.zip",
-      "sizeBytes": 16167261,
-      "sha256": "f63f5615c9d8ba769d4e36b63da2bc8a3cff6d52d67d458acb113243e40ed65e"
+      "file": "releases/0.3.65/AriaMCP-Portable.zip",
+      "sizeBytes": 16167374,
+      "sha256": "9c87824506adb7c7dbc0074ffe81973fc74beb74408c2bcf166bb4704629f158"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.64",
+      "released": "2026-12-10",
+      "notes": [
+        {
+          "title": "Platform tools carry the sys_ prefix"
+        }
+      ]
+    },
     {
       "version": "0.3.63",
       "released": "2026-12-10",
@@ -202,26 +211,17 @@
           "title": "Skills: the Title field fills the row beside Enable in Add and Edit Skill"
         }
       ]
-    },
-    {
-      "version": "0.3.44",
-      "released": "2026-12-08",
-      "notes": [
-        {
-          "title": "Skills: Search drawer, tabs with counts and a Create Skill menu (Create, Import), the same as the Marketplace; Export is in Edit Skill only"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Platform tools carry the sys_ prefix"
+      "title": "Project environment is no longer lost by a stale Edit Project dialog"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-10T23:11:21Z",
-  "releaseSequence": 66,
-  "released": "2026-12-10",
+  "publishedAt": "2026-12-11T07:53:57Z",
+  "releaseSequence": 67,
+  "released": "2026-12-11",
   "schemaVersion": 1,
-  "version": "0.3.64"
+  "version": "0.3.65"
 }
