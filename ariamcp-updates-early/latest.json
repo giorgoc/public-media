@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.81/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17242988,
-      "sha256": "0da60f90b297682236c7ec5b9a059292f5188358349b47fef7c17d28439e9ff3",
+      "file": "releases/0.3.82/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17261855,
+      "sha256": "01b387d6261f000657a4b4194784e9e489e6c93f06e1a9cd899a6189756d5b3f",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.81/AriaMCP-Setup.exe",
-      "sizeBytes": 14233151,
-      "sha256": "b8068673ee2f2fd6368f50c330cedb591d5ec41816558e6a4065070631053af5"
+      "file": "releases/0.3.82/AriaMCP-Setup.exe",
+      "sizeBytes": 14255047,
+      "sha256": "8e33a509f49ff58381db46da6fdfeb9bbc77173145f8c42c870d69efe16afaeb"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.81/AriaMCP-Portable.zip",
-      "sizeBytes": 16267914,
-      "sha256": "9bc9221d14075abbd1c759ef11ac6d1034b42a8d00e40f5b7dae1e2b4176d4cb"
+      "file": "releases/0.3.82/AriaMCP-Portable.zip",
+      "sizeBytes": 16288683,
+      "sha256": "4bda238bd944a867ded671b086037a2b6de2d2ebf835773355ea302006edd3a9"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.81",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Roles: three-state permission button"
+        }
+      ]
+    },
     {
       "version": "0.3.80",
       "released": "2026-12-11",
@@ -199,26 +208,17 @@
           "title": "MCP Admin is a built-in Discovery Tool (mcp_admin) with the administrative tools under it"
         }
       ]
-    },
-    {
-      "version": "0.3.60",
-      "released": "2026-12-10",
-      "notes": [
-        {
-          "title": "Roles tab: MCP Admin in the tree, collapsed by default, live search"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Roles: three-state permission button"
+      "title": "Service authority phase 3 part 1 (switch off)"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-11T14:25:33Z",
-  "releaseSequence": 82,
+  "publishedAt": "2026-12-11T15:08:43Z",
+  "releaseSequence": 83,
   "released": "2026-12-11",
   "schemaVersion": 1,
-  "version": "0.3.81"
+  "version": "0.3.82"
 }
