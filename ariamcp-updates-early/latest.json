@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.75/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17131139,
-      "sha256": "d6fd9f0023e39e0b91732a10c2e016455b927af4b4d49bcaa75276ce51de666b",
+      "file": "releases/0.3.76/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17175837,
+      "sha256": "b1c48f782fc59044bf76da4748a5bfb5729309bb0e104484d254c52b114d1470",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.75/AriaMCP-Setup.exe",
-      "sizeBytes": 14200521,
-      "sha256": "e0cb7f402d81b505a00ccacba07e094a35182e1308c7f91181d676633c5a16ac"
+      "file": "releases/0.3.76/AriaMCP-Setup.exe",
+      "sizeBytes": 14204710,
+      "sha256": "9dce19296d7164442009bcba3876da4c65313d70351505872a10f2ed5dd4649c"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.75/AriaMCP-Portable.zip",
-      "sizeBytes": 16212000,
-      "sha256": "e275c6d453a1eacf73a8450d80f271c20462f9e0ab18c22b97b1e0219263f978"
+      "file": "releases/0.3.76/AriaMCP-Portable.zip",
+      "sizeBytes": 16218909,
+      "sha256": "a6f810bf8195f8bb271c6b0f84b49fdb0c0354344262e8c8b41edc503e0646fd"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.75",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Management protocol and pipe harness (not started, no behaviour change)"
+        }
+      ]
+    },
     {
       "version": "0.3.74",
       "released": "2026-12-11",
@@ -199,26 +208,17 @@
           "title": "Administrative tests take the project as context only"
         }
       ]
-    },
-    {
-      "version": "0.3.54",
-      "released": "2026-12-10",
-      "notes": [
-        {
-          "title": "Unsaved drafts are tested in the Windows service; service audit log"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Management protocol and pipe harness (not started, no behaviour change)"
+      "title": "Management pipe switch (off), read proxy, pipe race fixes"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-11T11:29:23Z",
-  "releaseSequence": 76,
+  "publishedAt": "2026-12-11T12:09:23Z",
+  "releaseSequence": 77,
   "released": "2026-12-11",
   "schemaVersion": 1,
-  "version": "0.3.75"
+  "version": "0.3.76"
 }
