@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.76/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17175837,
-      "sha256": "b1c48f782fc59044bf76da4748a5bfb5729309bb0e104484d254c52b114d1470",
+      "file": "releases/0.3.77/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17213032,
+      "sha256": "08b2900b10c2dbf87ba76723e38ff2bc0246648d45ed59d885f01c77796c2e0d",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.76/AriaMCP-Setup.exe",
-      "sizeBytes": 14204710,
-      "sha256": "9dce19296d7164442009bcba3876da4c65313d70351505872a10f2ed5dd4649c"
+      "file": "releases/0.3.77/AriaMCP-Setup.exe",
+      "sizeBytes": 14233009,
+      "sha256": "d4d7e65736730370d0e8bd337ec9bad04d421d72790953ebc2e746ba010c9262"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.76/AriaMCP-Portable.zip",
-      "sizeBytes": 16218909,
-      "sha256": "a6f810bf8195f8bb271c6b0f84b49fdb0c0354344262e8c8b41edc503e0646fd"
+      "file": "releases/0.3.77/AriaMCP-Portable.zip",
+      "sizeBytes": 16267151,
+      "sha256": "61d7d16d5b77d3d15d49d9e1e40cdf9c7f138373027c41008a58008a78b10af1"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.76",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Management pipe switch (off), read proxy, pipe race fixes"
+        }
+      ]
+    },
     {
       "version": "0.3.75",
       "released": "2026-12-11",
@@ -199,26 +208,17 @@
           "title": "Administrator tests independent of MCP rules; project None"
         }
       ]
-    },
-    {
-      "version": "0.3.55",
-      "released": "2026-12-10",
-      "notes": [
-        {
-          "title": "Administrative tests take the project as context only"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Management pipe switch (off), read proxy, pipe race fixes"
+      "title": "Desktop reads through the service (switch off by default), stopped-service banner"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-11T12:09:23Z",
-  "releaseSequence": 77,
+  "publishedAt": "2026-12-11T12:32:01Z",
+  "releaseSequence": 78,
   "released": "2026-12-11",
   "schemaVersion": 1,
-  "version": "0.3.76"
+  "version": "0.3.77"
 }
