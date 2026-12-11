@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.79/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17240424,
-      "sha256": "199dfa405649aacb69f905e033f270355c798e6e7b40c8925569a1f5b66a8d65",
+      "file": "releases/0.3.80/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17227037,
+      "sha256": "b063f0be74e72a789c8611f09c0e2e9029e01266fec5fd3e15e86bda403a7291",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.79/AriaMCP-Setup.exe",
-      "sizeBytes": 14233636,
-      "sha256": "b6e8a813067f53ec31a03e19476154ffa3168dc559ee6a741cb6d4e417a4b3fd"
+      "file": "releases/0.3.80/AriaMCP-Setup.exe",
+      "sizeBytes": 14233411,
+      "sha256": "a67aa6a24c17b1b5e79956b45170de39dc5e3491e667d3341fa7556f4a289511"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.79/AriaMCP-Portable.zip",
-      "sizeBytes": 16267562,
-      "sha256": "89e7d73cecc9132aea55ed8489f84d8ff0034d45ac887c7471745c5122404932"
+      "file": "releases/0.3.80/AriaMCP-Portable.zip",
+      "sizeBytes": 16268024,
+      "sha256": "f8dd80cb14eba30528647a6b27808a4b139250f8a94dacdca524a7ca887e71cc"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.79",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Navigation icons; Settings gear and Terminal icon"
+        }
+      ]
+    },
     {
       "version": "0.3.78",
       "released": "2026-12-11",
@@ -199,26 +208,17 @@
           "title": "Change Request integrity: duplicates, superseded, full audit"
         }
       ]
-    },
-    {
-      "version": "0.3.58",
-      "released": "2026-12-10",
-      "notes": [
-        {
-          "title": "Phase 2 of dynamic project inheritance"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Navigation icons; Settings gear and Terminal icon"
+      "title": "Settings back in the navigation; footer activity line"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-11T13:00:33Z",
-  "releaseSequence": 80,
+  "publishedAt": "2026-12-11T14:10:39Z",
+  "releaseSequence": 81,
   "released": "2026-12-11",
   "schemaVersion": 1,
-  "version": "0.3.79"
+  "version": "0.3.80"
 }
