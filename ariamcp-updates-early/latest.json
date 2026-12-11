@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.80/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17227037,
-      "sha256": "b063f0be74e72a789c8611f09c0e2e9029e01266fec5fd3e15e86bda403a7291",
+      "file": "releases/0.3.81/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17242988,
+      "sha256": "0da60f90b297682236c7ec5b9a059292f5188358349b47fef7c17d28439e9ff3",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.80/AriaMCP-Setup.exe",
-      "sizeBytes": 14233411,
-      "sha256": "a67aa6a24c17b1b5e79956b45170de39dc5e3491e667d3341fa7556f4a289511"
+      "file": "releases/0.3.81/AriaMCP-Setup.exe",
+      "sizeBytes": 14233151,
+      "sha256": "b8068673ee2f2fd6368f50c330cedb591d5ec41816558e6a4065070631053af5"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.80/AriaMCP-Portable.zip",
-      "sizeBytes": 16268024,
-      "sha256": "f8dd80cb14eba30528647a6b27808a4b139250f8a94dacdca524a7ca887e71cc"
+      "file": "releases/0.3.81/AriaMCP-Portable.zip",
+      "sizeBytes": 16267914,
+      "sha256": "9bc9221d14075abbd1c759ef11ac6d1034b42a8d00e40f5b7dae1e2b4176d4cb"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.80",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Settings back in the navigation; footer activity line"
+        }
+      ]
+    },
     {
       "version": "0.3.79",
       "released": "2026-12-11",
@@ -199,26 +208,17 @@
           "title": "Roles tab: MCP Admin in the tree, collapsed by default, live search"
         }
       ]
-    },
-    {
-      "version": "0.3.59",
-      "released": "2026-12-10",
-      "notes": [
-        {
-          "title": "Change Request integrity: duplicates, superseded, full audit"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Settings back in the navigation; footer activity line"
+      "title": "Roles: three-state permission button"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-11T14:10:39Z",
-  "releaseSequence": 81,
+  "publishedAt": "2026-12-11T14:25:33Z",
+  "releaseSequence": 82,
   "released": "2026-12-11",
   "schemaVersion": 1,
-  "version": "0.3.80"
+  "version": "0.3.81"
 }
