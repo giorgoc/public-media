@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.71/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17117640,
-      "sha256": "232fa8df37a65cf0b4b5c7317d8782e10fc63302808cfe8fc13172bf7bd62046",
+      "file": "releases/0.3.72/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17112382,
+      "sha256": "ca8cf66e44de5cbeb98bb0aa04ddbff8ee469cdbc3ddcdb33740f0f75e45fdfa",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.71/AriaMCP-Setup.exe",
-      "sizeBytes": 14180693,
-      "sha256": "ff08e8f95288e4dbf6fce8283c49d31d0b88e81b1db0c4fcf9e9fda495147f20"
+      "file": "releases/0.3.72/AriaMCP-Setup.exe",
+      "sizeBytes": 14183705,
+      "sha256": "42185afa9831b8f5131d5055140b22b1120e87dff4c8dc15058daa659c694765"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.71/AriaMCP-Portable.zip",
-      "sizeBytes": 16175800,
-      "sha256": "5991c7b938409fc6b96c1a34043e79b97b6ae37c43d33134e932e10181cd3bc8"
+      "file": "releases/0.3.72/AriaMCP-Portable.zip",
+      "sizeBytes": 16184499,
+      "sha256": "c019f8bc95ae046671286577650bd859d552480e618fade4ce122163fe94e8cf"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.71",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Test windows parked; service authority plan in main"
+        }
+      ]
+    },
     {
       "version": "0.3.69",
       "released": "2026-12-11",
@@ -199,26 +208,17 @@
           "title": "A proposal sent again after a rejection keeps its application. System is not a Marketplace card."
         }
       ]
-    },
-    {
-      "version": "0.3.50",
-      "released": "2026-12-08",
-      "notes": [
-        {
-          "title": "File System: list_recursive and folder_size. MCP Admin: get_help."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Test windows parked; service authority plan in main"
+      "title": "Smart project choice in the admin Test"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-11T10:07:14Z",
-  "releaseSequence": 72,
+  "publishedAt": "2026-12-11T10:34:18Z",
+  "releaseSequence": 73,
   "released": "2026-12-11",
   "schemaVersion": 1,
-  "version": "0.3.71"
+  "version": "0.3.72"
 }
