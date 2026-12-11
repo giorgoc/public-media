@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.85/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17282381,
-      "sha256": "fac189718cb4dc0e36209a808fadfbff015454dccd4784843ab8ebc4b9541aee",
+      "file": "releases/0.3.86/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17278169,
+      "sha256": "16e2b91e46dcd04288b772d6d3602cff1021955fa849a27a507e733139535505",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.85/AriaMCP-Setup.exe",
-      "sizeBytes": 14263288,
-      "sha256": "6ba346d239219e0d3cef9607827b17a486a7bd802b135ad30242a23ad4bca326"
+      "file": "releases/0.3.86/AriaMCP-Setup.exe",
+      "sizeBytes": 14267885,
+      "sha256": "e47f942a4b455863c8c16c6a6235af410c8fc31d4320c3f3b4c994fd9186ebfc"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.85/AriaMCP-Portable.zip",
-      "sizeBytes": 16312961,
-      "sha256": "d3af577aeb07f497775a8f8d54c287c842918d9a9a517fb93a93dea7fc89b647"
+      "file": "releases/0.3.86/AriaMCP-Portable.zip",
+      "sizeBytes": 16327101,
+      "sha256": "fe421c774f7f8c27847effe5340e2febfa51e208ee2a2fdf8ab0e03af822b081"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.85",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "0.3.85: agents in many projects (memberships, project_id on every request, Agents page)"
+        }
+      ]
+    },
     {
       "version": "0.3.84",
       "released": "2026-12-11",
@@ -199,26 +208,17 @@
           "title": "Project environment is no longer lost by a stale Edit Project dialog"
         }
       ]
-    },
-    {
-      "version": "0.3.64",
-      "released": "2026-12-10",
-      "notes": [
-        {
-          "title": "Platform tools carry the sys_ prefix"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "0.3.85: agents in many projects (memberships, project_id on every request, Agents page)"
+      "title": "Variable scopes: agent, project and app variables for scripts; Variables tab for agents"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-11T19:09:49Z",
-  "releaseSequence": 86,
+  "publishedAt": "2026-12-11T20:38:14Z",
+  "releaseSequence": 87,
   "released": "2026-12-11",
   "schemaVersion": 1,
-  "version": "0.3.85"
+  "version": "0.3.86"
 }
