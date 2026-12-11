@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.84/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17250281,
-      "sha256": "09fd36d621df87c0860c94bbb076d606c3d3686aa175efcf5074359ece698627",
+      "file": "releases/0.3.85/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17282381,
+      "sha256": "fac189718cb4dc0e36209a808fadfbff015454dccd4784843ab8ebc4b9541aee",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.84/AriaMCP-Setup.exe",
-      "sizeBytes": 14249905,
-      "sha256": "2fa874b9b6f41e89f4b7157a0b81280d2346cd47ae6b2ac99a7f577e548dc7a8"
+      "file": "releases/0.3.85/AriaMCP-Setup.exe",
+      "sizeBytes": 14263288,
+      "sha256": "6ba346d239219e0d3cef9607827b17a486a7bd802b135ad30242a23ad4bca326"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.84/AriaMCP-Portable.zip",
-      "sizeBytes": 16293382,
-      "sha256": "692ed6ea35d1d40755c221f168679e4904a78402a1f46bc75be5c0135f1bfc2e"
+      "file": "releases/0.3.85/AriaMCP-Portable.zip",
+      "sizeBytes": 16312961,
+      "sha256": "d3af577aeb07f497775a8f8d54c287c842918d9a9a517fb93a93dea7fc89b647"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.84",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Data Sources: a Database Tool names Data Source 1 to 10, each project maps its own connection"
+        }
+      ]
+    },
     {
       "version": "0.3.83",
       "released": "2026-12-11",
@@ -199,26 +208,17 @@
           "title": "Platform tools carry the sys_ prefix"
         }
       ]
-    },
-    {
-      "version": "0.3.63",
-      "released": "2026-12-10",
-      "notes": [
-        {
-          "title": "Roles tree: no allowed-tool counts"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Data Sources: a Database Tool names Data Source 1 to 10, each project maps its own connection"
+      "title": "0.3.85: agents in many projects (memberships, project_id on every request, Agents page)"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-11T18:12:11Z",
-  "releaseSequence": 85,
+  "publishedAt": "2026-12-11T19:09:49Z",
+  "releaseSequence": 86,
   "released": "2026-12-11",
   "schemaVersion": 1,
-  "version": "0.3.84"
+  "version": "0.3.85"
 }
