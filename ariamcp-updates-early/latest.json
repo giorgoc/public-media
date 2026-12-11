@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.67/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17115775,
-      "sha256": "0e2ccddc3088484f7039e989a96721a0b72a28b7324a1f0c7f9cd94e1726871e",
+      "file": "releases/0.3.68/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17115899,
+      "sha256": "d8e746627d448e7e4973b6e6186b2e1910e93cffff6010f38e38b4cd7765e0ed",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.67/AriaMCP-Setup.exe",
-      "sizeBytes": 14176271,
-      "sha256": "a197592296e1d70229f48fa7613e0be1674cd7a86445b9e178db3f5e6af03178"
+      "file": "releases/0.3.68/AriaMCP-Setup.exe",
+      "sizeBytes": 14175823,
+      "sha256": "ba75f05a6f78b0c0510860f68a150e44b11bdef65c043782689d9bd027150c60"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.67/AriaMCP-Portable.zip",
-      "sizeBytes": 16175252,
-      "sha256": "ab7baae2ebfb517c17e85793cd900ddac035a0be7229f4c57abfac83c5dd8d8a"
+      "file": "releases/0.3.68/AriaMCP-Portable.zip",
+      "sizeBytes": 16175258,
+      "sha256": "6f34a9df3348d7f3c7562f36381342e4c32eb93d154f5e35e1599ec5c37f5ba3"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.67",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "http_request with HTTP_ALLOWED_DOMAINS and add_http_domain"
+        }
+      ]
+    },
     {
       "version": "0.3.66",
       "released": "2026-12-11",
@@ -199,26 +208,17 @@
           "title": "Short Description is for applications only. MCP Admin: agents can cancel their own pending requests and the category rule for tools under an application is documented. The MCP Admin drawer shows Built-in Tools. Roles: one scrollbar. Labels are no longer selectable."
         }
       ]
-    },
-    {
-      "version": "0.3.47",
-      "released": "2026-12-08",
-      "notes": [
-        {
-          "title": "Edit Project: Roles is one table with a Skill section; no Root row, no notice. Edit Tool and Edit App no longer have a Projects tab."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "http_request with HTTP_ALLOWED_DOMAINS and add_http_domain"
+      "title": "Bell badge says 9+ above 9"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-11T08:48:32Z",
-  "releaseSequence": 69,
+  "publishedAt": "2026-12-11T09:26:46Z",
+  "releaseSequence": 70,
   "released": "2026-12-11",
   "schemaVersion": 1,
-  "version": "0.3.67"
+  "version": "0.3.68"
 }
