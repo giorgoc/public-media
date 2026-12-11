@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.73/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17136128,
-      "sha256": "421d36d4fa6c4d56f13bec0ecc3325f05aba9eb18493b54e7560ff0b056ab4f2",
+      "file": "releases/0.3.74/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17136709,
+      "sha256": "4b24ffd54c07082d9447d0656fb3423a5e0854e219890d8cfc50bf599ade97f1",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.73/AriaMCP-Setup.exe",
-      "sizeBytes": 14200899,
-      "sha256": "2995249ac311a1cca7df36928e5a81b50eacb327ee5d00f5509748dfdf5fecc0"
+      "file": "releases/0.3.74/AriaMCP-Setup.exe",
+      "sizeBytes": 14197901,
+      "sha256": "66810bd09242945106bfcc739869555d5fd4fcacc86e86f519ca8922e55354c7"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.73/AriaMCP-Portable.zip",
-      "sizeBytes": 16211680,
-      "sha256": "0df95a3dfaed598bbd1762d5dbc88dd5d0b65c42057447c6f8da3f5283549978"
+      "file": "releases/0.3.74/AriaMCP-Portable.zip",
+      "sizeBytes": 16211436,
+      "sha256": "0d1cd8dea65a1ba7aad0fbe8a5b05c1e5ea24500d6cd290cfa6004bdfb46085a"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.73",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Native HTTP Tool"
+        }
+      ]
+    },
     {
       "version": "0.3.72",
       "released": "2026-12-11",
@@ -199,26 +208,17 @@
           "title": "Tool Tests and version tests run in the Windows service, with the execution context and account shown"
         }
       ]
-    },
-    {
-      "version": "0.3.52",
-      "released": "2026-12-09",
-      "notes": [
-        {
-          "title": "An application may have no tools; its tools are separate proposals approved on their own"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Native HTTP Tool"
+      "title": "Operation table of the management API (no behaviour change)"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-11T10:56:20Z",
-  "releaseSequence": 74,
+  "publishedAt": "2026-12-11T11:00:49Z",
+  "releaseSequence": 75,
   "released": "2026-12-11",
   "schemaVersion": 1,
-  "version": "0.3.73"
+  "version": "0.3.74"
 }
