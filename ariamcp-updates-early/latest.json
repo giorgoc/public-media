@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.82/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17261855,
-      "sha256": "01b387d6261f000657a4b4194784e9e489e6c93f06e1a9cd899a6189756d5b3f",
+      "file": "releases/0.3.83/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17248528,
+      "sha256": "e3cb93503f2f2ca2cdd331be2ba0682486b90fa00ac6179d58b74f15681af5f2",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.82/AriaMCP-Setup.exe",
-      "sizeBytes": 14255047,
-      "sha256": "8e33a509f49ff58381db46da6fdfeb9bbc77173145f8c42c870d69efe16afaeb"
+      "file": "releases/0.3.83/AriaMCP-Setup.exe",
+      "sizeBytes": 14258016,
+      "sha256": "26580e420694c2e45ccb6e1d489751e3fc8e9caf25a388396500f385af27118f"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.82/AriaMCP-Portable.zip",
-      "sizeBytes": 16288683,
-      "sha256": "4bda238bd944a867ded671b086037a2b6de2d2ebf835773355ea302006edd3a9"
+      "file": "releases/0.3.83/AriaMCP-Portable.zip",
+      "sizeBytes": 16288924,
+      "sha256": "c604aa9eec16cc6a8470ddf3c6f6524571e53641a697809c36bbc107af44e45b"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.82",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Service authority phase 3 part 1 (switch off)"
+        }
+      ]
+    },
     {
       "version": "0.3.81",
       "released": "2026-12-11",
@@ -199,26 +208,17 @@
           "title": "The five legacy management tools are no longer listed; mcp_admin is the only administrative surface"
         }
       ]
-    },
-    {
-      "version": "0.3.61",
-      "released": "2026-12-10",
-      "notes": [
-        {
-          "title": "MCP Admin is a built-in Discovery Tool (mcp_admin) with the administrative tools under it"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Service authority phase 3 part 1 (switch off)"
+      "title": "Tree View Install/Uninstall; Roles follows Apps tab"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-11T15:08:43Z",
-  "releaseSequence": 83,
+  "publishedAt": "2026-12-11T15:17:31Z",
+  "releaseSequence": 84,
   "released": "2026-12-11",
   "schemaVersion": 1,
-  "version": "0.3.82"
+  "version": "0.3.83"
 }
