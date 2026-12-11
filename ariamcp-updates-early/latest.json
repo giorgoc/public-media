@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.65/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17122470,
-      "sha256": "5904b3c38a8b31d8062a3bd25f9735f24b9bf2582fff9421c76aa045dc6dbcf7",
+      "file": "releases/0.3.66/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17122834,
+      "sha256": "fd0963dad077502c212f47c3cabfb145c9d0a7ddc4bf37d5360b76a115dcc47a",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.65/AriaMCP-Setup.exe",
-      "sizeBytes": 14172690,
-      "sha256": "1744b5be287cea3b1116c52af09be409cbb3882333114225e1b8277e7bdcfa63"
+      "file": "releases/0.3.66/AriaMCP-Setup.exe",
+      "sizeBytes": 14171881,
+      "sha256": "dc412b13d868d8b641a024f86f0ebb11a8fff79aa3ec89c9df45ca0038f4350e"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.65/AriaMCP-Portable.zip",
-      "sizeBytes": 16167374,
-      "sha256": "9c87824506adb7c7dbc0074ffe81973fc74beb74408c2bcf166bb4704629f158"
+      "file": "releases/0.3.66/AriaMCP-Portable.zip",
+      "sizeBytes": 16167401,
+      "sha256": "8e758320bf65a9bdfeb4ea50dd7583f1d2086fe4a8246e3a9355d9d17eae3804"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.65",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Project environment is no longer lost by a stale Edit Project dialog"
+        }
+      ]
+    },
     {
       "version": "0.3.64",
       "released": "2026-12-10",
@@ -202,26 +211,17 @@
           "title": "Roles tab: two states only (checked or not), a lighter check for a group that is only visible, and a count of the allowed tools per group"
         }
       ]
-    },
-    {
-      "version": "0.3.45",
-      "released": "2026-12-08",
-      "notes": [
-        {
-          "title": "Skills: the Title field fills the row beside Enable in Add and Edit Skill"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Project environment is no longer lost by a stale Edit Project dialog"
+      "title": "Edit a variable value in a larger box"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-11T07:53:57Z",
-  "releaseSequence": 67,
+  "publishedAt": "2026-12-11T08:19:27Z",
+  "releaseSequence": 68,
   "released": "2026-12-11",
   "schemaVersion": 1,
-  "version": "0.3.65"
+  "version": "0.3.66"
 }
