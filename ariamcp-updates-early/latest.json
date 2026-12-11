@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.74/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17136709,
-      "sha256": "4b24ffd54c07082d9447d0656fb3423a5e0854e219890d8cfc50bf599ade97f1",
+      "file": "releases/0.3.75/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17131139,
+      "sha256": "d6fd9f0023e39e0b91732a10c2e016455b927af4b4d49bcaa75276ce51de666b",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.74/AriaMCP-Setup.exe",
-      "sizeBytes": 14197901,
-      "sha256": "66810bd09242945106bfcc739869555d5fd4fcacc86e86f519ca8922e55354c7"
+      "file": "releases/0.3.75/AriaMCP-Setup.exe",
+      "sizeBytes": 14200521,
+      "sha256": "e0cb7f402d81b505a00ccacba07e094a35182e1308c7f91181d676633c5a16ac"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.74/AriaMCP-Portable.zip",
-      "sizeBytes": 16211436,
-      "sha256": "0d1cd8dea65a1ba7aad0fbe8a5b05c1e5ea24500d6cd290cfa6004bdfb46085a"
+      "file": "releases/0.3.75/AriaMCP-Portable.zip",
+      "sizeBytes": 16212000,
+      "sha256": "e275c6d453a1eacf73a8450d80f271c20462f9e0ab18c22b97b1e0219263f978"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.74",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Operation table of the management API (no behaviour change)"
+        }
+      ]
+    },
     {
       "version": "0.3.73",
       "released": "2026-12-11",
@@ -199,26 +208,17 @@
           "title": "Unsaved drafts are tested in the Windows service; service audit log"
         }
       ]
-    },
-    {
-      "version": "0.3.53",
-      "released": "2026-12-09",
-      "notes": [
-        {
-          "title": "Tool Tests and version tests run in the Windows service, with the execution context and account shown"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Operation table of the management API (no behaviour change)"
+      "title": "Management protocol and pipe harness (not started, no behaviour change)"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-11T11:00:49Z",
-  "releaseSequence": 75,
+  "publishedAt": "2026-12-11T11:29:23Z",
+  "releaseSequence": 76,
   "released": "2026-12-11",
   "schemaVersion": 1,
-  "version": "0.3.74"
+  "version": "0.3.75"
 }
