@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.83/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17248528,
-      "sha256": "e3cb93503f2f2ca2cdd331be2ba0682486b90fa00ac6179d58b74f15681af5f2",
+      "file": "releases/0.3.84/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17250281,
+      "sha256": "09fd36d621df87c0860c94bbb076d606c3d3686aa175efcf5074359ece698627",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.83/AriaMCP-Setup.exe",
-      "sizeBytes": 14258016,
-      "sha256": "26580e420694c2e45ccb6e1d489751e3fc8e9caf25a388396500f385af27118f"
+      "file": "releases/0.3.84/AriaMCP-Setup.exe",
+      "sizeBytes": 14249905,
+      "sha256": "2fa874b9b6f41e89f4b7157a0b81280d2346cd47ae6b2ac99a7f577e548dc7a8"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.83/AriaMCP-Portable.zip",
-      "sizeBytes": 16288924,
-      "sha256": "c604aa9eec16cc6a8470ddf3c6f6524571e53641a697809c36bbc107af44e45b"
+      "file": "releases/0.3.84/AriaMCP-Portable.zip",
+      "sizeBytes": 16293382,
+      "sha256": "692ed6ea35d1d40755c221f168679e4904a78402a1f46bc75be5c0135f1bfc2e"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.83",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Tree View Install/Uninstall; Roles follows Apps tab"
+        }
+      ]
+    },
     {
       "version": "0.3.82",
       "released": "2026-12-11",
@@ -199,26 +208,17 @@
           "title": "Roles tree: no allowed-tool counts"
         }
       ]
-    },
-    {
-      "version": "0.3.62",
-      "released": "2026-12-10",
-      "notes": [
-        {
-          "title": "The five legacy management tools are no longer listed; mcp_admin is the only administrative surface"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Tree View Install/Uninstall; Roles follows Apps tab"
+      "title": "Data Sources: a Database Tool names Data Source 1 to 10, each project maps its own connection"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-11T15:17:31Z",
-  "releaseSequence": 84,
+  "publishedAt": "2026-12-11T18:12:11Z",
+  "releaseSequence": 85,
   "released": "2026-12-11",
   "schemaVersion": 1,
-  "version": "0.3.83"
+  "version": "0.3.84"
 }
