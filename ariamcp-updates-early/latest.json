@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.95/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17335077,
-      "sha256": "55776579274cef4d7f965b7af12145a8deb5a3a1879e91c7c08d67a3287753b2",
+      "file": "releases/0.3.96/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17361345,
+      "sha256": "d564c0b34be34efd0cacee1c00a383531090d1344c0f655eb3a7f3bac2c70b52",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.95/AriaMCP-Setup.exe",
-      "sizeBytes": 14289359,
-      "sha256": "b01d08a28004505f3c9eac4ae8da97cce7e395132a0f961ab2f9db66a33f2925"
+      "file": "releases/0.3.96/AriaMCP-Setup.exe",
+      "sizeBytes": 14305430,
+      "sha256": "43cf7fedfaea8463641b6c69a637cc78703044d8a9f7b89f78c554f24f9e4d92"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.95/AriaMCP-Portable.zip",
-      "sizeBytes": 16353436,
-      "sha256": "7b558a40a4e0ae990f6acb6344c3f01e70e1ae68b848f989ee79216e56a38021"
+      "file": "releases/0.3.96/AriaMCP-Portable.zip",
+      "sizeBytes": 16389752,
+      "sha256": "331faa0a6f8502d041d41603613cafccf8686813b4c2a35902209ee466b7a58f"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.95",
+      "released": "2026-12-12",
+      "notes": [
+        {
+          "title": "MCP 2026-07-28 support; a stopped service blocks the app with Start it now"
+        }
+      ]
+    },
     {
       "version": "0.3.94",
       "released": "2026-12-12",
@@ -194,26 +203,17 @@
           "title": "Smart project choice in the admin Test"
         }
       ]
-    },
-    {
-      "version": "0.3.71",
-      "released": "2026-12-11",
-      "notes": [
-        {
-          "title": "Test windows parked; service authority plan in main"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "MCP 2026-07-28 support; a stopped service blocks the app with Start it now"
+      "title": "Service authority phase 3: writes of accounts, projects, settings and more can go through the service (switch off by default)"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-12T12:24:39Z",
-  "releaseSequence": 92,
+  "publishedAt": "2026-12-12T14:56:29Z",
+  "releaseSequence": 93,
   "released": "2026-12-12",
   "schemaVersion": 1,
-  "version": "0.3.95"
+  "version": "0.3.96"
 }
