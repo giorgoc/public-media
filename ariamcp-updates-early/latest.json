@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.94/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17295547,
-      "sha256": "12d0e7e5082c2114e6d30f593db760a3182b41c6cb8b138ee83478835e0a285c",
+      "file": "releases/0.3.95/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17335077,
+      "sha256": "55776579274cef4d7f965b7af12145a8deb5a3a1879e91c7c08d67a3287753b2",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.94/AriaMCP-Setup.exe",
-      "sizeBytes": 14286279,
-      "sha256": "fef405f333666be5cb5bdb9cb5a56117cc6d1265cd962596d7537f6561cf7e04"
+      "file": "releases/0.3.95/AriaMCP-Setup.exe",
+      "sizeBytes": 14289359,
+      "sha256": "b01d08a28004505f3c9eac4ae8da97cce7e395132a0f961ab2f9db66a33f2925"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.94/AriaMCP-Portable.zip",
-      "sizeBytes": 16345609,
-      "sha256": "21deb7d6e6130df6f30518d3c124fbf7a1e4c5f77bac898edb64e12ba8342499"
+      "file": "releases/0.3.95/AriaMCP-Portable.zip",
+      "sizeBytes": 16353436,
+      "sha256": "7b558a40a4e0ae990f6acb6344c3f01e70e1ae68b848f989ee79216e56a38021"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.94",
+      "released": "2026-12-12",
+      "notes": [
+        {
+          "title": "Footer terminal line types every message with a blinking cursor; DevFlow motion and grey colours"
+        }
+      ]
+    },
     {
       "version": "0.3.92",
       "released": "2026-12-12",
@@ -194,26 +203,17 @@
           "title": "Test windows parked; service authority plan in main"
         }
       ]
-    },
-    {
-      "version": "0.3.69",
-      "released": "2026-12-11",
-      "notes": [
-        {
-          "title": "Bell counts only today's unread"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Footer terminal line types every message with a blinking cursor; DevFlow motion and grey colours"
+      "title": "MCP 2026-07-28 support; a stopped service blocks the app with Start it now"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-12T11:45:15Z",
-  "releaseSequence": 91,
+  "publishedAt": "2026-12-12T12:24:39Z",
+  "releaseSequence": 92,
   "released": "2026-12-12",
   "schemaVersion": 1,
-  "version": "0.3.94"
+  "version": "0.3.95"
 }
