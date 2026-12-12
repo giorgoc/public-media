@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.103/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19230764,
-      "sha256": "3639091e50b6a40c1abad33f376b65158c1e853fe7327bcba3df230ee68643c5",
+      "file": "releases/0.3.105/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19268005,
+      "sha256": "09de2954413751dc6b5a70d6541f7270429e93994c3356bb1bed6a56bb205626",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.103/AriaMCP-Setup.exe",
-      "sizeBytes": 15697533,
-      "sha256": "66bada35228dfcdb834771d322c74c3d0384db36146509024b0d4beefb56d9e6"
+      "file": "releases/0.3.105/AriaMCP-Setup.exe",
+      "sizeBytes": 15702261,
+      "sha256": "7187baf7fc8fc7517b5fbc2e6fd3434b3fdc3f24bd1c99737e98a114fcd90761"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.103/AriaMCP-Portable.zip",
-      "sizeBytes": 18192043,
-      "sha256": "4dae56c0a5aed831d0906574ee9ebb82f32db4c2d9882f6d1933f74f65d381bd"
+      "file": "releases/0.3.105/AriaMCP-Portable.zip",
+      "sizeBytes": 18201548,
+      "sha256": "b53121943966d5ebab0046a1143dca3f898ecda1680ee2774f8cd40c98018654"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.103",
+      "released": "2026-12-12",
+      "notes": [
+        {
+          "title": "Monitoring: Search button, scrolling table; code viewer"
+        }
+      ]
+    },
     {
       "version": "0.3.101",
       "released": "2026-12-12",
@@ -194,26 +203,17 @@
           "title": "Desktop reads through the service (switch off by default), stopped-service banner"
         }
       ]
-    },
-    {
-      "version": "0.3.76",
-      "released": "2026-12-11",
-      "notes": [
-        {
-          "title": "Management pipe switch (off), read proxy, pipe race fixes"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Monitoring: Search button, scrolling table; code viewer"
+      "title": "Year/month activity folders, old logs stored in SQLite, Old Log Files card"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-12T21:46:07Z",
-  "releaseSequence": 97,
+  "publishedAt": "2026-12-12T22:03:09Z",
+  "releaseSequence": 98,
   "released": "2026-12-12",
   "schemaVersion": 1,
-  "version": "0.3.103"
+  "version": "0.3.105"
 }
