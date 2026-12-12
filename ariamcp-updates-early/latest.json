@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.99/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19190791,
-      "sha256": "9bae14a893fdb8dd883a162cbecd34c99ecf79ef0691f0d6238c723c4607ff07",
+      "file": "releases/0.3.101/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19206870,
+      "sha256": "2aab8fb65d0f08cc14a47d36e61de1cc1b7787aeed4603919092703ca4e00b2b",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.99/AriaMCP-Setup.exe",
-      "sizeBytes": 15698102,
-      "sha256": "095cd871a6ff508819d4b44e752ff8ddfe8e767d61fe33c8899f06d3d1764f4a"
+      "file": "releases/0.3.101/AriaMCP-Setup.exe",
+      "sizeBytes": 15698113,
+      "sha256": "460f072f8817fdc52cc52a92e96ef76078589113ecc812677244cd768d0e88dc"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.99/AriaMCP-Portable.zip",
-      "sizeBytes": 18190479,
-      "sha256": "637c6c5cb0c6377a56a8625900b05123ae40d5c6b10ee646db5fc2fb8a244f64"
+      "file": "releases/0.3.101/AriaMCP-Portable.zip",
+      "sizeBytes": 18190427,
+      "sha256": "3a16300bd466012325f2338e10169b8b2865d96aebfb3997fb752d904b3cba65"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.99",
+      "released": "2026-12-12",
+      "notes": [
+        {
+          "title": "SQLite activity store and Monitoring page; protect-data tool (off)"
+        }
+      ]
+    },
     {
       "version": "0.3.97",
       "released": "2026-12-12",
@@ -194,26 +203,17 @@
           "title": "Management protocol and pipe harness (not started, no behaviour change)"
         }
       ]
-    },
-    {
-      "version": "0.3.74",
-      "released": "2026-12-11",
-      "notes": [
-        {
-          "title": "Operation table of the management API (no behaviour change)"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "SQLite activity store and Monitoring page; protect-data tool (off)"
+      "title": "go.mod fix, logging test fix, SQLite activity"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-12T16:09:40Z",
-  "releaseSequence": 95,
+  "publishedAt": "2026-12-12T18:14:22Z",
+  "releaseSequence": 96,
   "released": "2026-12-12",
   "schemaVersion": 1,
-  "version": "0.3.99"
+  "version": "0.3.101"
 }
