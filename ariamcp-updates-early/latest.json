@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.87/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17324859,
-      "sha256": "891918cc48c6b447ed249634855920bbc71efccb1c739bd7f56683f82790afe0",
+      "file": "releases/0.3.92/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17296150,
+      "sha256": "d1f36118cd27d9abff324fb384225ab03dc06928a53c34cf5e9d91754b2c1e40",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,34 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.87/AriaMCP-Setup.exe",
-      "sizeBytes": 14274598,
-      "sha256": "9aa981cb481c1769bf3974094779bc366d2ad3928b161043b6839763876b9726"
+      "file": "releases/0.3.92/AriaMCP-Setup.exe",
+      "sizeBytes": 14282682,
+      "sha256": "c718ff1d3793a318595fea8e558bae435d1076b41bd9725d6421bf01b8e1a843"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.87/AriaMCP-Portable.zip",
-      "sizeBytes": 16333462,
-      "sha256": "e1b46608f4ca006b8d1e0af560772404d8c1c6c665848149969541df72eea8ab"
+      "file": "releases/0.3.92/AriaMCP-Portable.zip",
+      "sizeBytes": 16345469,
+      "sha256": "346b47d4a6326891ac9a493faf13552e87961376c1d1171ef2cd80f5d7e2abe0"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.91",
+      "released": "2026-12-12"
+    },
+    {
+      "version": "0.3.87",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Agent Data Sources: connections and Data Sources per agent, scope groups in the SQL tool editor, Agent choice in Run Test"
+        }
+      ]
+    },
     {
       "version": "0.3.86",
       "released": "2026-12-11",
@@ -190,35 +203,17 @@
           "title": "Bell badge says 9+ above 9"
         }
       ]
-    },
-    {
-      "version": "0.3.67",
-      "released": "2026-12-11",
-      "notes": [
-        {
-          "title": "http_request with HTTP_ALLOWED_DOMAINS and add_http_domain"
-        }
-      ]
-    },
-    {
-      "version": "0.3.66",
-      "released": "2026-12-11",
-      "notes": [
-        {
-          "title": "Edit a variable value in a larger box"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Agent Data Sources: connections and Data Sources per agent, scope groups in the SQL tool editor, Agent choice in Run Test"
+      "title": "DevFlow: slim scrollbars, double-click launcher (plus 0.3.88 to 0.3.91)"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-11T21:11:56Z",
-  "releaseSequence": 88,
-  "released": "2026-12-11",
+  "publishedAt": "2026-12-12T11:35:04Z",
+  "releaseSequence": 90,
+  "released": "2026-12-12",
   "schemaVersion": 1,
-  "version": "0.3.87"
+  "version": "0.3.92"
 }
