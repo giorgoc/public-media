@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.92/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17296150,
-      "sha256": "d1f36118cd27d9abff324fb384225ab03dc06928a53c34cf5e9d91754b2c1e40",
+      "file": "releases/0.3.94/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17295547,
+      "sha256": "12d0e7e5082c2114e6d30f593db760a3182b41c6cb8b138ee83478835e0a285c",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.92/AriaMCP-Setup.exe",
-      "sizeBytes": 14282682,
-      "sha256": "c718ff1d3793a318595fea8e558bae435d1076b41bd9725d6421bf01b8e1a843"
+      "file": "releases/0.3.94/AriaMCP-Setup.exe",
+      "sizeBytes": 14286279,
+      "sha256": "fef405f333666be5cb5bdb9cb5a56117cc6d1265cd962596d7537f6561cf7e04"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.92/AriaMCP-Portable.zip",
-      "sizeBytes": 16345469,
-      "sha256": "346b47d4a6326891ac9a493faf13552e87961376c1d1171ef2cd80f5d7e2abe0"
+      "file": "releases/0.3.94/AriaMCP-Portable.zip",
+      "sizeBytes": 16345609,
+      "sha256": "21deb7d6e6130df6f30518d3c124fbf7a1e4c5f77bac898edb64e12ba8342499"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.92",
+      "released": "2026-12-12",
+      "notes": [
+        {
+          "title": "DevFlow: slim scrollbars, double-click launcher (plus 0.3.88 to 0.3.91)"
+        }
+      ]
+    },
     {
       "version": "0.3.91",
       "released": "2026-12-12"
@@ -194,26 +203,17 @@
           "title": "Bell counts only today's unread"
         }
       ]
-    },
-    {
-      "version": "0.3.68",
-      "released": "2026-12-11",
-      "notes": [
-        {
-          "title": "Bell badge says 9+ above 9"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "DevFlow: slim scrollbars, double-click launcher (plus 0.3.88 to 0.3.91)"
+      "title": "Footer terminal line types every message with a blinking cursor; DevFlow motion and grey colours"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-12T11:35:04Z",
-  "releaseSequence": 90,
+  "publishedAt": "2026-12-12T11:45:15Z",
+  "releaseSequence": 91,
   "released": "2026-12-12",
   "schemaVersion": 1,
-  "version": "0.3.92"
+  "version": "0.3.94"
 }
