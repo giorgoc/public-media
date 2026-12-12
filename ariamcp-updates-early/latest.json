@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.97/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17335701,
-      "sha256": "1ba9dfd197a779c79daab9b9af3219b77e99df34855b8c7959b31db5f7297cb0",
+      "file": "releases/0.3.99/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19190791,
+      "sha256": "9bae14a893fdb8dd883a162cbecd34c99ecf79ef0691f0d6238c723c4607ff07",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.97/AriaMCP-Setup.exe",
-      "sizeBytes": 14306589,
-      "sha256": "f2c96e8ef71c1a7aad11afef42ddf9874d7baec2fa042e95ef6e025e23a527d0"
+      "file": "releases/0.3.99/AriaMCP-Setup.exe",
+      "sizeBytes": 15698102,
+      "sha256": "095cd871a6ff508819d4b44e752ff8ddfe8e767d61fe33c8899f06d3d1764f4a"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.97/AriaMCP-Portable.zip",
-      "sizeBytes": 16390224,
-      "sha256": "5361ee22c6d453e9506bd263e95ca924bb0421367c8e4807324ca20ae466c363"
+      "file": "releases/0.3.99/AriaMCP-Portable.zip",
+      "sizeBytes": 18190479,
+      "sha256": "637c6c5cb0c6377a56a8625900b05123ae40d5c6b10ee646db5fc2fb8a244f64"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.97",
+      "released": "2026-12-12",
+      "notes": [
+        {
+          "title": "Footer line faster; Roles sub tabs; agent tab simplifications"
+        }
+      ]
+    },
     {
       "version": "0.3.96",
       "released": "2026-12-12",
@@ -194,26 +203,17 @@
           "title": "Operation table of the management API (no behaviour change)"
         }
       ]
-    },
-    {
-      "version": "0.3.73",
-      "released": "2026-12-11",
-      "notes": [
-        {
-          "title": "Native HTTP Tool"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Footer line faster; Roles sub tabs; agent tab simplifications"
+      "title": "SQLite activity store and Monitoring page; protect-data tool (off)"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-12T15:40:35Z",
-  "releaseSequence": 94,
+  "publishedAt": "2026-12-12T16:09:40Z",
+  "releaseSequence": 95,
   "released": "2026-12-12",
   "schemaVersion": 1,
-  "version": "0.3.97"
+  "version": "0.3.99"
 }
