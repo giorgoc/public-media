@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.96/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 17361345,
-      "sha256": "d564c0b34be34efd0cacee1c00a383531090d1344c0f655eb3a7f3bac2c70b52",
+      "file": "releases/0.3.97/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 17335701,
+      "sha256": "1ba9dfd197a779c79daab9b9af3219b77e99df34855b8c7959b31db5f7297cb0",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.96/AriaMCP-Setup.exe",
-      "sizeBytes": 14305430,
-      "sha256": "43cf7fedfaea8463641b6c69a637cc78703044d8a9f7b89f78c554f24f9e4d92"
+      "file": "releases/0.3.97/AriaMCP-Setup.exe",
+      "sizeBytes": 14306589,
+      "sha256": "f2c96e8ef71c1a7aad11afef42ddf9874d7baec2fa042e95ef6e025e23a527d0"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.96/AriaMCP-Portable.zip",
-      "sizeBytes": 16389752,
-      "sha256": "331faa0a6f8502d041d41603613cafccf8686813b4c2a35902209ee466b7a58f"
+      "file": "releases/0.3.97/AriaMCP-Portable.zip",
+      "sizeBytes": 16390224,
+      "sha256": "5361ee22c6d453e9506bd263e95ca924bb0421367c8e4807324ca20ae466c363"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.96",
+      "released": "2026-12-12",
+      "notes": [
+        {
+          "title": "Service authority phase 3: writes of accounts, projects, settings and more can go through the service (switch off by default)"
+        }
+      ]
+    },
     {
       "version": "0.3.95",
       "released": "2026-12-12",
@@ -194,26 +203,17 @@
           "title": "Native HTTP Tool"
         }
       ]
-    },
-    {
-      "version": "0.3.72",
-      "released": "2026-12-11",
-      "notes": [
-        {
-          "title": "Smart project choice in the admin Test"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Service authority phase 3: writes of accounts, projects, settings and more can go through the service (switch off by default)"
+      "title": "Footer line faster; Roles sub tabs; agent tab simplifications"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-12T14:56:29Z",
-  "releaseSequence": 93,
+  "publishedAt": "2026-12-12T15:40:35Z",
+  "releaseSequence": 94,
   "released": "2026-12-12",
   "schemaVersion": 1,
-  "version": "0.3.96"
+  "version": "0.3.97"
 }
