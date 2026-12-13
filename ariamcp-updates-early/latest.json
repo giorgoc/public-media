@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.119/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19937760,
-      "sha256": "b9aaf61ba45bd7e3d58bdad531ce0e4c631b2227eb43983cc5978aac9adc2e8f",
+      "file": "releases/0.3.120/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19938029,
+      "sha256": "a9bcad5d5e216d27c70a5ea20ec58e5bd5588a7403156af1fe07e4d633f80220",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.119/AriaMCP-Setup.exe",
-      "sizeBytes": 16267899,
-      "sha256": "adc5e57256cce7e4d50d3f3ba50d27046635f09b6c4a8b31c1b317ab6f60b66e"
+      "file": "releases/0.3.120/AriaMCP-Setup.exe",
+      "sizeBytes": 16267862,
+      "sha256": "1236d5bbfd03e35186f1576049ceb5a97c103aad15540969c43b1bc223eab79d"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.119/AriaMCP-Portable.zip",
-      "sizeBytes": 18872333,
-      "sha256": "c7a45e6eed647c02c330e7025578327e28a73410a89c1a6cebf5e10783911a70"
+      "file": "releases/0.3.120/AriaMCP-Portable.zip",
+      "sizeBytes": 18872425,
+      "sha256": "e3ff8a2c1369b9e21336f5a8d3bfd482d93d13ca71b077c3b1489eee03ad4b18"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.119",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Terminal types new log lines out"
+        }
+      ]
+    },
     {
       "version": "0.3.118",
       "released": "2026-12-13",
@@ -199,26 +208,17 @@
           "title": "Footer terminal line types every message with a blinking cursor; DevFlow motion and grey colours"
         }
       ]
-    },
-    {
-      "version": "0.3.92",
-      "released": "2026-12-12",
-      "notes": [
-        {
-          "title": "DevFlow: slim scrollbars, double-click launcher (plus 0.3.88 to 0.3.91)"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Terminal types new log lines out"
+      "title": "Academy: no warning for an empty Cloud Academy"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-13T20:28:50Z",
-  "releaseSequence": 110,
+  "publishedAt": "2026-12-13T21:07:56Z",
+  "releaseSequence": 111,
   "released": "2026-12-13",
   "schemaVersion": 1,
-  "version": "0.3.119"
+  "version": "0.3.120"
 }
