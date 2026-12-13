@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.109/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19287034,
-      "sha256": "f08049815ea62ccaca386258da828120e26157f9429e5d4d80b3deb1e5c0a362",
+      "file": "releases/0.3.110/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19395690,
+      "sha256": "955fa2afd6f709320705a7da1c3f7ae89c35a9e6d1fbb9e9ec1c6b8c7a847676",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.109/AriaMCP-Setup.exe",
-      "sizeBytes": 15730815,
-      "sha256": "1c46899860d00df8b43822d80a078fba736f0b9e223cc9bb639e178ab29bfeda"
+      "file": "releases/0.3.110/AriaMCP-Setup.exe",
+      "sizeBytes": 15776336,
+      "sha256": "b441a451d028adab1d1457e7890d0199de490872ec61475b9f3acdd5df742231"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.109/AriaMCP-Portable.zip",
-      "sizeBytes": 18228555,
-      "sha256": "acc37e3a6bf90b5816109513e58f0ca70f72c56d8ddd8b15ade1f458b159f029"
+      "file": "releases/0.3.110/AriaMCP-Portable.zip",
+      "sizeBytes": 18307306,
+      "sha256": "a9f4f669aab356cb6ff8332726ffc12b3dd8ed96b742c1caa5caca12b937766c"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.109",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Expertise: agent tools (discover, search, get resource), MCP Admin for the Academy, Skills retired"
+        }
+      ]
+    },
     {
       "version": "0.3.108",
       "released": "2026-12-13",
@@ -194,26 +203,17 @@
           "title": "Settings back in the navigation; footer activity line"
         }
       ]
-    },
-    {
-      "version": "0.3.79",
-      "released": "2026-12-11",
-      "notes": [
-        {
-          "title": "Navigation icons; Settings gear and Terminal icon"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Expertise: agent tools (discover, search, get resource), MCP Admin for the Academy, Skills retired"
+      "title": "Expertise: Provider distribution, export and import, Cloud Academy; the page is called Academy"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-13T11:33:05Z",
-  "releaseSequence": 100,
+  "publishedAt": "2026-12-13T12:05:48Z",
+  "releaseSequence": 101,
   "released": "2026-12-13",
   "schemaVersion": 1,
-  "version": "0.3.109"
+  "version": "0.3.110"
 }
