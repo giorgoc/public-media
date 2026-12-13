@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.121/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19943448,
-      "sha256": "7f46076a46235d6b8c8106f89ac740335729541ecc629bc3d7070e60e85a1617",
+      "file": "releases/0.3.122/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19887099,
+      "sha256": "22acfce601e86a4a5d7d1e6cf5b9267c28ba94130499ef6f77f7f2f13081ab21",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.121/AriaMCP-Setup.exe",
-      "sizeBytes": 16262798,
-      "sha256": "a1f629ff0361ba05c91738733266877d2eb277d2a862a21911735584dc0d741c"
+      "file": "releases/0.3.122/AriaMCP-Setup.exe",
+      "sizeBytes": 16261922,
+      "sha256": "0e0ef2ed5007a753c97b1aea66b255f8f135469b8229d732943e2619521271b2"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.121/AriaMCP-Portable.zip",
-      "sizeBytes": 18872337,
-      "sha256": "aae6574b4b005107f504d0f1f0d9e2bbd61863f25b535e4ebcaaba87f319f95e"
+      "file": "releases/0.3.122/AriaMCP-Portable.zip",
+      "sizeBytes": 18873536,
+      "sha256": "616faaa3ac5c192994f26ccab49f50f8d83d3e09100257cf099dcafa5cf8d4d9"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.121",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Toolkit and Cloud Toolkit naming, Academy first in the menu"
+        }
+      ]
+    },
     {
       "version": "0.3.120",
       "released": "2026-12-13",
@@ -199,26 +208,17 @@
           "title": "Service authority phase 3: writes of accounts, projects, settings and more can go through the service (switch off by default)"
         }
       ]
-    },
-    {
-      "version": "0.3.95",
-      "released": "2026-12-12",
-      "notes": [
-        {
-          "title": "MCP 2026-07-28 support; a stopped service blocks the app with Start it now"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Toolkit and Cloud Toolkit naming, Academy first in the menu"
+      "title": "Human Owner of an agent"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-13T21:35:30Z",
-  "releaseSequence": 112,
+  "publishedAt": "2026-12-13T21:42:04Z",
+  "releaseSequence": 113,
   "released": "2026-12-13",
   "schemaVersion": 1,
-  "version": "0.3.121"
+  "version": "0.3.122"
 }
