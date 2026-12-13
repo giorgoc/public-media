@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.110/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19395690,
-      "sha256": "955fa2afd6f709320705a7da1c3f7ae89c35a9e6d1fbb9e9ec1c6b8c7a847676",
+      "file": "releases/0.3.111/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19359524,
+      "sha256": "c19ad89af1bf954a973758c9ca5e6e6ec98fcd7d864b5647f04e21fc38f3ea94",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.110/AriaMCP-Setup.exe",
-      "sizeBytes": 15776336,
-      "sha256": "b441a451d028adab1d1457e7890d0199de490872ec61475b9f3acdd5df742231"
+      "file": "releases/0.3.111/AriaMCP-Setup.exe",
+      "sizeBytes": 15778726,
+      "sha256": "ae7dbb3354d4c21845f90999a32ac7e984392f2d789759f5a7f15dd0e2b36080"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.110/AriaMCP-Portable.zip",
-      "sizeBytes": 18307306,
-      "sha256": "a9f4f669aab356cb6ff8332726ffc12b3dd8ed96b742c1caa5caca12b937766c"
+      "file": "releases/0.3.111/AriaMCP-Portable.zip",
+      "sizeBytes": 18314617,
+      "sha256": "68fd2b7061cc7a14703e676e9dd54a5a384f5c04e6b1dc9b612a871e55fe2e44"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.110",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Expertise: Provider distribution, export and import, Cloud Academy; the page is called Academy"
+        }
+      ]
+    },
     {
       "version": "0.3.109",
       "released": "2026-12-13",
@@ -194,26 +203,17 @@
           "title": "Roles: three-state permission button"
         }
       ]
-    },
-    {
-      "version": "0.3.80",
-      "released": "2026-12-11",
-      "notes": [
-        {
-          "title": "Settings back in the navigation; footer activity line"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Expertise: Provider distribution, export and import, Cloud Academy; the page is called Academy"
+      "title": "Academy: help for agents (six topics), initialization text"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-13T12:05:48Z",
-  "releaseSequence": 101,
+  "publishedAt": "2026-12-13T13:20:43Z",
+  "releaseSequence": 102,
   "released": "2026-12-13",
   "schemaVersion": 1,
-  "version": "0.3.110"
+  "version": "0.3.111"
 }
