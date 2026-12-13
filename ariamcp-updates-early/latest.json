@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.118/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19948872,
-      "sha256": "673c83b54694bf39a340fd5fe7b3d9fec8e3016969abe519224bc8d82c5f656d",
+      "file": "releases/0.3.119/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19937760,
+      "sha256": "b9aaf61ba45bd7e3d58bdad531ce0e4c631b2227eb43983cc5978aac9adc2e8f",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.118/AriaMCP-Setup.exe",
-      "sizeBytes": 16261875,
-      "sha256": "f730d5628db80f470c75bd0277fd0753fb2245c7dc19ca9d56cbe123cbfe6fa7"
+      "file": "releases/0.3.119/AriaMCP-Setup.exe",
+      "sizeBytes": 16267899,
+      "sha256": "adc5e57256cce7e4d50d3f3ba50d27046635f09b6c4a8b31c1b317ab6f60b66e"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.118/AriaMCP-Portable.zip",
-      "sizeBytes": 18872184,
-      "sha256": "52fde00b0fe01ff2b87baaf909ed5a53a2d5ec67cc1628f9a69b9a456b232740"
+      "file": "releases/0.3.119/AriaMCP-Portable.zip",
+      "sizeBytes": 18872333,
+      "sha256": "c7a45e6eed647c02c330e7025578327e28a73410a89c1a6cebf5e10783911a70"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.118",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Academy looks and works like the Marketplace"
+        }
+      ]
+    },
     {
       "version": "0.3.117",
       "released": "2026-12-13",
@@ -199,21 +208,17 @@
           "title": "DevFlow: slim scrollbars, double-click launcher (plus 0.3.88 to 0.3.91)"
         }
       ]
-    },
-    {
-      "version": "0.3.91",
-      "released": "2026-12-12"
     }
   ],
   "notes": [
     {
-      "title": "Academy looks and works like the Marketplace"
+      "title": "Terminal types new log lines out"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-13T20:17:40Z",
-  "releaseSequence": 109,
+  "publishedAt": "2026-12-13T20:28:50Z",
+  "releaseSequence": 110,
   "released": "2026-12-13",
   "schemaVersion": 1,
-  "version": "0.3.118"
+  "version": "0.3.119"
 }
