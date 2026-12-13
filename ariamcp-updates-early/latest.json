@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.113/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19357552,
-      "sha256": "3018a85fc1c99276fd75a97bcaa0628ee4d5aab4f647003d399727725e6dbc29",
+      "file": "releases/0.3.114/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19359125,
+      "sha256": "102ed3d001d1a75adc8666bfa73e683cf4315915d49d47580a4a1ac110c055a9",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.113/AriaMCP-Setup.exe",
-      "sizeBytes": 15783876,
-      "sha256": "4ee45c27a6ede46de5f1a5d59ec2a0ee1815d11f9c7c58573ba3afd5d02d1356"
+      "file": "releases/0.3.114/AriaMCP-Setup.exe",
+      "sizeBytes": 15779641,
+      "sha256": "30d0381b0d59eaae37deee28faf00d89be37d1261c8a9a84880f7645e10af247"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.113/AriaMCP-Portable.zip",
-      "sizeBytes": 18314800,
-      "sha256": "7987ef1cdae7fd1302a162550051c48c46e4f8f0f260ced09df22d65f7812068"
+      "file": "releases/0.3.114/AriaMCP-Portable.zip",
+      "sizeBytes": 18314688,
+      "sha256": "38e94bb95796340e84453b2917ecf4a08e5b468834ae384ad46e56f02d3afd7d"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.113",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Two-level navigation: four sections and a row of pages"
+        }
+      ]
+    },
     {
       "version": "0.3.112",
       "released": "2026-12-13",
@@ -194,26 +203,17 @@
           "title": "Data Sources: a Database Tool names Data Source 1 to 10, each project maps its own connection"
         }
       ]
-    },
-    {
-      "version": "0.3.83",
-      "released": "2026-12-11",
-      "notes": [
-        {
-          "title": "Tree View Install/Uninstall; Roles follows Apps tab"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Two-level navigation: four sections and a row of pages"
+      "title": "Grouped navigation (0.3.113 reverted)"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-13T16:42:40Z",
-  "releaseSequence": 104,
+  "publishedAt": "2026-12-13T16:49:35Z",
+  "releaseSequence": 105,
   "released": "2026-12-13",
   "schemaVersion": 1,
-  "version": "0.3.113"
+  "version": "0.3.114"
 }
