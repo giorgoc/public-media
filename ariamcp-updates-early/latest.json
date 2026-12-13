@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.117/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19964672,
-      "sha256": "d6cd609ea56a83c4a0a3b5e04d193c70799c93f1f19087c66f820e73657864d0",
+      "file": "releases/0.3.118/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19948872,
+      "sha256": "673c83b54694bf39a340fd5fe7b3d9fec8e3016969abe519224bc8d82c5f656d",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.117/AriaMCP-Setup.exe",
-      "sizeBytes": 16263218,
-      "sha256": "85b6b10ee6ed9d0eac12851e1369d2adb5f05c8657b53af091245b14a4b6d656"
+      "file": "releases/0.3.118/AriaMCP-Setup.exe",
+      "sizeBytes": 16261875,
+      "sha256": "f730d5628db80f470c75bd0277fd0753fb2245c7dc19ca9d56cbe123cbfe6fa7"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.117/AriaMCP-Portable.zip",
-      "sizeBytes": 18871987,
-      "sha256": "60e4212f787b864354bb97c7375b7ab7e308e2323d9c5ca8a7160e3ad12ac905"
+      "file": "releases/0.3.118/AriaMCP-Portable.zip",
+      "sizeBytes": 18872184,
+      "sha256": "52fde00b0fe01ff2b87baaf909ed5a53a2d5ec67cc1628f9a69b9a456b232740"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.117",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Icon picker: Browse Files no longer ends the program"
+        }
+      ]
+    },
     {
       "version": "0.3.116",
       "released": "2026-12-13",
@@ -194,26 +203,17 @@
     {
       "version": "0.3.91",
       "released": "2026-12-12"
-    },
-    {
-      "version": "0.3.87",
-      "released": "2026-12-11",
-      "notes": [
-        {
-          "title": "Agent Data Sources: connections and Data Sources per agent, scope groups in the SQL tool editor, Agent choice in Run Test"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Icon picker: Browse Files no longer ends the program"
+      "title": "Academy looks and works like the Marketplace"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-13T20:05:10Z",
-  "releaseSequence": 108,
+  "publishedAt": "2026-12-13T20:17:40Z",
+  "releaseSequence": 109,
   "released": "2026-12-13",
   "schemaVersion": 1,
-  "version": "0.3.117"
+  "version": "0.3.118"
 }
