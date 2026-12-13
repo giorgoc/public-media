@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.122/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19887099,
-      "sha256": "22acfce601e86a4a5d7d1e6cf5b9267c28ba94130499ef6f77f7f2f13081ab21",
+      "file": "releases/0.3.123/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19948913,
+      "sha256": "613e5913a1bcf4cbe7cb870e8b7b7e2fecaa766f5414f4aca22b2c792b25fdc5",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.122/AriaMCP-Setup.exe",
-      "sizeBytes": 16261922,
-      "sha256": "0e0ef2ed5007a753c97b1aea66b255f8f135469b8229d732943e2619521271b2"
+      "file": "releases/0.3.123/AriaMCP-Setup.exe",
+      "sizeBytes": 16272275,
+      "sha256": "52e39b3aa72a907f93819ef34e984ef69f7dc38829e97d251cf662b1fc8607b3"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.122/AriaMCP-Portable.zip",
-      "sizeBytes": 18873536,
-      "sha256": "616faaa3ac5c192994f26ccab49f50f8d83d3e09100257cf099dcafa5cf8d4d9"
+      "file": "releases/0.3.123/AriaMCP-Portable.zip",
+      "sizeBytes": 18888840,
+      "sha256": "0bf485710b1a7dbd136e3000004cb08c86450d5971537666b1a1b36c238af9eb"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.122",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Human Owner of an agent"
+        }
+      ]
+    },
     {
       "version": "0.3.121",
       "released": "2026-12-13",
@@ -199,26 +208,17 @@
           "title": "Footer line faster; Roles sub tabs; agent tab simplifications"
         }
       ]
-    },
-    {
-      "version": "0.3.96",
-      "released": "2026-12-12",
-      "notes": [
-        {
-          "title": "Service authority phase 3: writes of accounts, projects, settings and more can go through the service (switch off by default)"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Human Owner of an agent"
+      "title": "All log lines in SQLite, Terminal date filter"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-13T21:42:04Z",
-  "releaseSequence": 113,
+  "publishedAt": "2026-12-13T22:03:31Z",
+  "releaseSequence": 114,
   "released": "2026-12-13",
   "schemaVersion": 1,
-  "version": "0.3.122"
+  "version": "0.3.123"
 }
