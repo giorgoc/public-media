@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.115/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19360213,
-      "sha256": "c5ec9d6eefd283bc0e846c4c0a78d4ca33a691b8350d3c6d5fabcd1c2ee25beb",
+      "file": "releases/0.3.116/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19961118,
+      "sha256": "a41ef10e8c0490aa297ed12899619d98aef69516af00ede977f2bbc4754af7b8",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.115/AriaMCP-Setup.exe",
-      "sizeBytes": 15781475,
-      "sha256": "95b288c83ae3b44713361641d1a42e61b00162dd7f2bfdb0b2bc2128634c1867"
+      "file": "releases/0.3.116/AriaMCP-Setup.exe",
+      "sizeBytes": 16260203,
+      "sha256": "7d1cb3a22b05766cf219b1ab4fd0093ebdfcf9994e518f5aad9e6dae6cea66f5"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.115/AriaMCP-Portable.zip",
-      "sizeBytes": 18315819,
-      "sha256": "d2359e8dcd6f2034466c3cfd93038e35582b3939bb85a1c9e648681f2bcefdb5"
+      "file": "releases/0.3.116/AriaMCP-Portable.zip",
+      "sizeBytes": 18871946,
+      "sha256": "5127cd2243815f335accf731bf056dda739d07a37d3ca4cdc657a6c61d32223d"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.115",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Academy: Card View with the Professions as cards"
+        }
+      ]
+    },
     {
       "version": "0.3.114",
       "released": "2026-12-13",
@@ -194,26 +203,17 @@
           "title": "Variable scopes: agent, project and app variables for scripts; Variables tab for agents"
         }
       ]
-    },
-    {
-      "version": "0.3.85",
-      "released": "2026-12-11",
-      "notes": [
-        {
-          "title": "0.3.85: agents in many projects (memberships, project_id on every request, Agents page)"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Academy: Card View with the Professions as cards"
+      "title": "New splash and icon, clickable footer ticker"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-13T19:34:28Z",
-  "releaseSequence": 106,
+  "publishedAt": "2026-12-13T19:43:16Z",
+  "releaseSequence": 107,
   "released": "2026-12-13",
   "schemaVersion": 1,
-  "version": "0.3.115"
+  "version": "0.3.116"
 }
