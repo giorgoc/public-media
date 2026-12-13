@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.124/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19933096,
-      "sha256": "2ca981959bdd92672730f39ff3595014a0778e210ee5a529586934f8bc8885ae",
+      "file": "releases/0.3.125/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 20008933,
+      "sha256": "95b420ac0c589cff8ac6b35f9663d58c22603f9e00752e6a5a01f7458b5ca630",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.124/AriaMCP-Setup.exe",
-      "sizeBytes": 16298027,
-      "sha256": "7dff2c13ec5fb9a25663d0b92ae9c9d24481fa7c6e068f076da0dad58e5b4980"
+      "file": "releases/0.3.125/AriaMCP-Setup.exe",
+      "sizeBytes": 16316234,
+      "sha256": "19c66be638796ba70015d877a85daf40a54aa0236c31f8883e06df022b465ee1"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.124/AriaMCP-Portable.zip",
-      "sizeBytes": 18915925,
-      "sha256": "b0ee03d27661ddd1a435529579ae8750db7343bb5c0393c7cab29169fd28e379"
+      "file": "releases/0.3.125/AriaMCP-Portable.zip",
+      "sizeBytes": 18950011,
+      "sha256": "aacde5423d70f31f0ef519d32ba0ebb89dc2de7488be0d36591be6255b74ee0b"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.124",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Academy tree import 1/5"
+        }
+      ]
+    },
     {
       "version": "0.3.123",
       "released": "2026-12-13",
@@ -199,26 +208,17 @@
           "title": "go.mod fix, logging test fix, SQLite activity"
         }
       ]
-    },
-    {
-      "version": "0.3.99",
-      "released": "2026-12-12",
-      "notes": [
-        {
-          "title": "SQLite activity store and Monitoring page; protect-data tool (off)"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Academy tree import 1/5"
+      "title": "Academy tree import 2/5"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-13T22:19:42Z",
-  "releaseSequence": 115,
+  "publishedAt": "2026-12-13T22:35:58Z",
+  "releaseSequence": 116,
   "released": "2026-12-13",
   "schemaVersion": 1,
-  "version": "0.3.124"
+  "version": "0.3.125"
 }
