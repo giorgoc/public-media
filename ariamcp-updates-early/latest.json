@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.120/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19938029,
-      "sha256": "a9bcad5d5e216d27c70a5ea20ec58e5bd5588a7403156af1fe07e4d633f80220",
+      "file": "releases/0.3.121/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19943448,
+      "sha256": "7f46076a46235d6b8c8106f89ac740335729541ecc629bc3d7070e60e85a1617",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.120/AriaMCP-Setup.exe",
-      "sizeBytes": 16267862,
-      "sha256": "1236d5bbfd03e35186f1576049ceb5a97c103aad15540969c43b1bc223eab79d"
+      "file": "releases/0.3.121/AriaMCP-Setup.exe",
+      "sizeBytes": 16262798,
+      "sha256": "a1f629ff0361ba05c91738733266877d2eb277d2a862a21911735584dc0d741c"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.120/AriaMCP-Portable.zip",
-      "sizeBytes": 18872425,
-      "sha256": "e3ff8a2c1369b9e21336f5a8d3bfd482d93d13ca71b077c3b1489eee03ad4b18"
+      "file": "releases/0.3.121/AriaMCP-Portable.zip",
+      "sizeBytes": 18872337,
+      "sha256": "aae6574b4b005107f504d0f1f0d9e2bbd61863f25b535e4ebcaaba87f319f95e"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.120",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Academy: no warning for an empty Cloud Academy"
+        }
+      ]
+    },
     {
       "version": "0.3.119",
       "released": "2026-12-13",
@@ -199,26 +208,17 @@
           "title": "MCP 2026-07-28 support; a stopped service blocks the app with Start it now"
         }
       ]
-    },
-    {
-      "version": "0.3.94",
-      "released": "2026-12-12",
-      "notes": [
-        {
-          "title": "Footer terminal line types every message with a blinking cursor; DevFlow motion and grey colours"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Academy: no warning for an empty Cloud Academy"
+      "title": "Toolkit and Cloud Toolkit naming, Academy first in the menu"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-13T21:07:56Z",
-  "releaseSequence": 111,
+  "publishedAt": "2026-12-13T21:35:30Z",
+  "releaseSequence": 112,
   "released": "2026-12-13",
   "schemaVersion": 1,
-  "version": "0.3.120"
+  "version": "0.3.121"
 }
