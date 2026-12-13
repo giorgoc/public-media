@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.105/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19268005,
-      "sha256": "09de2954413751dc6b5a70d6541f7270429e93994c3356bb1bed6a56bb205626",
+      "file": "releases/0.3.108/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19319815,
+      "sha256": "adbd6272d2a9fb2f8fcc68879e98b1fd4ec9d6931251d738b6eda7e76fc999d7",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.105/AriaMCP-Setup.exe",
-      "sizeBytes": 15702261,
-      "sha256": "7187baf7fc8fc7517b5fbc2e6fd3434b3fdc3f24bd1c99737e98a114fcd90761"
+      "file": "releases/0.3.108/AriaMCP-Setup.exe",
+      "sizeBytes": 15731245,
+      "sha256": "a8729ca991d40d91f48a86fbabeb9245d2932daf42e9ed5cebb1e62bd5164d93"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.105/AriaMCP-Portable.zip",
-      "sizeBytes": 18201548,
-      "sha256": "b53121943966d5ebab0046a1143dca3f898ecda1680ee2774f8cd40c98018654"
+      "file": "releases/0.3.108/AriaMCP-Portable.zip",
+      "sizeBytes": 18246511,
+      "sha256": "1181422b867e531738b4a90c63744bd860b6117384e670566c0f8ef11efb8a3d"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.105",
+      "released": "2026-12-12",
+      "notes": [
+        {
+          "title": "Year/month activity folders, old logs stored in SQLite, Old Log Files card"
+        }
+      ]
+    },
     {
       "version": "0.3.103",
       "released": "2026-12-12",
@@ -194,26 +203,17 @@
           "title": "Toolkit tree root reads Marketplace"
         }
       ]
-    },
-    {
-      "version": "0.3.77",
-      "released": "2026-12-11",
-      "notes": [
-        {
-          "title": "Desktop reads through the service (switch off by default), stopped-service banner"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Year/month activity folders, old logs stored in SQLite, Old Log Files card"
+      "title": "Expertise: the Academy screens (Professions, Specialties, Resources), Professions in projects and roles"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-12T22:03:09Z",
-  "releaseSequence": 98,
-  "released": "2026-12-12",
+  "publishedAt": "2026-12-13T11:06:23Z",
+  "releaseSequence": 99,
+  "released": "2026-12-13",
   "schemaVersion": 1,
-  "version": "0.3.105"
+  "version": "0.3.108"
 }
