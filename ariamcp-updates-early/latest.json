@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.114/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19359125,
-      "sha256": "102ed3d001d1a75adc8666bfa73e683cf4315915d49d47580a4a1ac110c055a9",
+      "file": "releases/0.3.115/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19360213,
+      "sha256": "c5ec9d6eefd283bc0e846c4c0a78d4ca33a691b8350d3c6d5fabcd1c2ee25beb",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.114/AriaMCP-Setup.exe",
-      "sizeBytes": 15779641,
-      "sha256": "30d0381b0d59eaae37deee28faf00d89be37d1261c8a9a84880f7645e10af247"
+      "file": "releases/0.3.115/AriaMCP-Setup.exe",
+      "sizeBytes": 15781475,
+      "sha256": "95b288c83ae3b44713361641d1a42e61b00162dd7f2bfdb0b2bc2128634c1867"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.114/AriaMCP-Portable.zip",
-      "sizeBytes": 18314688,
-      "sha256": "38e94bb95796340e84453b2917ecf4a08e5b468834ae384ad46e56f02d3afd7d"
+      "file": "releases/0.3.115/AriaMCP-Portable.zip",
+      "sizeBytes": 18315819,
+      "sha256": "d2359e8dcd6f2034466c3cfd93038e35582b3939bb85a1c9e648681f2bcefdb5"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.114",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Grouped navigation (0.3.113 reverted)"
+        }
+      ]
+    },
     {
       "version": "0.3.113",
       "released": "2026-12-13",
@@ -194,26 +203,17 @@
           "title": "0.3.85: agents in many projects (memberships, project_id on every request, Agents page)"
         }
       ]
-    },
-    {
-      "version": "0.3.84",
-      "released": "2026-12-11",
-      "notes": [
-        {
-          "title": "Data Sources: a Database Tool names Data Source 1 to 10, each project maps its own connection"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Grouped navigation (0.3.113 reverted)"
+      "title": "Academy: Card View with the Professions as cards"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-13T16:49:35Z",
-  "releaseSequence": 105,
+  "publishedAt": "2026-12-13T19:34:28Z",
+  "releaseSequence": 106,
   "released": "2026-12-13",
   "schemaVersion": 1,
-  "version": "0.3.114"
+  "version": "0.3.115"
 }
