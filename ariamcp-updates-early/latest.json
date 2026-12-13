@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.112/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19358573,
-      "sha256": "8e4e7357078991cfb2f9cb35d4892072aa0b1ed8e1e447697e8a76d659001a1f",
+      "file": "releases/0.3.113/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19357552,
+      "sha256": "3018a85fc1c99276fd75a97bcaa0628ee4d5aab4f647003d399727725e6dbc29",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.112/AriaMCP-Setup.exe",
-      "sizeBytes": 15781460,
-      "sha256": "5ab6f8fb9b0561f6449ceabca4a9898a7663176949fa545990e1bcf5e9924195"
+      "file": "releases/0.3.113/AriaMCP-Setup.exe",
+      "sizeBytes": 15783876,
+      "sha256": "4ee45c27a6ede46de5f1a5d59ec2a0ee1815d11f9c7c58573ba3afd5d02d1356"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.112/AriaMCP-Portable.zip",
-      "sizeBytes": 18314558,
-      "sha256": "c7ab2414faed7e83b23ce50b86cf450f6f945cc3366622e84776efcfcb2c522d"
+      "file": "releases/0.3.113/AriaMCP-Portable.zip",
+      "sizeBytes": 18314800,
+      "sha256": "7987ef1cdae7fd1302a162550051c48c46e4f8f0f260ced09df22d65f7812068"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.112",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Footer line is empty on the Terminal view"
+        }
+      ]
+    },
     {
       "version": "0.3.111",
       "released": "2026-12-13",
@@ -194,26 +203,17 @@
           "title": "Tree View Install/Uninstall; Roles follows Apps tab"
         }
       ]
-    },
-    {
-      "version": "0.3.82",
-      "released": "2026-12-11",
-      "notes": [
-        {
-          "title": "Service authority phase 3 part 1 (switch off)"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Footer line is empty on the Terminal view"
+      "title": "Two-level navigation: four sections and a row of pages"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-13T16:11:19Z",
-  "releaseSequence": 103,
+  "publishedAt": "2026-12-13T16:42:40Z",
+  "releaseSequence": 104,
   "released": "2026-12-13",
   "schemaVersion": 1,
-  "version": "0.3.112"
+  "version": "0.3.113"
 }
