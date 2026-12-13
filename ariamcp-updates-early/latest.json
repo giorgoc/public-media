@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.108/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19319815,
-      "sha256": "adbd6272d2a9fb2f8fcc68879e98b1fd4ec9d6931251d738b6eda7e76fc999d7",
+      "file": "releases/0.3.109/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19287034,
+      "sha256": "f08049815ea62ccaca386258da828120e26157f9429e5d4d80b3deb1e5c0a362",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.108/AriaMCP-Setup.exe",
-      "sizeBytes": 15731245,
-      "sha256": "a8729ca991d40d91f48a86fbabeb9245d2932daf42e9ed5cebb1e62bd5164d93"
+      "file": "releases/0.3.109/AriaMCP-Setup.exe",
+      "sizeBytes": 15730815,
+      "sha256": "1c46899860d00df8b43822d80a078fba736f0b9e223cc9bb639e178ab29bfeda"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.108/AriaMCP-Portable.zip",
-      "sizeBytes": 18246511,
-      "sha256": "1181422b867e531738b4a90c63744bd860b6117384e670566c0f8ef11efb8a3d"
+      "file": "releases/0.3.109/AriaMCP-Portable.zip",
+      "sizeBytes": 18228555,
+      "sha256": "acc37e3a6bf90b5816109513e58f0ca70f72c56d8ddd8b15ade1f458b159f029"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.108",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Expertise: the Academy screens (Professions, Specialties, Resources), Professions in projects and roles"
+        }
+      ]
+    },
     {
       "version": "0.3.105",
       "released": "2026-12-12",
@@ -194,26 +203,17 @@
           "title": "Navigation icons; Settings gear and Terminal icon"
         }
       ]
-    },
-    {
-      "version": "0.3.78",
-      "released": "2026-12-11",
-      "notes": [
-        {
-          "title": "Toolkit tree root reads Marketplace"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Expertise: the Academy screens (Professions, Specialties, Resources), Professions in projects and roles"
+      "title": "Expertise: agent tools (discover, search, get resource), MCP Admin for the Academy, Skills retired"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-13T11:06:23Z",
-  "releaseSequence": 99,
+  "publishedAt": "2026-12-13T11:33:05Z",
+  "releaseSequence": 100,
   "released": "2026-12-13",
   "schemaVersion": 1,
-  "version": "0.3.108"
+  "version": "0.3.109"
 }
