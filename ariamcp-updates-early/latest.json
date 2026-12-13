@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.111/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19359524,
-      "sha256": "c19ad89af1bf954a973758c9ca5e6e6ec98fcd7d864b5647f04e21fc38f3ea94",
+      "file": "releases/0.3.112/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19358573,
+      "sha256": "8e4e7357078991cfb2f9cb35d4892072aa0b1ed8e1e447697e8a76d659001a1f",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.111/AriaMCP-Setup.exe",
-      "sizeBytes": 15778726,
-      "sha256": "ae7dbb3354d4c21845f90999a32ac7e984392f2d789759f5a7f15dd0e2b36080"
+      "file": "releases/0.3.112/AriaMCP-Setup.exe",
+      "sizeBytes": 15781460,
+      "sha256": "5ab6f8fb9b0561f6449ceabca4a9898a7663176949fa545990e1bcf5e9924195"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.111/AriaMCP-Portable.zip",
-      "sizeBytes": 18314617,
-      "sha256": "68fd2b7061cc7a14703e676e9dd54a5a384f5c04e6b1dc9b612a871e55fe2e44"
+      "file": "releases/0.3.112/AriaMCP-Portable.zip",
+      "sizeBytes": 18314558,
+      "sha256": "c7ab2414faed7e83b23ce50b86cf450f6f945cc3366622e84776efcfcb2c522d"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.111",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Academy: help for agents (six topics), initialization text"
+        }
+      ]
+    },
     {
       "version": "0.3.110",
       "released": "2026-12-13",
@@ -194,26 +203,17 @@
           "title": "Service authority phase 3 part 1 (switch off)"
         }
       ]
-    },
-    {
-      "version": "0.3.81",
-      "released": "2026-12-11",
-      "notes": [
-        {
-          "title": "Roles: three-state permission button"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Academy: help for agents (six topics), initialization text"
+      "title": "Footer line is empty on the Terminal view"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-13T13:20:43Z",
-  "releaseSequence": 102,
+  "publishedAt": "2026-12-13T16:11:19Z",
+  "releaseSequence": 103,
   "released": "2026-12-13",
   "schemaVersion": 1,
-  "version": "0.3.111"
+  "version": "0.3.112"
 }
