@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.133/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 20092375,
-      "sha256": "bf9479dda39cb1b67586a14fedc42011acd33673619d7d90ce6fd3c63a487e5a",
+      "file": "releases/0.3.134/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 20131434,
+      "sha256": "1c30019131fb4652679d1e0a409121f0424ebe9b25e94c23899b3570680841c7",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.133/AriaMCP-Setup.exe",
-      "sizeBytes": 16368188,
-      "sha256": "df933e27f385317bc755b5626b323ad39025100b9eda99173c69261c6b8b8a69"
+      "file": "releases/0.3.134/AriaMCP-Setup.exe",
+      "sizeBytes": 16372065,
+      "sha256": "9a592bb37b4c1b846114ce2a26249aa3d2dafdf7d1ebd0fc0ff5ed55b62033a8"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.133/AriaMCP-Portable.zip",
-      "sizeBytes": 19028843,
-      "sha256": "5d93f455f770fb9af9446688488cdff29dc3def4cc7ea28ee8fd521f719c2d1b"
+      "file": "releases/0.3.134/AriaMCP-Portable.zip",
+      "sizeBytes": 19036667,
+      "sha256": "ef0c7ed96040ad329e8841e035b144afacbb247e7b8d98a89205bb730c65facc"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.133",
+      "released": "2026-12-14",
+      "notes": [
+        {
+          "title": "Unified mode: sys_search_tools finds the tool for a task in words."
+        }
+      ]
+    },
     {
       "version": "0.3.132",
       "released": "2026-12-14",
@@ -199,26 +208,17 @@
           "title": "Grouped navigation (0.3.113 reverted)"
         }
       ]
-    },
-    {
-      "version": "0.3.113",
-      "released": "2026-12-13",
-      "notes": [
-        {
-          "title": "Two-level navigation: four sections and a row of pages"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Unified mode: sys_search_tools finds the tool for a task in words."
+      "title": "Unified mode: a search also names the expertise worth reading first."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-14T06:31:13Z",
-  "releaseSequence": 124,
+  "publishedAt": "2026-12-14T06:41:46Z",
+  "releaseSequence": 125,
   "released": "2026-12-14",
   "schemaVersion": 1,
-  "version": "0.3.133"
+  "version": "0.3.134"
 }
