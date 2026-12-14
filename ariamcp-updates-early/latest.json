@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.136/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 20131437,
-      "sha256": "d502ac36cf91a3b892621fbfaa25d33cc7853e4c4073d1061155decfd76f93d1",
+      "file": "releases/0.3.137/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19354294,
+      "sha256": "00a6f044b6b4396b915ab315da88c997833686a0e8e632c4ad5010ac79ed94d3",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.136/AriaMCP-Setup.exe",
-      "sizeBytes": 16370091,
-      "sha256": "cdaedc0a346df18e790d304a42fb7ae02098221b3564520de1a5d647c5fc103f"
+      "file": "releases/0.3.137/AriaMCP-Setup.exe",
+      "sizeBytes": 15541272,
+      "sha256": "8bd0e3249a5c6b5072e13780ba344d8a2483c524347b444d77594156488cbd4c"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.136/AriaMCP-Portable.zip",
-      "sizeBytes": 19036673,
-      "sha256": "510b4e811f18903a1511a08b527930e1f61e965022de33d301a818bcc8fef8a3"
+      "file": "releases/0.3.137/AriaMCP-Portable.zip",
+      "sizeBytes": 18279745,
+      "sha256": "825f54739230c83d8ccd5ba55b6f7c30a47b9e72004d7d5686f82eabfe9f6d00"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.136",
+      "released": "2026-12-14",
+      "notes": [
+        {
+          "title": "Unified Discovery complete: acceptance tests, comparative report, real-agent scenario."
+        }
+      ]
+    },
     {
       "version": "0.3.135",
       "released": "2026-12-14",
@@ -199,26 +208,17 @@
           "title": "Icon picker: Browse Files no longer ends the program"
         }
       ]
-    },
-    {
-      "version": "0.3.116",
-      "released": "2026-12-13",
-      "notes": [
-        {
-          "title": "New splash and icon, clickable footer ticker"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Unified Discovery complete: acceptance tests, comparative report, real-agent scenario."
+      "title": "New look: the new splash and the new Aria logo (her face, white lines on black)."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-14T07:07:13Z",
-  "releaseSequence": 127,
+  "publishedAt": "2026-12-14T19:41:29Z",
+  "releaseSequence": 128,
   "released": "2026-12-14",
   "schemaVersion": 1,
-  "version": "0.3.136"
+  "version": "0.3.137"
 }
