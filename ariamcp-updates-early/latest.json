@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.128/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 20016546,
-      "sha256": "1d8ce5d74d7563268c575c996d4d8f7217db5e31add10d1282036a27be96d46e",
+      "file": "releases/0.3.129/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 20021942,
+      "sha256": "f602f22bae54c72dc1f0dd0d616453d15705ba06329d0e6f6c0e6a99d3c5f1ce",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.128/AriaMCP-Setup.exe",
-      "sizeBytes": 16333031,
-      "sha256": "c68b53b2f67efe2bd36502140d58bb2b0defe812e675d5413d964ecee577a000"
+      "file": "releases/0.3.129/AriaMCP-Setup.exe",
+      "sizeBytes": 16335719,
+      "sha256": "c55523311676256b9977e8a8efcee718ab69ca3e4bde6e22be91cb70f94ba159"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.128/AriaMCP-Portable.zip",
-      "sizeBytes": 18975618,
-      "sha256": "1b7236aaa06a79f4596cd5f2e91a27c9603cb184c36df81b81b20ba062dc2560"
+      "file": "releases/0.3.129/AriaMCP-Portable.zip",
+      "sizeBytes": 18975858,
+      "sha256": "721ae223bf2484f3cb1576bff3bf50791c84aceda85d85f7f4c5319b8ba7abcf"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.128",
+      "released": "2026-12-14",
+      "notes": [
+        {
+          "title": "Academy tree import: end-to-end tests"
+        }
+      ]
+    },
     {
       "version": "0.3.127",
       "released": "2026-12-14",
@@ -199,26 +208,17 @@
           "title": "Expertise: agent tools (discover, search, get resource), MCP Admin for the Academy, Skills retired"
         }
       ]
-    },
-    {
-      "version": "0.3.108",
-      "released": "2026-12-13",
-      "notes": [
-        {
-          "title": "Expertise: the Academy screens (Professions, Specialties, Resources), Professions in projects and roles"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Academy tree import: end-to-end tests"
+      "title": "About offers Restart now when an automatic update has already installed the new version."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-14T01:13:04Z",
-  "releaseSequence": 119,
+  "publishedAt": "2026-12-14T05:21:12Z",
+  "releaseSequence": 120,
   "released": "2026-12-14",
   "schemaVersion": 1,
-  "version": "0.3.128"
+  "version": "0.3.129"
 }
