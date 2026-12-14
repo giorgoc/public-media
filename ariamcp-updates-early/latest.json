@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.130/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19979774,
-      "sha256": "c94e094da853a73d3a3ad18300e7fc11a5726f8e3326271efab211c9afcb1a15",
+      "file": "releases/0.3.131/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 20057879,
+      "sha256": "5e346f31664c3d2f638b6c42de8a4d6dc1f442183d6e0dd8fe37b05aa9f2951f",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.130/AriaMCP-Setup.exe",
-      "sizeBytes": 16334104,
-      "sha256": "ff5c6e94704b715e6cd8eae4d056d81206579f911219b7e3e3649c04283c8395"
+      "file": "releases/0.3.131/AriaMCP-Setup.exe",
+      "sizeBytes": 16341186,
+      "sha256": "17a7a05171328d2022418b77286be8eb7704d72d3ab337120a0a4d6adade268c"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.130/AriaMCP-Portable.zip",
-      "sizeBytes": 18975995,
-      "sha256": "c6415a125f195933132f0ecff563db641ff4ba2830bb99c38da77deef8bcf259"
+      "file": "releases/0.3.131/AriaMCP-Portable.zip",
+      "sizeBytes": 18987917,
+      "sha256": "cfe2a81011a48e06c1e14b9b290d5cfbe37c8fcb7a13ef9d21172ad8458a7b9e"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.130",
+      "released": "2026-12-14",
+      "notes": [
+        {
+          "title": "The Academy review window is larger and no longer scrolls sideways."
+        }
+      ]
+    },
     {
       "version": "0.3.129",
       "released": "2026-12-14",
@@ -199,26 +208,17 @@
           "title": "Academy: help for agents (six topics), initialization text"
         }
       ]
-    },
-    {
-      "version": "0.3.110",
-      "released": "2026-12-13",
-      "notes": [
-        {
-          "title": "Expertise: Provider distribution, export and import, Cloud Academy; the page is called Academy"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "The Academy review window is larger and no longer scrolls sideways."
+      "title": "Tool Discovery Mode (Classic or Unified) with a stable seven-tool root; the new tools come in the next versions."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-14T05:46:42Z",
-  "releaseSequence": 121,
+  "publishedAt": "2026-12-14T06:05:12Z",
+  "releaseSequence": 122,
   "released": "2026-12-14",
   "schemaVersion": 1,
-  "version": "0.3.130"
+  "version": "0.3.131"
 }
