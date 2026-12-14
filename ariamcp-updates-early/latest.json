@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.129/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 20021942,
-      "sha256": "f602f22bae54c72dc1f0dd0d616453d15705ba06329d0e6f6c0e6a99d3c5f1ce",
+      "file": "releases/0.3.130/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19979774,
+      "sha256": "c94e094da853a73d3a3ad18300e7fc11a5726f8e3326271efab211c9afcb1a15",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.129/AriaMCP-Setup.exe",
-      "sizeBytes": 16335719,
-      "sha256": "c55523311676256b9977e8a8efcee718ab69ca3e4bde6e22be91cb70f94ba159"
+      "file": "releases/0.3.130/AriaMCP-Setup.exe",
+      "sizeBytes": 16334104,
+      "sha256": "ff5c6e94704b715e6cd8eae4d056d81206579f911219b7e3e3649c04283c8395"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.129/AriaMCP-Portable.zip",
-      "sizeBytes": 18975858,
-      "sha256": "721ae223bf2484f3cb1576bff3bf50791c84aceda85d85f7f4c5319b8ba7abcf"
+      "file": "releases/0.3.130/AriaMCP-Portable.zip",
+      "sizeBytes": 18975995,
+      "sha256": "c6415a125f195933132f0ecff563db641ff4ba2830bb99c38da77deef8bcf259"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.129",
+      "released": "2026-12-14",
+      "notes": [
+        {
+          "title": "About offers Restart now when an automatic update has already installed the new version."
+        }
+      ]
+    },
     {
       "version": "0.3.128",
       "released": "2026-12-14",
@@ -199,26 +208,17 @@
           "title": "Expertise: Provider distribution, export and import, Cloud Academy; the page is called Academy"
         }
       ]
-    },
-    {
-      "version": "0.3.109",
-      "released": "2026-12-13",
-      "notes": [
-        {
-          "title": "Expertise: agent tools (discover, search, get resource), MCP Admin for the Academy, Skills retired"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "About offers Restart now when an automatic update has already installed the new version."
+      "title": "The Academy review window is larger and no longer scrolls sideways."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-14T05:21:12Z",
-  "releaseSequence": 120,
+  "publishedAt": "2026-12-14T05:46:42Z",
+  "releaseSequence": 121,
   "released": "2026-12-14",
   "schemaVersion": 1,
-  "version": "0.3.129"
+  "version": "0.3.130"
 }
