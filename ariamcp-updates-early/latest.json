@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.137/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19354294,
-      "sha256": "00a6f044b6b4396b915ab315da88c997833686a0e8e632c4ad5010ac79ed94d3",
+      "file": "releases/0.3.138/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19430773,
+      "sha256": "5127553c9fc9d1c93dc234489ec3bf8523830a48c6eb1d2034cc3dd5913369eb",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.137/AriaMCP-Setup.exe",
-      "sizeBytes": 15541272,
-      "sha256": "8bd0e3249a5c6b5072e13780ba344d8a2483c524347b444d77594156488cbd4c"
+      "file": "releases/0.3.138/AriaMCP-Setup.exe",
+      "sizeBytes": 15736762,
+      "sha256": "66cec8dbf7830192d2160fa843347240cab3449b08580665444a38cb42dd6d9e"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.137/AriaMCP-Portable.zip",
-      "sizeBytes": 18279745,
-      "sha256": "825f54739230c83d8ccd5ba55b6f7c30a47b9e72004d7d5686f82eabfe9f6d00"
+      "file": "releases/0.3.138/AriaMCP-Portable.zip",
+      "sizeBytes": 18360574,
+      "sha256": "2eef02a3f8fa99459b35a6163cd5d9dafa62d618bb53197da05417524e786dd8"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.137",
+      "released": "2026-12-14",
+      "notes": [
+        {
+          "title": "New look: the new splash and the new Aria logo (her face, white lines on black)."
+        }
+      ]
+    },
     {
       "version": "0.3.136",
       "released": "2026-12-14",
@@ -199,26 +208,17 @@
           "title": "Academy looks and works like the Marketplace"
         }
       ]
-    },
-    {
-      "version": "0.3.117",
-      "released": "2026-12-13",
-      "notes": [
-        {
-          "title": "Icon picker: Browse Files no longer ends the program"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "New look: the new splash and the new Aria logo (her face, white lines on black)."
+      "title": "Agents have their own Tool Discovery Mode (Legacy, Unified or Auto); Unified now lists eight tools, so refresh the tool list or reconnect. New blue Windows logo."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-14T19:41:29Z",
-  "releaseSequence": 128,
+  "publishedAt": "2026-12-14T21:08:09Z",
+  "releaseSequence": 129,
   "released": "2026-12-14",
   "schemaVersion": 1,
-  "version": "0.3.137"
+  "version": "0.3.138"
 }
