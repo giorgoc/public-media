@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.125/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 20008933,
-      "sha256": "95b420ac0c589cff8ac6b35f9663d58c22603f9e00752e6a5a01f7458b5ca630",
+      "file": "releases/0.3.126/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 20013902,
+      "sha256": "c6c5039b16fc7b8ca044a5c1ebb025f57608a3f4fffb7032f7d2b97f9ecd3293",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.125/AriaMCP-Setup.exe",
-      "sizeBytes": 16316234,
-      "sha256": "19c66be638796ba70015d877a85daf40a54aa0236c31f8883e06df022b465ee1"
+      "file": "releases/0.3.126/AriaMCP-Setup.exe",
+      "sizeBytes": 16326357,
+      "sha256": "3c016359c7c1ce99286f038ba1cd3ceb98784ec65e725a8233b0a81c6d6122af"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.125/AriaMCP-Portable.zip",
-      "sizeBytes": 18950011,
-      "sha256": "aacde5423d70f31f0ef519d32ba0ebb89dc2de7488be0d36591be6255b74ee0b"
+      "file": "releases/0.3.126/AriaMCP-Portable.zip",
+      "sizeBytes": 18970590,
+      "sha256": "962b3b10b564a8a56686b1885ae10307a5b24067ce69935e65b2c5c1e8f78db6"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.125",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Academy tree import 2/5"
+        }
+      ]
+    },
     {
       "version": "0.3.124",
       "released": "2026-12-13",
@@ -199,26 +208,17 @@
           "title": "Monitoring: Search button, scrolling table; code viewer"
         }
       ]
-    },
-    {
-      "version": "0.3.101",
-      "released": "2026-12-12",
-      "notes": [
-        {
-          "title": "go.mod fix, logging test fix, SQLite activity"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Academy tree import 2/5"
+      "title": "Academy tree import: review the proposed hierarchy before approving"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-13T22:35:58Z",
-  "releaseSequence": 116,
-  "released": "2026-12-13",
+  "publishedAt": "2026-12-14T00:51:47Z",
+  "releaseSequence": 117,
+  "released": "2026-12-14",
   "schemaVersion": 1,
-  "version": "0.3.125"
+  "version": "0.3.126"
 }
