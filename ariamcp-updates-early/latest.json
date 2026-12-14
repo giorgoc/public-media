@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.135/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 20131435,
-      "sha256": "2912683da94e981dfbd14f39000900ef66eec3c05f5069629ef0c22e205a2e6e",
+      "file": "releases/0.3.136/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 20131437,
+      "sha256": "d502ac36cf91a3b892621fbfaa25d33cc7853e4c4073d1061155decfd76f93d1",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.135/AriaMCP-Setup.exe",
-      "sizeBytes": 16369028,
-      "sha256": "53a850bce5640930d1852bca1245e5f98c6b03bd79b9e8782385e3b20ed3ad7f"
+      "file": "releases/0.3.136/AriaMCP-Setup.exe",
+      "sizeBytes": 16370091,
+      "sha256": "cdaedc0a346df18e790d304a42fb7ae02098221b3564520de1a5d647c5fc103f"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.135/AriaMCP-Portable.zip",
-      "sizeBytes": 19036671,
-      "sha256": "2c2c7db9f9c721ae4c498e38705923bb49c3856092d2a6f55aabc62e0446ec24"
+      "file": "releases/0.3.136/AriaMCP-Portable.zip",
+      "sizeBytes": 19036673,
+      "sha256": "510b4e811f18903a1511a08b527930e1f61e965022de33d301a818bcc8fef8a3"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.135",
+      "released": "2026-12-14",
+      "notes": [
+        {
+          "title": "Unified mode: native tool, MCP Admin, revocation and 500-App scale are tested."
+        }
+      ]
+    },
     {
       "version": "0.3.134",
       "released": "2026-12-14",
@@ -199,26 +208,17 @@
           "title": "New splash and icon, clickable footer ticker"
         }
       ]
-    },
-    {
-      "version": "0.3.115",
-      "released": "2026-12-13",
-      "notes": [
-        {
-          "title": "Academy: Card View with the Professions as cards"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Unified mode: native tool, MCP Admin, revocation and 500-App scale are tested."
+      "title": "Unified Discovery complete: acceptance tests, comparative report, real-agent scenario."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-14T06:54:37Z",
-  "releaseSequence": 126,
+  "publishedAt": "2026-12-14T07:07:13Z",
+  "releaseSequence": 127,
   "released": "2026-12-14",
   "schemaVersion": 1,
-  "version": "0.3.135"
+  "version": "0.3.136"
 }
