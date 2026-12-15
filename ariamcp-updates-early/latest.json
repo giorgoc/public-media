@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.140/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19448102,
-      "sha256": "acc2054f8ee5ce82839998b2a2569b57d5097c03ab275148bea5b23b0de94f29",
+      "file": "releases/0.3.141/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19453866,
+      "sha256": "14b83cc6e543f949d28f20ee12f9d352bc27fbcbb958ec4f65371f73492f2b82",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.140/AriaMCP-Setup.exe",
-      "sizeBytes": 15757771,
-      "sha256": "abdc8b4bc2c2ed100c6c879840efdd0fadfe4b108aa028e4615e1f8f839c5af3"
+      "file": "releases/0.3.141/AriaMCP-Setup.exe",
+      "sizeBytes": 15773170,
+      "sha256": "e02f27de68bd10ab4de9794cfae7b5c15d7d06f43fcd40cb4014df134616588c"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.140/AriaMCP-Portable.zip",
-      "sizeBytes": 18386134,
-      "sha256": "70952d275fa500282fc6d083c58c020f0805f3f841a7741c09efcc4d62d0326b"
+      "file": "releases/0.3.141/AriaMCP-Portable.zip",
+      "sizeBytes": 18391794,
+      "sha256": "f4b622422d07d8fe376047963e83b152b9dd8c806c3e34edf67f0a33a7818e87"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.140",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Academy Tool Library: a Resource lists the apps, groups and tools it is guidance for; agents see them both ways."
+        }
+      ]
+    },
     {
       "version": "0.3.139",
       "released": "2026-12-15",
@@ -199,26 +208,17 @@
           "title": "Toolkit and Cloud Toolkit naming, Academy first in the menu"
         }
       ]
-    },
-    {
-      "version": "0.3.120",
-      "released": "2026-12-13",
-      "notes": [
-        {
-          "title": "Academy: no warning for an empty Cloud Academy"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Academy Tool Library: a Resource lists the apps, groups and tools it is guidance for; agents see them both ways."
+      "title": "Tool and Academy relationships: a link has a weight and a reason, and the guide linked to a tool is offered next to it in a search."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-15T06:39:07Z",
-  "releaseSequence": 131,
+  "publishedAt": "2026-12-15T07:20:26Z",
+  "releaseSequence": 132,
   "released": "2026-12-15",
   "schemaVersion": 1,
-  "version": "0.3.140"
+  "version": "0.3.141"
 }
