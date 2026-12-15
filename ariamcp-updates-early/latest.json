@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.145/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19535359,
-      "sha256": "96d4571e3b482a5424e38253457873e895678b7f258d5fe55638b5c32b726a24",
+      "file": "releases/0.3.146/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19494150,
+      "sha256": "aa04c76f7c299b7df91955c1dd4b9073cf5cd70a7c7a23cee11403f8aa845c9f",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.145/AriaMCP-Setup.exe",
-      "sizeBytes": 15782815,
-      "sha256": "ae05d27e6fde4b6ec986fa926e2e55d7a6cb9edcae15484b37965c141873fab3"
+      "file": "releases/0.3.146/AriaMCP-Setup.exe",
+      "sizeBytes": 15783070,
+      "sha256": "664f34fe0f1f6b8885e6a7ec300619f032300defac0772711c17a43f1c4ab8b4"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.145/AriaMCP-Portable.zip",
-      "sizeBytes": 18425029,
-      "sha256": "0311ad0c8eaffd2b79e7a8fa5a2e43491e187b9ec3783f389a22637b3685ff27"
+      "file": "releases/0.3.146/AriaMCP-Portable.zip",
+      "sizeBytes": 18807565,
+      "sha256": "6bc2620b5999779ab4fd4628e9aebff872339d3afba3670239ec76d12616e70b"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.145",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "The compact About: two columns, update history, one footer action"
+        }
+      ]
+    },
     {
       "version": "0.3.144",
       "released": "2026-12-15",
@@ -199,31 +208,22 @@
           "title": "Academy tree import: review the proposed hierarchy before approving"
         }
       ]
-    },
-    {
-      "version": "0.3.125",
-      "released": "2026-12-13",
-      "notes": [
-        {
-          "title": "Academy tree import 2/5"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "The compact About: two columns, update history, one footer action"
+      "title": "Search is much faster: the library fingerprint and the taxonomy are no longer read again for every answer or every Resource (full Go suite passed before this build)"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-15T13:55:34Z",
+  "publishedAt": "2026-12-15T17:24:38Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "b95f10d176783731be88d089395e788f5270a56287db56ca11ef60ee1a955ab8",
-    "count": 136
+    "sha256": "91347747456c6cdef33a597a7e7cf2700381bb7c5e2b6791148099e45b377ff7",
+    "count": 137
   },
-  "releaseSequence": 136,
+  "releaseSequence": 137,
   "released": "2026-12-15",
   "schemaVersion": 1,
-  "version": "0.3.145"
+  "version": "0.3.146"
 }

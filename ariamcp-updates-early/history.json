@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.146",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Search is much faster: the library fingerprint and the taxonomy are no longer read again for every answer or every Resource (full Go suite passed before this build)"
+        }
+      ]
+    },
+    {
       "version": "0.3.145",
       "released": "2026-12-15",
       "notes": [
