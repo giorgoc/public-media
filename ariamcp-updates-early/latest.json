@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.142/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19459689,
-      "sha256": "a5db2dcc3dfa43436cc578080cceee01ccdf6d9cd53451a20ac12a73a41d211c",
+      "file": "releases/0.3.143/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19471154,
+      "sha256": "99ffe60b7b5b92db1100a6ce1c3ce0e919506046a84af195e2013e43e25691be",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.142/AriaMCP-Setup.exe",
-      "sizeBytes": 15775050,
-      "sha256": "90919a5bdf23f59855c5bb862287b51a8d6ad6472604a92e5645092616a8a89b"
+      "file": "releases/0.3.143/AriaMCP-Setup.exe",
+      "sizeBytes": 15779293,
+      "sha256": "fc6ae222aefaf8055b3dd3e3f3a548801690ab67082a61f64e82d3c1648c3855"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.142/AriaMCP-Portable.zip",
-      "sizeBytes": 18392911,
-      "sha256": "7586bd51d8ed9b57926ef7d45102f7d66503b70a08f499228b089d5ca9722cfb"
+      "file": "releases/0.3.143/AriaMCP-Portable.zip",
+      "sizeBytes": 18416324,
+      "sha256": "acffecd8627c8fc08fdba7ffb943d9fffeb39456ca2b28b898ab29e1402de330"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.142",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Terminal: every MCP call is two lines, the request with its arguments and the answer with its diagnostics, status and numbers."
+        }
+      ]
+    },
     {
       "version": "0.3.141",
       "released": "2026-12-15",
@@ -199,26 +208,17 @@
           "title": "All log lines in SQLite, Terminal date filter"
         }
       ]
-    },
-    {
-      "version": "0.3.122",
-      "released": "2026-12-13",
-      "notes": [
-        {
-          "title": "Human Owner of an agent"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Terminal: every MCP call is two lines, the request with its arguments and the answer with its diagnostics, status and numbers."
+      "title": "Unified: nine roots, projects_list and projects_get, the group Helpers"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-15T09:36:26Z",
-  "releaseSequence": 133,
+  "publishedAt": "2026-12-15T13:00:48Z",
+  "releaseSequence": 134,
   "released": "2026-12-15",
   "schemaVersion": 1,
-  "version": "0.3.142"
+  "version": "0.3.143"
 }
