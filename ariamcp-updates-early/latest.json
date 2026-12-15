@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.149/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19493350,
-      "sha256": "1f37d30a9d3b823366f88961841b30f6758c5f3cd02e263d51fa29463190f3ec",
+      "file": "releases/0.3.150/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19517135,
+      "sha256": "ad71d76946744b43afbaa61ddf4a8a606e81162896f4802e287edcdd765fa3a8",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.149/AriaMCP-Setup.exe",
-      "sizeBytes": 15795206,
-      "sha256": "7c97c5eb22d289090d0afd8a208ea75288793c67943773e0286f7349d7954841"
+      "file": "releases/0.3.150/AriaMCP-Setup.exe",
+      "sizeBytes": 15794903,
+      "sha256": "4585ed8da6901466411c3230de7c060b0e2c9eafecb14d7d2defc56329266589"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.149/AriaMCP-Portable.zip",
-      "sizeBytes": 18821377,
-      "sha256": "9f90367c2c65539e4b5b3b56101e6eda006cda5c7b130d498f55e0798e4c9a17"
+      "file": "releases/0.3.150/AriaMCP-Portable.zip",
+      "sizeBytes": 18824629,
+      "sha256": "0078857935578d202fae063db66ebf07acc7731079326b72ad0548c3c7a8b414"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.149",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Terminal: tool names, answer preview, very fast typing, no line stuck (full Go suite and the native terminal tests passed before this build)"
+        }
+      ]
+    },
     {
       "version": "0.3.148",
       "released": "2026-12-15",
@@ -199,31 +208,22 @@
           "title": "The Academy review window is larger and no longer scrolls sideways."
         }
       ]
-    },
-    {
-      "version": "0.3.129",
-      "released": "2026-12-14",
-      "notes": [
-        {
-          "title": "About offers Restart now when an automatic update has already installed the new version."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Terminal: tool names, answer preview, very fast typing, no line stuck (full Go suite and the native terminal tests passed before this build)"
+      "title": "Roles: root rows (All Apps, All Professions) and bulk Set Permissions menu; account cards count inherited tools (frontend only; Go suite passed on 0.3.149, native role tests passed)"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-15T20:40:43Z",
+  "publishedAt": "2026-12-15T21:04:41Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "0503af2fea31f3a6e2d0489c5caf56ee74eebb5a15c831dcfd6421d4b5ceb4da",
-    "count": 140
+    "sha256": "11cd9dcaecae6761f5ee31362f1edeb46384f2a9b1d7ad9dc515a0a2cdcd91ee",
+    "count": 141
   },
-  "releaseSequence": 140,
+  "releaseSequence": 141,
   "released": "2026-12-15",
   "schemaVersion": 1,
-  "version": "0.3.149"
+  "version": "0.3.150"
 }

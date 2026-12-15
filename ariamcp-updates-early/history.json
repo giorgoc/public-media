@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.150",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Roles: root rows (All Apps, All Professions) and bulk Set Permissions menu; account cards count inherited tools (frontend only; Go suite passed on 0.3.149, native role tests passed)"
+        }
+      ]
+    },
+    {
       "version": "0.3.149",
       "released": "2026-12-15",
       "notes": [
