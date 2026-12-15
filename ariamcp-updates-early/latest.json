@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.138/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19430773,
-      "sha256": "5127553c9fc9d1c93dc234489ec3bf8523830a48c6eb1d2034cc3dd5913369eb",
+      "file": "releases/0.3.139/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19430681,
+      "sha256": "765ebc9970ef76d87ee5507f6f3a099616f368d82960229869258c91ce00bdfc",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.138/AriaMCP-Setup.exe",
-      "sizeBytes": 15736762,
-      "sha256": "66cec8dbf7830192d2160fa843347240cab3449b08580665444a38cb42dd6d9e"
+      "file": "releases/0.3.139/AriaMCP-Setup.exe",
+      "sizeBytes": 15752971,
+      "sha256": "64eabf68bf60943890094cb8db9507bbe95d877dd6fc3d7e3f2e1c457141f7b1"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.138/AriaMCP-Portable.zip",
-      "sizeBytes": 18360574,
-      "sha256": "2eef02a3f8fa99459b35a6163cd5d9dafa62d618bb53197da05417524e786dd8"
+      "file": "releases/0.3.139/AriaMCP-Portable.zip",
+      "sizeBytes": 18366997,
+      "sha256": "3939f4266d3db2e3f5cf672bb4b1fa4141c8425be763f26a586c099f7b1f0dfd"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.138",
+      "released": "2026-12-14",
+      "notes": [
+        {
+          "title": "Agents have their own Tool Discovery Mode (Legacy, Unified or Auto); Unified now lists eight tools, so refresh the tool list or reconnect. New blue Windows logo."
+        }
+      ]
+    },
     {
       "version": "0.3.137",
       "released": "2026-12-14",
@@ -199,26 +208,17 @@
           "title": "Terminal types new log lines out"
         }
       ]
-    },
-    {
-      "version": "0.3.118",
-      "released": "2026-12-13",
-      "notes": [
-        {
-          "title": "Academy looks and works like the Marketplace"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Agents have their own Tool Discovery Mode (Legacy, Unified or Auto); Unified now lists eight tools, so refresh the tool list or reconnect. New blue Windows logo."
+      "title": "The Terminal reads like a terminal: prompts with the agent, the computer and the Windows user, one-line answers with time, items and size, timestamps on request."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-14T21:08:09Z",
-  "releaseSequence": 129,
-  "released": "2026-12-14",
+  "publishedAt": "2026-12-15T05:58:26Z",
+  "releaseSequence": 130,
+  "released": "2026-12-15",
   "schemaVersion": 1,
-  "version": "0.3.138"
+  "version": "0.3.139"
 }
