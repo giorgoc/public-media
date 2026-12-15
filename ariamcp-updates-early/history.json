@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.152",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Automatic update tested end to end (no change in behaviour); this release is installed by the service by itself in the 02:00 to 05:00 window"
+        }
+      ]
+    },
+    {
       "version": "0.3.151",
       "released": "2026-12-15",
       "notes": [

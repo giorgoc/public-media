@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.151/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19511964,
-      "sha256": "d78b65750cf359f5579d4a9bc62b890218aa7b8c7984b3b2b618b21690e89fab",
+      "file": "releases/0.3.152/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19511968,
+      "sha256": "d1799b325adb5579f4b5043711530bc0ae3938456b27a55306ca122c9cfbcc37",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.151/AriaMCP-Setup.exe",
-      "sizeBytes": 15803256,
-      "sha256": "2683821da91b64fd5e24904d56ff60a571edb8d40346aa94bd5dc7f0915c913e"
+      "file": "releases/0.3.152/AriaMCP-Setup.exe",
+      "sizeBytes": 15802694,
+      "sha256": "5792b9aeaad791608a007b4fd37542c88e631b8061420624b2348ee99056231e"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.151/AriaMCP-Portable.zip",
-      "sizeBytes": 18828107,
-      "sha256": "915df99531e8ed9e16b5dea7d68ae4e7e535a9bafb53628115533659823496bf"
+      "file": "releases/0.3.152/AriaMCP-Portable.zip",
+      "sizeBytes": 18828112,
+      "sha256": "998722818cc8ef11afbf5db009ffc2c99fdefd8cea8755d29c2f3665180bc692"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.151",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Tool Call Limit: a setting (Security and per policy), real retry-after (full Go suite passed before this build)"
+        }
+      ]
+    },
     {
       "version": "0.3.150",
       "released": "2026-12-15",
@@ -199,31 +208,22 @@
           "title": "Unified mode can browse and run tools by id; sys_search_tools comes next."
         }
       ]
-    },
-    {
-      "version": "0.3.131",
-      "released": "2026-12-14",
-      "notes": [
-        {
-          "title": "Tool Discovery Mode (Classic or Unified) with a stable seven-tool root; the new tools come in the next versions."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Tool Call Limit: a setting (Security and per policy), real retry-after (full Go suite passed before this build)"
+      "title": "Automatic update tested end to end (no change in behaviour); this release is installed by the service by itself in the 02:00 to 05:00 window"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-15T21:27:08Z",
+  "publishedAt": "2026-12-15T22:07:41Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "a49461c330609696714c444d0743cca02f4f4d182eaedcdd7abfce9fb5167c68",
-    "count": 142
+    "sha256": "7922d23a8295b50a8733d6163210d7e0bf1d9cbcce57f61abb3e73f376188dfa",
+    "count": 143
   },
-  "releaseSequence": 142,
+  "releaseSequence": 143,
   "released": "2026-12-15",
   "schemaVersion": 1,
-  "version": "0.3.151"
+  "version": "0.3.152"
 }
