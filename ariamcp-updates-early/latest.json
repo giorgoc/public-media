@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.143/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19471154,
-      "sha256": "99ffe60b7b5b92db1100a6ce1c3ce0e919506046a84af195e2013e43e25691be",
+      "file": "releases/0.3.144/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19470373,
+      "sha256": "16d50bdb3ead54115fba1f7d1bf489a212193f554a6094f504bcae53fff73221",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.143/AriaMCP-Setup.exe",
-      "sizeBytes": 15779293,
-      "sha256": "fc6ae222aefaf8055b3dd3e3f3a548801690ab67082a61f64e82d3c1648c3855"
+      "file": "releases/0.3.144/AriaMCP-Setup.exe",
+      "sizeBytes": 15777322,
+      "sha256": "6706313e4cd2a27035ab0bb613f1c774308a27d2de248d1bf0d98d6a51a55d0d"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.143/AriaMCP-Portable.zip",
-      "sizeBytes": 18416324,
-      "sha256": "acffecd8627c8fc08fdba7ffb943d9fffeb39456ca2b28b898ab29e1402de330"
+      "file": "releases/0.3.144/AriaMCP-Portable.zip",
+      "sizeBytes": 18417046,
+      "sha256": "0d8f3825efc84be8ae034127a133d4a7d9c8a238f3381dcc68ef88c100369f5b"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.143",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Unified: nine roots, projects_list and projects_get, the group Helpers"
+        }
+      ]
+    },
     {
       "version": "0.3.142",
       "released": "2026-12-15",
@@ -199,26 +208,17 @@
           "title": "Academy tree import 1/5"
         }
       ]
-    },
-    {
-      "version": "0.3.123",
-      "released": "2026-12-13",
-      "notes": [
-        {
-          "title": "All log lines in SQLite, Terminal date filter"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Unified: nine roots, projects_list and projects_get, the group Helpers"
+      "title": "Unified: project_id errors point to projects_list, first-contact instructions"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-15T13:00:48Z",
-  "releaseSequence": 134,
+  "publishedAt": "2026-12-15T13:20:52Z",
+  "releaseSequence": 135,
   "released": "2026-12-15",
   "schemaVersion": 1,
-  "version": "0.3.143"
+  "version": "0.3.144"
 }
