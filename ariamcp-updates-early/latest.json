@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.148/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19499810,
-      "sha256": "d053f688624dae723fa817fa121b055faa0d9d24975633e4a16dbd35eae4fd9a",
+      "file": "releases/0.3.149/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19493350,
+      "sha256": "1f37d30a9d3b823366f88961841b30f6758c5f3cd02e263d51fa29463190f3ec",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.148/AriaMCP-Setup.exe",
-      "sizeBytes": 15792782,
-      "sha256": "ca9a6f93e32b2cbc738613ea6e3749b6e74841e7a773a83809975d70c4ec5a13"
+      "file": "releases/0.3.149/AriaMCP-Setup.exe",
+      "sizeBytes": 15795206,
+      "sha256": "7c97c5eb22d289090d0afd8a208ea75288793c67943773e0286f7349d7954841"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.148/AriaMCP-Portable.zip",
-      "sizeBytes": 18817535,
-      "sha256": "b641406ae30f24b34203c7c5c3d1f02952d47d8b4e1a9b0e8cb47642c4c82c96"
+      "file": "releases/0.3.149/AriaMCP-Portable.zip",
+      "sizeBytes": 18821377,
+      "sha256": "9f90367c2c65539e4b5b3b56101e6eda006cda5c7b130d498f55e0798e4c9a17"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.148",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Review: Run Test is enabled as soon as the project is chosen (urgent fix; the change is in the Review dialog only, native review tests passed)"
+        }
+      ]
+    },
     {
       "version": "0.3.147",
       "released": "2026-12-15",
@@ -199,31 +208,22 @@
           "title": "About offers Restart now when an automatic update has already installed the new version."
         }
       ]
-    },
-    {
-      "version": "0.3.128",
-      "released": "2026-12-14",
-      "notes": [
-        {
-          "title": "Academy tree import: end-to-end tests"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Review: Run Test is enabled as soon as the project is chosen (urgent fix; the change is in the Review dialog only, native review tests passed)"
+      "title": "Terminal: tool names, answer preview, very fast typing, no line stuck (full Go suite and the native terminal tests passed before this build)"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-15T19:29:36Z",
+  "publishedAt": "2026-12-15T20:40:43Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "29955fdc1c404e0869b010fc8b6486357988c9d5081cfd9c04c51fab4a343d2a",
-    "count": 139
+    "sha256": "0503af2fea31f3a6e2d0489c5caf56ee74eebb5a15c831dcfd6421d4b5ceb4da",
+    "count": 140
   },
-  "releaseSequence": 139,
+  "releaseSequence": 140,
   "released": "2026-12-15",
   "schemaVersion": 1,
-  "version": "0.3.148"
+  "version": "0.3.149"
 }

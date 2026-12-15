@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.149",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Terminal: tool names, answer preview, very fast typing, no line stuck (full Go suite and the native terminal tests passed before this build)"
+        }
+      ]
+    },
+    {
       "version": "0.3.148",
       "released": "2026-12-15",
       "notes": [
