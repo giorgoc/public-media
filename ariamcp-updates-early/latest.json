@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.139/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19430681,
-      "sha256": "765ebc9970ef76d87ee5507f6f3a099616f368d82960229869258c91ce00bdfc",
+      "file": "releases/0.3.140/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19448102,
+      "sha256": "acc2054f8ee5ce82839998b2a2569b57d5097c03ab275148bea5b23b0de94f29",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.139/AriaMCP-Setup.exe",
-      "sizeBytes": 15752971,
-      "sha256": "64eabf68bf60943890094cb8db9507bbe95d877dd6fc3d7e3f2e1c457141f7b1"
+      "file": "releases/0.3.140/AriaMCP-Setup.exe",
+      "sizeBytes": 15757771,
+      "sha256": "abdc8b4bc2c2ed100c6c879840efdd0fadfe4b108aa028e4615e1f8f839c5af3"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.139/AriaMCP-Portable.zip",
-      "sizeBytes": 18366997,
-      "sha256": "3939f4266d3db2e3f5cf672bb4b1fa4141c8425be763f26a586c099f7b1f0dfd"
+      "file": "releases/0.3.140/AriaMCP-Portable.zip",
+      "sizeBytes": 18386134,
+      "sha256": "70952d275fa500282fc6d083c58c020f0805f3f841a7741c09efcc4d62d0326b"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.139",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "The Terminal reads like a terminal: prompts with the agent, the computer and the Windows user, one-line answers with time, items and size, timestamps on request."
+        }
+      ]
+    },
     {
       "version": "0.3.138",
       "released": "2026-12-14",
@@ -199,26 +208,17 @@
           "title": "Academy: no warning for an empty Cloud Academy"
         }
       ]
-    },
-    {
-      "version": "0.3.119",
-      "released": "2026-12-13",
-      "notes": [
-        {
-          "title": "Terminal types new log lines out"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "The Terminal reads like a terminal: prompts with the agent, the computer and the Windows user, one-line answers with time, items and size, timestamps on request."
+      "title": "Academy Tool Library: a Resource lists the apps, groups and tools it is guidance for; agents see them both ways."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-15T05:58:26Z",
-  "releaseSequence": 130,
+  "publishedAt": "2026-12-15T06:39:07Z",
+  "releaseSequence": 131,
   "released": "2026-12-15",
   "schemaVersion": 1,
-  "version": "0.3.139"
+  "version": "0.3.140"
 }
