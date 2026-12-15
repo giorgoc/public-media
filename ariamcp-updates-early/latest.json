@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.150/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19517135,
-      "sha256": "ad71d76946744b43afbaa61ddf4a8a606e81162896f4802e287edcdd765fa3a8",
+      "file": "releases/0.3.151/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19511964,
+      "sha256": "d78b65750cf359f5579d4a9bc62b890218aa7b8c7984b3b2b618b21690e89fab",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.150/AriaMCP-Setup.exe",
-      "sizeBytes": 15794903,
-      "sha256": "4585ed8da6901466411c3230de7c060b0e2c9eafecb14d7d2defc56329266589"
+      "file": "releases/0.3.151/AriaMCP-Setup.exe",
+      "sizeBytes": 15803256,
+      "sha256": "2683821da91b64fd5e24904d56ff60a571edb8d40346aa94bd5dc7f0915c913e"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.150/AriaMCP-Portable.zip",
-      "sizeBytes": 18824629,
-      "sha256": "0078857935578d202fae063db66ebf07acc7731079326b72ad0548c3c7a8b414"
+      "file": "releases/0.3.151/AriaMCP-Portable.zip",
+      "sizeBytes": 18828107,
+      "sha256": "915df99531e8ed9e16b5dea7d68ae4e7e535a9bafb53628115533659823496bf"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.150",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Roles: root rows (All Apps, All Professions) and bulk Set Permissions menu; account cards count inherited tools (frontend only; Go suite passed on 0.3.149, native role tests passed)"
+        }
+      ]
+    },
     {
       "version": "0.3.149",
       "released": "2026-12-15",
@@ -199,31 +208,22 @@
           "title": "Tool Discovery Mode (Classic or Unified) with a stable seven-tool root; the new tools come in the next versions."
         }
       ]
-    },
-    {
-      "version": "0.3.130",
-      "released": "2026-12-14",
-      "notes": [
-        {
-          "title": "The Academy review window is larger and no longer scrolls sideways."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Roles: root rows (All Apps, All Professions) and bulk Set Permissions menu; account cards count inherited tools (frontend only; Go suite passed on 0.3.149, native role tests passed)"
+      "title": "Tool Call Limit: a setting (Security and per policy), real retry-after (full Go suite passed before this build)"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-15T21:04:41Z",
+  "publishedAt": "2026-12-15T21:27:08Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "11cd9dcaecae6761f5ee31362f1edeb46384f2a9b1d7ad9dc515a0a2cdcd91ee",
-    "count": 141
+    "sha256": "a49461c330609696714c444d0743cca02f4f4d182eaedcdd7abfce9fb5167c68",
+    "count": 142
   },
-  "releaseSequence": 141,
+  "releaseSequence": 142,
   "released": "2026-12-15",
   "schemaVersion": 1,
-  "version": "0.3.150"
+  "version": "0.3.151"
 }

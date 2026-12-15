@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.151",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Tool Call Limit: a setting (Security and per policy), real retry-after (full Go suite passed before this build)"
+        }
+      ]
+    },
+    {
       "version": "0.3.150",
       "released": "2026-12-15",
       "notes": [
