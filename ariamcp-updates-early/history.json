@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.147",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Academy import Help is complete (every object, categories and tags, examples), errors name the field path; the Terminal types a call before showing its answer (Go suite passed before this build)"
+        }
+      ]
+    },
+    {
       "version": "0.3.146",
       "released": "2026-12-15",
       "notes": [

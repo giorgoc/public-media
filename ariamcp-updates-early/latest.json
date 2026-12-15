@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.146/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19494150,
-      "sha256": "aa04c76f7c299b7df91955c1dd4b9073cf5cd70a7c7a23cee11403f8aa845c9f",
+      "file": "releases/0.3.147/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19510468,
+      "sha256": "db070366267e327514b16c61a76147ddd99ce08432497e9c09651b1e0af7e260",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.146/AriaMCP-Setup.exe",
-      "sizeBytes": 15783070,
-      "sha256": "664f34fe0f1f6b8885e6a7ec300619f032300defac0772711c17a43f1c4ab8b4"
+      "file": "releases/0.3.147/AriaMCP-Setup.exe",
+      "sizeBytes": 15789058,
+      "sha256": "fc74b0cdd7094b9a85c6bbf9c8be6f60c23c3df086438e8269838386b242c822"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.146/AriaMCP-Portable.zip",
-      "sizeBytes": 18807565,
-      "sha256": "6bc2620b5999779ab4fd4628e9aebff872339d3afba3670239ec76d12616e70b"
+      "file": "releases/0.3.147/AriaMCP-Portable.zip",
+      "sizeBytes": 18817276,
+      "sha256": "1392fb4fe1062afe809323819688083cad5f4777d98dddbc107329360e008dd8"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.146",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Search is much faster: the library fingerprint and the taxonomy are no longer read again for every answer or every Resource (full Go suite passed before this build)"
+        }
+      ]
+    },
     {
       "version": "0.3.145",
       "released": "2026-12-15",
@@ -199,31 +208,22 @@
           "title": "Academy tree import: agent documentation"
         }
       ]
-    },
-    {
-      "version": "0.3.126",
-      "released": "2026-12-14",
-      "notes": [
-        {
-          "title": "Academy tree import: review the proposed hierarchy before approving"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Search is much faster: the library fingerprint and the taxonomy are no longer read again for every answer or every Resource (full Go suite passed before this build)"
+      "title": "Academy import Help is complete (every object, categories and tags, examples), errors name the field path; the Terminal types a call before showing its answer (Go suite passed before this build)"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-15T17:24:38Z",
+  "publishedAt": "2026-12-15T18:12:40Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "91347747456c6cdef33a597a7e7cf2700381bb7c5e2b6791148099e45b377ff7",
-    "count": 137
+    "sha256": "091f1c69eadea2cb9e4c6e5cb143d0101303daa8e9e661a01b390f308d276aab",
+    "count": 138
   },
-  "releaseSequence": 137,
+  "releaseSequence": 138,
   "released": "2026-12-15",
   "schemaVersion": 1,
-  "version": "0.3.146"
+  "version": "0.3.147"
 }
