@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.147/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19510468,
-      "sha256": "db070366267e327514b16c61a76147ddd99ce08432497e9c09651b1e0af7e260",
+      "file": "releases/0.3.148/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19499810,
+      "sha256": "d053f688624dae723fa817fa121b055faa0d9d24975633e4a16dbd35eae4fd9a",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.147/AriaMCP-Setup.exe",
-      "sizeBytes": 15789058,
-      "sha256": "fc74b0cdd7094b9a85c6bbf9c8be6f60c23c3df086438e8269838386b242c822"
+      "file": "releases/0.3.148/AriaMCP-Setup.exe",
+      "sizeBytes": 15792782,
+      "sha256": "ca9a6f93e32b2cbc738613ea6e3749b6e74841e7a773a83809975d70c4ec5a13"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.147/AriaMCP-Portable.zip",
-      "sizeBytes": 18817276,
-      "sha256": "1392fb4fe1062afe809323819688083cad5f4777d98dddbc107329360e008dd8"
+      "file": "releases/0.3.148/AriaMCP-Portable.zip",
+      "sizeBytes": 18817535,
+      "sha256": "b641406ae30f24b34203c7c5c3d1f02952d47d8b4e1a9b0e8cb47642c4c82c96"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.147",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Academy import Help is complete (every object, categories and tags, examples), errors name the field path; the Terminal types a call before showing its answer (Go suite passed before this build)"
+        }
+      ]
+    },
     {
       "version": "0.3.146",
       "released": "2026-12-15",
@@ -199,31 +208,22 @@
           "title": "Academy tree import: end-to-end tests"
         }
       ]
-    },
-    {
-      "version": "0.3.127",
-      "released": "2026-12-14",
-      "notes": [
-        {
-          "title": "Academy tree import: agent documentation"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Academy import Help is complete (every object, categories and tags, examples), errors name the field path; the Terminal types a call before showing its answer (Go suite passed before this build)"
+      "title": "Review: Run Test is enabled as soon as the project is chosen (urgent fix; the change is in the Review dialog only, native review tests passed)"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-15T18:12:40Z",
+  "publishedAt": "2026-12-15T19:29:36Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "091f1c69eadea2cb9e4c6e5cb143d0101303daa8e9e661a01b390f308d276aab",
-    "count": 138
+    "sha256": "29955fdc1c404e0869b010fc8b6486357988c9d5081cfd9c04c51fab4a343d2a",
+    "count": 139
   },
-  "releaseSequence": 138,
+  "releaseSequence": 139,
   "released": "2026-12-15",
   "schemaVersion": 1,
-  "version": "0.3.147"
+  "version": "0.3.148"
 }

@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.148",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Review: Run Test is enabled as soon as the project is chosen (urgent fix; the change is in the Review dialog only, native review tests passed)"
+        }
+      ]
+    },
+    {
       "version": "0.3.147",
       "released": "2026-12-15",
       "notes": [
