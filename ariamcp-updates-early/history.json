@@ -1,0 +1,1236 @@
+{
+  "schemaVersion": 1,
+  "releases": [
+    {
+      "version": "0.3.145",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "The compact About: two columns, update history, one footer action"
+        }
+      ]
+    },
+    {
+      "version": "0.3.144",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Unified: project_id errors point to projects_list, first-contact instructions"
+        }
+      ]
+    },
+    {
+      "version": "0.3.143",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Unified: nine roots, projects_list and projects_get, the group Helpers"
+        }
+      ]
+    },
+    {
+      "version": "0.3.142",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Terminal: every MCP call is two lines, the request with its arguments and the answer with its diagnostics, status and numbers."
+        }
+      ]
+    },
+    {
+      "version": "0.3.141",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Tool and Academy relationships: a link has a weight and a reason, and the guide linked to a tool is offered next to it in a search."
+        }
+      ]
+    },
+    {
+      "version": "0.3.140",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Academy Tool Library: a Resource lists the apps, groups and tools it is guidance for; agents see them both ways."
+        }
+      ]
+    },
+    {
+      "version": "0.3.139",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "The Terminal reads like a terminal: prompts with the agent, the computer and the Windows user, one-line answers with time, items and size, timestamps on request."
+        }
+      ]
+    },
+    {
+      "version": "0.3.138",
+      "released": "2026-12-14",
+      "notes": [
+        {
+          "title": "Agents have their own Tool Discovery Mode (Legacy, Unified or Auto); Unified now lists eight tools, so refresh the tool list or reconnect. New blue Windows logo."
+        }
+      ]
+    },
+    {
+      "version": "0.3.137",
+      "released": "2026-12-14",
+      "notes": [
+        {
+          "title": "New look: the new splash and the new Aria logo (her face, white lines on black)."
+        }
+      ]
+    },
+    {
+      "version": "0.3.136",
+      "released": "2026-12-14",
+      "notes": [
+        {
+          "title": "Unified Discovery complete: acceptance tests, comparative report, real-agent scenario."
+        }
+      ]
+    },
+    {
+      "version": "0.3.135",
+      "released": "2026-12-14",
+      "notes": [
+        {
+          "title": "Unified mode: native tool, MCP Admin, revocation and 500-App scale are tested."
+        }
+      ]
+    },
+    {
+      "version": "0.3.134",
+      "released": "2026-12-14",
+      "notes": [
+        {
+          "title": "Unified mode: a search also names the expertise worth reading first."
+        }
+      ]
+    },
+    {
+      "version": "0.3.133",
+      "released": "2026-12-14",
+      "notes": [
+        {
+          "title": "Unified mode: sys_search_tools finds the tool for a task in words."
+        }
+      ]
+    },
+    {
+      "version": "0.3.132",
+      "released": "2026-12-14",
+      "notes": [
+        {
+          "title": "Unified mode can browse and run tools by id; sys_search_tools comes next."
+        }
+      ]
+    },
+    {
+      "version": "0.3.131",
+      "released": "2026-12-14",
+      "notes": [
+        {
+          "title": "Tool Discovery Mode (Classic or Unified) with a stable seven-tool root; the new tools come in the next versions."
+        }
+      ]
+    },
+    {
+      "version": "0.3.130",
+      "released": "2026-12-14",
+      "notes": [
+        {
+          "title": "The Academy review window is larger and no longer scrolls sideways."
+        }
+      ]
+    },
+    {
+      "version": "0.3.129",
+      "released": "2026-12-14",
+      "notes": [
+        {
+          "title": "About offers Restart now when an automatic update has already installed the new version."
+        }
+      ]
+    },
+    {
+      "version": "0.3.128",
+      "released": "2026-12-14",
+      "notes": [
+        {
+          "title": "Academy tree import: end-to-end tests"
+        }
+      ]
+    },
+    {
+      "version": "0.3.127",
+      "released": "2026-12-14",
+      "notes": [
+        {
+          "title": "Academy tree import: agent documentation"
+        }
+      ]
+    },
+    {
+      "version": "0.3.126",
+      "released": "2026-12-14",
+      "notes": [
+        {
+          "title": "Academy tree import: review the proposed hierarchy before approving"
+        }
+      ]
+    },
+    {
+      "version": "0.3.125",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Academy tree import 2/5"
+        }
+      ]
+    },
+    {
+      "version": "0.3.124",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Academy tree import 1/5"
+        }
+      ]
+    },
+    {
+      "version": "0.3.123",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "All log lines in SQLite, Terminal date filter"
+        }
+      ]
+    },
+    {
+      "version": "0.3.122",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Human Owner of an agent"
+        }
+      ]
+    },
+    {
+      "version": "0.3.121",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Toolkit and Cloud Toolkit naming, Academy first in the menu"
+        }
+      ]
+    },
+    {
+      "version": "0.3.120",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Academy: no warning for an empty Cloud Academy"
+        }
+      ]
+    },
+    {
+      "version": "0.3.119",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Terminal types new log lines out"
+        }
+      ]
+    },
+    {
+      "version": "0.3.118",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Academy looks and works like the Marketplace"
+        }
+      ]
+    },
+    {
+      "version": "0.3.117",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Icon picker: Browse Files no longer ends the program"
+        }
+      ]
+    },
+    {
+      "version": "0.3.116",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "New splash and icon, clickable footer ticker"
+        }
+      ]
+    },
+    {
+      "version": "0.3.115",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Academy: Card View with the Professions as cards"
+        }
+      ]
+    },
+    {
+      "version": "0.3.114",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Grouped navigation (0.3.113 reverted)"
+        }
+      ]
+    },
+    {
+      "version": "0.3.113",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Two-level navigation: four sections and a row of pages"
+        }
+      ]
+    },
+    {
+      "version": "0.3.112",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Footer line is empty on the Terminal view"
+        }
+      ]
+    },
+    {
+      "version": "0.3.111",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Academy: help for agents (six topics), initialization text"
+        }
+      ]
+    },
+    {
+      "version": "0.3.110",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Expertise: Provider distribution, export and import, Cloud Academy; the page is called Academy"
+        }
+      ]
+    },
+    {
+      "version": "0.3.109",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Expertise: agent tools (discover, search, get resource), MCP Admin for the Academy, Skills retired"
+        }
+      ]
+    },
+    {
+      "version": "0.3.108",
+      "released": "2026-12-13",
+      "notes": [
+        {
+          "title": "Expertise: the Academy screens (Professions, Specialties, Resources), Professions in projects and roles"
+        }
+      ]
+    },
+    {
+      "version": "0.3.105",
+      "released": "2026-12-12",
+      "notes": [
+        {
+          "title": "Year/month activity folders, old logs stored in SQLite, Old Log Files card"
+        }
+      ]
+    },
+    {
+      "version": "0.3.103",
+      "released": "2026-12-12",
+      "notes": [
+        {
+          "title": "Monitoring: Search button, scrolling table; code viewer"
+        }
+      ]
+    },
+    {
+      "version": "0.3.101",
+      "released": "2026-12-12",
+      "notes": [
+        {
+          "title": "go.mod fix, logging test fix, SQLite activity"
+        }
+      ]
+    },
+    {
+      "version": "0.3.99",
+      "released": "2026-12-12",
+      "notes": [
+        {
+          "title": "SQLite activity store and Monitoring page; protect-data tool (off)"
+        }
+      ]
+    },
+    {
+      "version": "0.3.97",
+      "released": "2026-12-12",
+      "notes": [
+        {
+          "title": "Footer line faster; Roles sub tabs; agent tab simplifications"
+        }
+      ]
+    },
+    {
+      "version": "0.3.96",
+      "released": "2026-12-12",
+      "notes": [
+        {
+          "title": "Service authority phase 3: writes of accounts, projects, settings and more can go through the service (switch off by default)"
+        }
+      ]
+    },
+    {
+      "version": "0.3.95",
+      "released": "2026-12-12",
+      "notes": [
+        {
+          "title": "MCP 2026-07-28 support; a stopped service blocks the app with Start it now"
+        }
+      ]
+    },
+    {
+      "version": "0.3.94",
+      "released": "2026-12-12",
+      "notes": [
+        {
+          "title": "Footer terminal line types every message with a blinking cursor; DevFlow motion and grey colours"
+        }
+      ]
+    },
+    {
+      "version": "0.3.92",
+      "released": "2026-12-12",
+      "notes": [
+        {
+          "title": "DevFlow: slim scrollbars, double-click launcher (plus 0.3.88 to 0.3.91)"
+        }
+      ]
+    },
+    {
+      "version": "0.3.91",
+      "released": "2026-12-12"
+    },
+    {
+      "version": "0.3.87",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Agent Data Sources: connections and Data Sources per agent, scope groups in the SQL tool editor, Agent choice in Run Test"
+        }
+      ]
+    },
+    {
+      "version": "0.3.86",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Variable scopes: agent, project and app variables for scripts; Variables tab for agents"
+        }
+      ]
+    },
+    {
+      "version": "0.3.85",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "0.3.85: agents in many projects (memberships, project_id on every request, Agents page)"
+        }
+      ]
+    },
+    {
+      "version": "0.3.84",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Data Sources: a Database Tool names Data Source 1 to 10, each project maps its own connection"
+        }
+      ]
+    },
+    {
+      "version": "0.3.83",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Tree View Install/Uninstall; Roles follows Apps tab"
+        }
+      ]
+    },
+    {
+      "version": "0.3.82",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Service authority phase 3 part 1 (switch off)"
+        }
+      ]
+    },
+    {
+      "version": "0.3.81",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Roles: three-state permission button"
+        }
+      ]
+    },
+    {
+      "version": "0.3.80",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Settings back in the navigation; footer activity line"
+        }
+      ]
+    },
+    {
+      "version": "0.3.79",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Navigation icons; Settings gear and Terminal icon"
+        }
+      ]
+    },
+    {
+      "version": "0.3.78",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Toolkit tree root reads Marketplace"
+        }
+      ]
+    },
+    {
+      "version": "0.3.77",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Desktop reads through the service (switch off by default), stopped-service banner"
+        }
+      ]
+    },
+    {
+      "version": "0.3.76",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Management pipe switch (off), read proxy, pipe race fixes"
+        }
+      ]
+    },
+    {
+      "version": "0.3.75",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Management protocol and pipe harness (not started, no behaviour change)"
+        }
+      ]
+    },
+    {
+      "version": "0.3.74",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Operation table of the management API (no behaviour change)"
+        }
+      ]
+    },
+    {
+      "version": "0.3.73",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Native HTTP Tool"
+        }
+      ]
+    },
+    {
+      "version": "0.3.72",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Smart project choice in the admin Test"
+        }
+      ]
+    },
+    {
+      "version": "0.3.71",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Test windows parked; service authority plan in main"
+        }
+      ]
+    },
+    {
+      "version": "0.3.69",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Bell counts only today's unread"
+        }
+      ]
+    },
+    {
+      "version": "0.3.68",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Bell badge says 9+ above 9"
+        }
+      ]
+    },
+    {
+      "version": "0.3.67",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "http_request with HTTP_ALLOWED_DOMAINS and add_http_domain"
+        }
+      ]
+    },
+    {
+      "version": "0.3.66",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Edit a variable value in a larger box"
+        }
+      ]
+    },
+    {
+      "version": "0.3.65",
+      "released": "2026-12-11",
+      "notes": [
+        {
+          "title": "Project environment is no longer lost by a stale Edit Project dialog"
+        }
+      ]
+    },
+    {
+      "version": "0.3.64",
+      "released": "2026-12-10",
+      "notes": [
+        {
+          "title": "Platform tools carry the sys_ prefix"
+        }
+      ]
+    },
+    {
+      "version": "0.3.63",
+      "released": "2026-12-10",
+      "notes": [
+        {
+          "title": "Roles tree: no allowed-tool counts"
+        }
+      ]
+    },
+    {
+      "version": "0.3.62",
+      "released": "2026-12-10",
+      "notes": [
+        {
+          "title": "The five legacy management tools are no longer listed; mcp_admin is the only administrative surface"
+        }
+      ]
+    },
+    {
+      "version": "0.3.61",
+      "released": "2026-12-10",
+      "notes": [
+        {
+          "title": "MCP Admin is a built-in Discovery Tool (mcp_admin) with the administrative tools under it"
+        }
+      ]
+    },
+    {
+      "version": "0.3.60",
+      "released": "2026-12-10",
+      "notes": [
+        {
+          "title": "Roles tab: MCP Admin in the tree, collapsed by default, live search"
+        }
+      ]
+    },
+    {
+      "version": "0.3.59",
+      "released": "2026-12-10",
+      "notes": [
+        {
+          "title": "Change Request integrity: duplicates, superseded, full audit"
+        }
+      ]
+    },
+    {
+      "version": "0.3.58",
+      "released": "2026-12-10",
+      "notes": [
+        {
+          "title": "Phase 2 of dynamic project inheritance"
+        }
+      ]
+    },
+    {
+      "version": "0.3.57",
+      "released": "2026-12-10",
+      "notes": [
+        {
+          "title": "Phase 1 of dynamic project inheritance"
+        }
+      ]
+    },
+    {
+      "version": "0.3.56",
+      "released": "2026-12-10",
+      "notes": [
+        {
+          "title": "Administrator tests independent of MCP rules; project None"
+        }
+      ]
+    },
+    {
+      "version": "0.3.55",
+      "released": "2026-12-10",
+      "notes": [
+        {
+          "title": "Administrative tests take the project as context only"
+        }
+      ]
+    },
+    {
+      "version": "0.3.54",
+      "released": "2026-12-10",
+      "notes": [
+        {
+          "title": "Unsaved drafts are tested in the Windows service; service audit log"
+        }
+      ]
+    },
+    {
+      "version": "0.3.53",
+      "released": "2026-12-09",
+      "notes": [
+        {
+          "title": "Tool Tests and version tests run in the Windows service, with the execution context and account shown"
+        }
+      ]
+    },
+    {
+      "version": "0.3.52",
+      "released": "2026-12-09",
+      "notes": [
+        {
+          "title": "An application may have no tools; its tools are separate proposals approved on their own"
+        }
+      ]
+    },
+    {
+      "version": "0.3.51",
+      "released": "2026-12-09",
+      "notes": [
+        {
+          "title": "A proposal sent again after a rejection keeps its application. System is not a Marketplace card."
+        }
+      ]
+    },
+    {
+      "version": "0.3.50",
+      "released": "2026-12-08",
+      "notes": [
+        {
+          "title": "File System: list_recursive and folder_size. MCP Admin: get_help."
+        }
+      ]
+    },
+    {
+      "version": "0.3.49",
+      "released": "2026-12-08",
+      "notes": [
+        {
+          "title": "Fix: the Windows service now finds the applications created at the desktop, so an agent can submit a tool under an existing application and admin_apps list/get shows it."
+        }
+      ]
+    },
+    {
+      "version": "0.3.48",
+      "released": "2026-12-08",
+      "notes": [
+        {
+          "title": "Short Description is for applications only. MCP Admin: agents can cancel their own pending requests and the category rule for tools under an application is documented. The MCP Admin drawer shows Built-in Tools. Roles: one scrollbar. Labels are no longer selectable."
+        }
+      ]
+    },
+    {
+      "version": "0.3.47",
+      "released": "2026-12-08",
+      "notes": [
+        {
+          "title": "Edit Project: Roles is one table with a Skill section; no Root row, no notice. Edit Tool and Edit App no longer have a Projects tab."
+        }
+      ]
+    },
+    {
+      "version": "0.3.46",
+      "released": "2026-12-08",
+      "notes": [
+        {
+          "title": "Permissions: a Discovery Tool is now shown whenever a tool under it is allowed, for discovery only (nothing is promoted to the top level any more)"
+        },
+        {
+          "title": "Roles tab: two states only (checked or not), a lighter check for a group that is only visible, and a count of the allowed tools per group"
+        }
+      ]
+    },
+    {
+      "version": "0.3.45",
+      "released": "2026-12-08",
+      "notes": [
+        {
+          "title": "Skills: the Title field fills the row beside Enable in Add and Edit Skill"
+        }
+      ]
+    },
+    {
+      "version": "0.3.44",
+      "released": "2026-12-08",
+      "notes": [
+        {
+          "title": "Skills: Search drawer, tabs with counts and a Create Skill menu (Create, Import), the same as the Marketplace; Export is in Edit Skill only"
+        }
+      ]
+    },
+    {
+      "version": "0.3.43",
+      "released": "2026-12-08",
+      "notes": [
+        {
+          "title": "Skills: tabbed Add/Edit Skill (General, Script, Tags, Dependencies)"
+        },
+        {
+          "title": "Skills: export and import, and a Markdown toolbar with a safe preview for Instructions"
+        },
+        {
+          "title": "What's new in About lists every release newer than the installed one"
+        },
+        {
+          "title": "Apps are visible to agents, MCP Admin app refinements, Disk Space no longer a standalone Marketplace app, deeper Marketplace keyword search"
+        }
+      ]
+    },
+    {
+      "version": "0.3.36",
+      "released": "2026-12-08",
+      "notes": [
+        {
+          "title": "Clearer message when an automatic update already installed the release (close and reopen AriaMCP)"
+        }
+      ]
+    },
+    {
+      "version": "0.3.35",
+      "released": "2026-12-07",
+      "notes": [
+        {
+          "title": "Skills: written instructions that tell an agent how to combine tools. A Skills page, Skills on projects and roles, discover_skills and get_skill for agents, and admin_skills in MCP Admin."
+        }
+      ]
+    },
+    {
+      "version": "0.3.34",
+      "released": "2026-12-07",
+      "notes": [
+        {
+          "title": "An agent can now move and re-propose the applications and tools it made, and move a tool into an application it made."
+        }
+      ]
+    },
+    {
+      "version": "0.3.33",
+      "released": "2026-12-07",
+      "notes": [
+        {
+          "title": "submit now says why a parent application was not found."
+        }
+      ]
+    },
+    {
+      "version": "0.3.32",
+      "released": "2026-12-07",
+      "notes": [
+        {
+          "title": "submit now finds the parent application by name ignoring case, spaces and the display title."
+        }
+      ]
+    },
+    {
+      "version": "0.3.31",
+      "released": "2026-12-07",
+      "notes": [
+        {
+          "title": "Every tool can now have an icon and a short description: in the Edit Tool dialog, in proposals and their review, in versions and export, and in the Marketplace and Tree View."
+        }
+      ]
+    },
+    {
+      "version": "0.3.30",
+      "released": "2026-12-07",
+      "notes": [
+        {
+          "title": "The App Icon selector now has the complete Font Awesome Pro library: 4349 icons in 17 styles."
+        }
+      ]
+    },
+    {
+      "version": "0.3.29",
+      "released": "2026-12-07",
+      "notes": [
+        {
+          "title": "Each Marketplace card now shows a cube and the number of tools under the short description."
+        }
+      ]
+    },
+    {
+      "version": "0.3.28",
+      "released": "2026-12-07",
+      "notes": [
+        {
+          "title": "An agent can now propose a new tool under an application (submit parent). Moving a tool in the Tree View into an application that widens access now asks for confirmation instead of failing."
+        }
+      ]
+    },
+    {
+      "version": "0.3.27",
+      "released": "2026-12-07",
+      "notes": [
+        {
+          "title": "The Tree View of the Marketplace is back as Settings \u003e General \u003e Show Tree View (off by default), with an App View / Tree View switch and drag and drop of tools between applications."
+        }
+      ]
+    },
+    {
+      "version": "0.3.26",
+      "released": "2026-12-07",
+      "notes": [
+        {
+          "title": "Change Requests show the whole script of a tool; a clear message when an update cannot write to Program Files."
+        }
+      ]
+    },
+    {
+      "version": "0.3.25",
+      "released": "2026-12-06",
+      "notes": [
+        {
+          "title": "MCP Admin can build and edit a complete application through one Change Request (create_app, edit_app)."
+        }
+      ]
+    },
+    {
+      "version": "0.3.24",
+      "released": "2026-12-06",
+      "notes": [
+        {
+          "title": "Application versions: Package and Custom tools, update preview with release notes, Version column; minor UI fixes."
+        }
+      ]
+    },
+    {
+      "version": "0.3.23",
+      "released": "2026-12-06",
+      "notes": [
+        {
+          "title": "Marketplace: tabs with counts, new application cards, a Short Description for applications."
+        }
+      ]
+    },
+    {
+      "version": "0.3.22",
+      "released": "2026-12-06",
+      "notes": [
+        {
+          "title": "Marketplace drawer: Delete on the left, Install on the right."
+        }
+      ]
+    },
+    {
+      "version": "0.3.21",
+      "released": "2026-12-06",
+      "notes": [
+        {
+          "title": "Heartbeat from the service now carries the applications; Marketplace: Search button."
+        }
+      ]
+    },
+    {
+      "version": "0.3.20",
+      "released": "2026-12-06",
+      "notes": [
+        {
+          "title": "About checks for updates when opened; a new version shows only Download and install."
+        }
+      ]
+    },
+    {
+      "version": "0.3.19",
+      "released": "2026-12-06",
+      "notes": [
+        {
+          "title": "A real splash window: the splash and its loader first, then the window opens when the start work is done."
+        }
+      ]
+    },
+    {
+      "version": "0.3.18",
+      "released": "2026-12-06",
+      "notes": [
+        {
+          "title": "Tools inherit the projects and the category of their application; a tool can only switch a project off."
+        }
+      ]
+    },
+    {
+      "version": "0.3.17",
+      "released": "2026-12-06",
+      "notes": [
+        {
+          "title": "App drawer: a Manage menu (Tools, Edit App, Properties, Export); Export writes a Marketplace package folder."
+        }
+      ]
+    },
+    {
+      "version": "0.3.16",
+      "released": "2026-12-06",
+      "notes": [
+        {
+          "title": "Marketplace: one list, always connected, a Manage drawer with filters, Create App menu with Import; no Marketplace settings."
+        }
+      ]
+    },
+    {
+      "version": "0.3.15",
+      "released": "2026-12-06",
+      "notes": [
+        {
+          "title": "Settings \u003e Monitoring: a Heartbeat that sends the version, server name and installed applications to a web address you choose."
+        }
+      ]
+    },
+    {
+      "version": "0.3.14",
+      "released": "2026-12-06",
+      "notes": [
+        {
+          "title": "Edit Account: the MCP Client tab no longer has Connection Instructions"
+        }
+      ]
+    },
+    {
+      "version": "0.3.13",
+      "released": "2026-12-06",
+      "notes": [
+        {
+          "title": "The splash is shown first: the window is created hidden and appears when the splash is drawn"
+        }
+      ]
+    },
+    {
+      "version": "0.3.12",
+      "released": "2026-12-06",
+      "notes": [
+        {
+          "title": "Fix: an update no longer fails with Access is denied when a window is still running from the previous program file"
+        }
+      ]
+    },
+    {
+      "version": "0.3.11",
+      "released": "2026-12-06",
+      "notes": [
+        {
+          "title": "Tests only: the two Managed Instances regression suites fixed (no product change)"
+        }
+      ]
+    },
+    {
+      "version": "0.3.10",
+      "released": "2026-12-05",
+      "notes": [
+        {
+          "title": "Marketplace: Delete an uninstalled application, tools in the catalog preview, no tree view, Edit in the app drawer"
+        }
+      ]
+    },
+    {
+      "version": "0.3.9",
+      "released": "2026-12-05",
+      "notes": [
+        {
+          "title": "Edit Tool: Documentation first, PowerShell laid out while typing; Edit App: Basic Details, Tags, Test; the AriaMCP wave glyph as the default icon"
+        }
+      ]
+    },
+    {
+      "version": "0.3.8",
+      "released": "2026-12-05",
+      "notes": [
+        {
+          "title": "Marketplace: catalog of signed app packages (Disk Space, System Health, Server Tools), Download, Install, Update, Import"
+        }
+      ]
+    },
+    {
+      "version": "0.3.7",
+      "released": "2026-12-05",
+      "notes": [
+        {
+          "title": "Icon Selector: the complete Font Awesome Free library (1992 icons)"
+        }
+      ]
+    },
+    {
+      "version": "0.3.6",
+      "released": "2026-12-05",
+      "notes": [
+        {
+          "title": "App icons: App Icon selector (Font Awesome and custom PNG) for applications"
+        }
+      ]
+    },
+    {
+      "version": "0.3.5",
+      "released": "2026-12-05",
+      "notes": [
+        {
+          "title": "MCP client types (ChatGPT, Hermes Agent), Environment with Parameters and Connections subtabs"
+        }
+      ]
+    },
+    {
+      "version": "0.3.4",
+      "released": "2026-12-05",
+      "notes": [
+        {
+          "title": "Drawer from the left, toggles for project Apps and account Roles, Tree View clean-up, Incoming Requests in two cards, new branding"
+        }
+      ]
+    },
+    {
+      "version": "0.3.3",
+      "released": "2026-12-04",
+      "notes": [
+        {
+          "title": "Marketplace-UI-pass"
+        }
+      ]
+    },
+    {
+      "version": "0.3.2",
+      "released": "2026-12-04",
+      "notes": [
+        {
+          "title": "Marketplace-opens-by-itself"
+        }
+      ]
+    },
+    {
+      "version": "0.3.1",
+      "released": "2026-12-04",
+      "notes": [
+        {
+          "title": "Default-roles-and-toolkit-version-format"
+        }
+      ]
+    },
+    {
+      "version": "0.3.0",
+      "released": "2026-12-04",
+      "notes": [
+        {
+          "title": "Marketplace-and-applications"
+        }
+      ]
+    },
+    {
+      "version": "0.2.25",
+      "released": "2026-12-04",
+      "notes": [
+        {
+          "title": "About-health-toolkit-version"
+        }
+      ]
+    },
+    {
+      "version": "0.2.24",
+      "released": "2026-12-04",
+      "notes": [
+        {
+          "title": "Tool-access-requests-role-menu-5min-check"
+        }
+      ]
+    },
+    {
+      "version": "0.2.23",
+      "released": "2026-12-03",
+      "notes": [
+        {
+          "title": "Toolkit-export-and-rename"
+        }
+      ]
+    },
+    {
+      "version": "0.2.22",
+      "released": "2026-12-03",
+      "notes": [
+        {
+          "title": "Roles-table-fits-its-rows"
+        }
+      ]
+    },
+    {
+      "version": "0.2.21",
+      "released": "2026-12-03",
+      "notes": [
+        {
+          "title": "Dummy-release-to-test-the-update-notification"
+        }
+      ]
+    },
+    {
+      "version": "0.2.20",
+      "released": "2026-12-03",
+      "notes": [
+        {
+          "title": "Up-to-date-message"
+        }
+      ]
+    },
+    {
+      "version": "0.2.19",
+      "released": "2026-12-03",
+      "notes": [
+        {
+          "title": "First-installer-release"
+        }
+      ]
+    }
+  ]
+}

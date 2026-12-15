@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.144/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19470373,
-      "sha256": "16d50bdb3ead54115fba1f7d1bf489a212193f554a6094f504bcae53fff73221",
+      "file": "releases/0.3.145/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19535359,
+      "sha256": "96d4571e3b482a5424e38253457873e895678b7f258d5fe55638b5c32b726a24",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.144/AriaMCP-Setup.exe",
-      "sizeBytes": 15777322,
-      "sha256": "6706313e4cd2a27035ab0bb613f1c774308a27d2de248d1bf0d98d6a51a55d0d"
+      "file": "releases/0.3.145/AriaMCP-Setup.exe",
+      "sizeBytes": 15782815,
+      "sha256": "ae05d27e6fde4b6ec986fa926e2e55d7a6cb9edcae15484b37965c141873fab3"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.144/AriaMCP-Portable.zip",
-      "sizeBytes": 18417046,
-      "sha256": "0d8f3825efc84be8ae034127a133d4a7d9c8a238f3381dcc68ef88c100369f5b"
+      "file": "releases/0.3.145/AriaMCP-Portable.zip",
+      "sizeBytes": 18425029,
+      "sha256": "0311ad0c8eaffd2b79e7a8fa5a2e43491e187b9ec3783f389a22637b3685ff27"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.144",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Unified: project_id errors point to projects_list, first-contact instructions"
+        }
+      ]
+    },
     {
       "version": "0.3.143",
       "released": "2026-12-15",
@@ -199,26 +208,22 @@
           "title": "Academy tree import 2/5"
         }
       ]
-    },
-    {
-      "version": "0.3.124",
-      "released": "2026-12-13",
-      "notes": [
-        {
-          "title": "Academy tree import 1/5"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Unified: project_id errors point to projects_list, first-contact instructions"
+      "title": "The compact About: two columns, update history, one footer action"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-15T13:20:52Z",
-  "releaseSequence": 135,
+  "publishedAt": "2026-12-15T13:55:34Z",
+  "releaseHistory": {
+    "file": "history.json",
+    "sha256": "b95f10d176783731be88d089395e788f5270a56287db56ca11ef60ee1a955ab8",
+    "count": 136
+  },
+  "releaseSequence": 136,
   "released": "2026-12-15",
   "schemaVersion": 1,
-  "version": "0.3.144"
+  "version": "0.3.145"
 }
