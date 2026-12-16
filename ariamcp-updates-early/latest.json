@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.159/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19531275,
-      "sha256": "d2fef6541948da1e611d4d545f26fa5f317bc4e41cd9dcd2f0a10ab3fc09aeef",
+      "file": "releases/0.3.162/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19594591,
+      "sha256": "f43c66ac88b2e85ab99fb375e981142f617d8ab319dbf42bd73929cf0d44f356",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.159/AriaMCP-Setup.exe",
-      "sizeBytes": 15850946,
-      "sha256": "b527d0ee25a5df03996696d52088503118775dc2250d640cfef13aedaf7696e1"
+      "file": "releases/0.3.162/AriaMCP-Setup.exe",
+      "sizeBytes": 15882347,
+      "sha256": "cc8a5559d8deb124dac9da4883ae6cb1e0c396efeff322afcd4459d68ca732c6"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.159/AriaMCP-Portable.zip",
-      "sizeBytes": 18896556,
-      "sha256": "b01280642a6d2d8933b151697d60071808f82d2ce86802f87a13902f531bf42b"
+      "file": "releases/0.3.162/AriaMCP-Portable.zip",
+      "sizeBytes": 18941333,
+      "sha256": "89497ead448447012bc9f65315d737aa30743680d19a0f4282a9189b01dcfb70"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.159",
+      "released": "2026-12-16",
+      "notes": [
+        {
+          "title": "Request a secure project variable"
+        }
+      ]
+    },
     {
       "version": "0.3.158",
       "released": "2026-12-16",
@@ -199,31 +208,22 @@
           "title": "Academy Tool Library: a Resource lists the apps, groups and tools it is guidance for; agents see them both ways."
         }
       ]
-    },
-    {
-      "version": "0.3.139",
-      "released": "2026-12-15",
-      "notes": [
-        {
-          "title": "The Terminal reads like a terminal: prompts with the agent, the computer and the Windows user, one-line answers with time, items and size, timestamps on request."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Request a secure project variable"
+      "title": "Private destinations, scoped references, test context"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-16T21:59:43Z",
+  "publishedAt": "2026-12-16T22:49:13Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "4181c3bd04dd86b943a94695412c7eb8e7639a6325ea6cd88f49e4df5f6a5b59",
-    "count": 150
+    "sha256": "b9a3ee4f488fcd8c999098a3128a48201fd3c0259edabce11f18024d17c55761",
+    "count": 151
   },
-  "releaseSequence": 150,
+  "releaseSequence": 151,
   "released": "2026-12-16",
   "schemaVersion": 1,
-  "version": "0.3.159"
+  "version": "0.3.162"
 }
