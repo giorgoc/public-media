@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.153/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19544723,
-      "sha256": "29f0b19b0397e0c47d66a8ebebf1cab9a2f82d956dc046fea96249a9f69a4ad6",
+      "file": "releases/0.3.154/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19541405,
+      "sha256": "312d4be77261a72310bceb419c173b08bafddad7a75afb301afa66b773bfe666",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.153/AriaMCP-Setup.exe",
-      "sizeBytes": 15799526,
-      "sha256": "46da04ef3728f0b031c790005ad5a78fd1ee3a6f027414b9231a576362925aea"
+      "file": "releases/0.3.154/AriaMCP-Setup.exe",
+      "sizeBytes": 15814658,
+      "sha256": "7c71882ba9a7da3cba7997cd1d2fc2d4f2b322bd3714011bfcde7da6be7a8408"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.153/AriaMCP-Portable.zip",
-      "sizeBytes": 18828241,
-      "sha256": "67b52599db8fd404a4d582da814dd8c88678c47a3484539b3f8677f45041d189"
+      "file": "releases/0.3.154/AriaMCP-Portable.zip",
+      "sizeBytes": 18851811,
+      "sha256": "60fb175041bec16247038a9de6e2b47c0c7ddd9f9d1da68eaaf4e3396aa24fae"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.153",
+      "released": "2026-12-16",
+      "notes": [
+        {
+          "title": "Terminal as a shell session (command, status at its end, output below, System switch); Approve All and Reject All on Incoming Requests"
+        }
+      ]
+    },
     {
       "version": "0.3.152",
       "released": "2026-12-15",
@@ -199,31 +208,22 @@
           "title": "Unified mode: a search also names the expertise worth reading first."
         }
       ]
-    },
-    {
-      "version": "0.3.133",
-      "released": "2026-12-14",
-      "notes": [
-        {
-          "title": "Unified mode: sys_search_tools finds the tool for a task in words."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Terminal as a shell session (command, status at its end, output below, System switch); Approve All and Reject All on Incoming Requests"
+      "title": "Tool relationships in Academy tree imports (one request for tree and links)"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-16T06:23:54Z",
+  "publishedAt": "2026-12-16T06:59:33Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "c56087912256a131f9de8d0adfe75058ead7c8dc46c5288a39c96e27b2b7c6da",
-    "count": 144
+    "sha256": "a67785025c8c63a2004ee1f8ce4728bf83d97e7bc9ae67aef612b96ee1ea4483",
+    "count": 145
   },
-  "releaseSequence": 144,
+  "releaseSequence": 145,
   "released": "2026-12-16",
   "schemaVersion": 1,
-  "version": "0.3.153"
+  "version": "0.3.154"
 }

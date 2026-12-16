@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.154",
+      "released": "2026-12-16",
+      "notes": [
+        {
+          "title": "Tool relationships in Academy tree imports (one request for tree and links)"
+        }
+      ]
+    },
+    {
       "version": "0.3.153",
       "released": "2026-12-16",
       "notes": [
