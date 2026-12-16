@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.156",
+      "released": "2026-12-16",
+      "notes": [
+        {
+          "title": "Marketplace listed in the Academy, Profession icons in packages"
+        }
+      ]
+    },
+    {
       "version": "0.3.155",
       "released": "2026-12-16",
       "notes": [

@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.155/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19545622,
-      "sha256": "6642872121d2dc323e458d76c8807896db48a86293a284b2fa6b51a56f9eaa3e",
+      "file": "releases/0.3.156/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19543326,
+      "sha256": "f6f6f559d20fead1114e734dea26327208e1da75d87cd07583738733ef4559e1",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.155/AriaMCP-Setup.exe",
-      "sizeBytes": 15834358,
-      "sha256": "c44096a90fdd8223830460d4f00d755c54bbe45d697facfde403e9572f8ccb00"
+      "file": "releases/0.3.156/AriaMCP-Setup.exe",
+      "sizeBytes": 15834451,
+      "sha256": "3583ecd9f1b6790df69b479cc4534d62ac4ae1736f3eb50ad7f2aec67c504a31"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.155/AriaMCP-Portable.zip",
-      "sizeBytes": 18874761,
-      "sha256": "1869a183fa6e9b25fe6de461c3c76f00b931692785f1d304fb9eb7149093257e"
+      "file": "releases/0.3.156/AriaMCP-Portable.zip",
+      "sizeBytes": 18874943,
+      "sha256": "6cd1a129a5a15f0493b07dd4c7375348cc2c0b898341b078968d596f4d07c712"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.155",
+      "released": "2026-12-16",
+      "notes": [
+        {
+          "title": "Submit to Marketplace: sign and publish an Application or a Profession from the desktop"
+        }
+      ]
+    },
     {
       "version": "0.3.154",
       "released": "2026-12-16",
@@ -199,31 +208,22 @@
           "title": "Unified Discovery complete: acceptance tests, comparative report, real-agent scenario."
         }
       ]
-    },
-    {
-      "version": "0.3.135",
-      "released": "2026-12-14",
-      "notes": [
-        {
-          "title": "Unified mode: native tool, MCP Admin, revocation and 500-App scale are tested."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Submit to Marketplace: sign and publish an Application or a Profession from the desktop"
+      "title": "Marketplace listed in the Academy, Profession icons in packages"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-16T17:18:24Z",
+  "publishedAt": "2026-12-16T17:38:46Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "2c276dba09dde5184ed1c96ca9b72c996cac82f22bf052c8f5a0e02dfe5ee955",
-    "count": 146
+    "sha256": "bbdf33f13a9df5da8a011f33007dfc06169be821d50edc1f9bf37d9fcdb86ea0",
+    "count": 147
   },
-  "releaseSequence": 146,
+  "releaseSequence": 147,
   "released": "2026-12-16",
   "schemaVersion": 1,
-  "version": "0.3.155"
+  "version": "0.3.156"
 }
