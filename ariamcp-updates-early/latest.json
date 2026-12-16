@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.156/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19543326,
-      "sha256": "f6f6f559d20fead1114e734dea26327208e1da75d87cd07583738733ef4559e1",
+      "file": "releases/0.3.157/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 20259781,
+      "sha256": "90ee614b2ba63fa99fdbded7514e37fc3d2586a935012d1af20106e9800bf040",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.156/AriaMCP-Setup.exe",
-      "sizeBytes": 15834451,
-      "sha256": "3583ecd9f1b6790df69b479cc4534d62ac4ae1736f3eb50ad7f2aec67c504a31"
+      "file": "releases/0.3.157/AriaMCP-Setup.exe",
+      "sizeBytes": 16494320,
+      "sha256": "93c2e457c535e53281312adbaa9f91f65186b52d4715099ef6967a5dd3029791"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.156/AriaMCP-Portable.zip",
-      "sizeBytes": 18874943,
-      "sha256": "6cd1a129a5a15f0493b07dd4c7375348cc2c0b898341b078968d596f4d07c712"
+      "file": "releases/0.3.157/AriaMCP-Portable.zip",
+      "sizeBytes": 19539461,
+      "sha256": "38d2d73228f1e22aca9a99151472532d0da82da097a5c939d5923d6abc66d27a"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.156",
+      "released": "2026-12-16",
+      "notes": [
+        {
+          "title": "Marketplace listed in the Academy, Profession icons in packages"
+        }
+      ]
+    },
     {
       "version": "0.3.155",
       "released": "2026-12-16",
@@ -199,31 +208,22 @@
           "title": "New look: the new splash and the new Aria logo (her face, white lines on black)."
         }
       ]
-    },
-    {
-      "version": "0.3.136",
-      "released": "2026-12-14",
-      "notes": [
-        {
-          "title": "Unified Discovery complete: acceptance tests, comparative report, real-agent scenario."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Marketplace listed in the Academy, Profession icons in packages"
+      "title": "The face of Aria in the Icon Library and as the icon of MCP Admin"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-16T17:38:46Z",
+  "publishedAt": "2026-12-16T19:36:34Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "bbdf33f13a9df5da8a011f33007dfc06169be821d50edc1f9bf37d9fcdb86ea0",
-    "count": 147
+    "sha256": "7fc0d4cc9559d4aecbb05babcd274f27874e5e036b67b575d487dd729eb33a44",
+    "count": 148
   },
-  "releaseSequence": 147,
+  "releaseSequence": 148,
   "released": "2026-12-16",
   "schemaVersion": 1,
-  "version": "0.3.156"
+  "version": "0.3.157"
 }
