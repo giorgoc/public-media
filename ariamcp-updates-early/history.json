@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.159",
+      "released": "2026-12-16",
+      "notes": [
+        {
+          "title": "Request a secure project variable"
+        }
+      ]
+    },
+    {
       "version": "0.3.158",
       "released": "2026-12-16",
       "notes": [

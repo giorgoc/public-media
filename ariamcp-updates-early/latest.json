@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.158/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19600901,
-      "sha256": "298baa4856057e23f0fd65c5b8fb5cde44be1c922fcd8babbf9c09fcc4210d59",
+      "file": "releases/0.3.159/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19531275,
+      "sha256": "d2fef6541948da1e611d4d545f26fa5f317bc4e41cd9dcd2f0a10ab3fc09aeef",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.158/AriaMCP-Setup.exe",
-      "sizeBytes": 15848773,
-      "sha256": "faa475199e074b66411664901c319b513856c49e8866acd179e9d4f0c657d193"
+      "file": "releases/0.3.159/AriaMCP-Setup.exe",
+      "sizeBytes": 15850946,
+      "sha256": "b527d0ee25a5df03996696d52088503118775dc2250d640cfef13aedaf7696e1"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.158/AriaMCP-Portable.zip",
-      "sizeBytes": 18889696,
-      "sha256": "a6d0338cc86e4382aad127cfe2220fc97c2a665e65a07e8b5b6d539a9d579ca7"
+      "file": "releases/0.3.159/AriaMCP-Portable.zip",
+      "sizeBytes": 18896556,
+      "sha256": "b01280642a6d2d8933b151697d60071808f82d2ce86802f87a13902f531bf42b"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.158",
+      "released": "2026-12-16",
+      "notes": [
+        {
+          "title": "The face of Aria as a one-colour icon"
+        }
+      ]
+    },
     {
       "version": "0.3.157",
       "released": "2026-12-16",
@@ -199,31 +208,22 @@
           "title": "The Terminal reads like a terminal: prompts with the agent, the computer and the Windows user, one-line answers with time, items and size, timestamps on request."
         }
       ]
-    },
-    {
-      "version": "0.3.138",
-      "released": "2026-12-14",
-      "notes": [
-        {
-          "title": "Agents have their own Tool Discovery Mode (Legacy, Unified or Auto); Unified now lists eight tools, so refresh the tool list or reconnect. New blue Windows logo."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "The face of Aria as a one-colour icon"
+      "title": "Request a secure project variable"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-16T21:19:37Z",
+  "publishedAt": "2026-12-16T21:59:43Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "ca8271269f5cae91bfd767b54bb4fd1a781ee31bfb428d4e3d472ac7ef7bb6f5",
-    "count": 149
+    "sha256": "4181c3bd04dd86b943a94695412c7eb8e7639a6325ea6cd88f49e4df5f6a5b59",
+    "count": 150
   },
-  "releaseSequence": 149,
+  "releaseSequence": 150,
   "released": "2026-12-16",
   "schemaVersion": 1,
-  "version": "0.3.158"
+  "version": "0.3.159"
 }
