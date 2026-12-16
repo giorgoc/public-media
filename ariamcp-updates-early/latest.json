@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.162/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19594591,
-      "sha256": "f43c66ac88b2e85ab99fb375e981142f617d8ab319dbf42bd73929cf0d44f356",
+      "file": "releases/0.3.165/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19641172,
+      "sha256": "01d6e7b12fe1d41289562b3fe2187071a1bd9df82d5200005605057e0c153f9e",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.162/AriaMCP-Setup.exe",
-      "sizeBytes": 15882347,
-      "sha256": "cc8a5559d8deb124dac9da4883ae6cb1e0c396efeff322afcd4459d68ca732c6"
+      "file": "releases/0.3.165/AriaMCP-Setup.exe",
+      "sizeBytes": 15900213,
+      "sha256": "6319ffc3df6f606460ff2993ceb3533791c36122812d9603c1f7cdc9bc043df0"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.162/AriaMCP-Portable.zip",
-      "sizeBytes": 18941333,
-      "sha256": "89497ead448447012bc9f65315d737aa30743680d19a0f4282a9189b01dcfb70"
+      "file": "releases/0.3.165/AriaMCP-Portable.zip",
+      "sizeBytes": 18961317,
+      "sha256": "44e8ee2f715186fef96f5fd85d2c42b6ea6b096458450e88a79b780a333982da"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.162",
+      "released": "2026-12-16",
+      "notes": [
+        {
+          "title": "Private destinations, scoped references, test context"
+        }
+      ]
+    },
     {
       "version": "0.3.159",
       "released": "2026-12-16",
@@ -199,31 +208,22 @@
           "title": "Tool and Academy relationships: a link has a weight and a reason, and the guide linked to a tool is offered next to it in a search."
         }
       ]
-    },
-    {
-      "version": "0.3.140",
-      "released": "2026-12-15",
-      "notes": [
-        {
-          "title": "Academy Tool Library: a Resource lists the apps, groups and tools it is guidance for; agents see them both ways."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Private destinations, scoped references, test context"
+      "title": "Test presets, role tool counts, special instructions per project"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-16T22:49:13Z",
+  "publishedAt": "2026-12-16T23:21:09Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "b9a3ee4f488fcd8c999098a3128a48201fd3c0259edabce11f18024d17c55761",
-    "count": 151
+    "sha256": "3e4c910973033dd65dacea4ab5d5e3781637f92bb309d95b07e05a1c376a7e30",
+    "count": 152
   },
-  "releaseSequence": 151,
+  "releaseSequence": 152,
   "released": "2026-12-16",
   "schemaVersion": 1,
-  "version": "0.3.162"
+  "version": "0.3.165"
 }
