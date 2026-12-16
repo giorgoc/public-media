@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.158",
+      "released": "2026-12-16",
+      "notes": [
+        {
+          "title": "The face of Aria as a one-colour icon"
+        }
+      ]
+    },
+    {
       "version": "0.3.157",
       "released": "2026-12-16",
       "notes": [

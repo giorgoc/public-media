@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.157/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 20259781,
-      "sha256": "90ee614b2ba63fa99fdbded7514e37fc3d2586a935012d1af20106e9800bf040",
+      "file": "releases/0.3.158/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19600901,
+      "sha256": "298baa4856057e23f0fd65c5b8fb5cde44be1c922fcd8babbf9c09fcc4210d59",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.157/AriaMCP-Setup.exe",
-      "sizeBytes": 16494320,
-      "sha256": "93c2e457c535e53281312adbaa9f91f65186b52d4715099ef6967a5dd3029791"
+      "file": "releases/0.3.158/AriaMCP-Setup.exe",
+      "sizeBytes": 15848773,
+      "sha256": "faa475199e074b66411664901c319b513856c49e8866acd179e9d4f0c657d193"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.157/AriaMCP-Portable.zip",
-      "sizeBytes": 19539461,
-      "sha256": "38d2d73228f1e22aca9a99151472532d0da82da097a5c939d5923d6abc66d27a"
+      "file": "releases/0.3.158/AriaMCP-Portable.zip",
+      "sizeBytes": 18889696,
+      "sha256": "a6d0338cc86e4382aad127cfe2220fc97c2a665e65a07e8b5b6d539a9d579ca7"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.157",
+      "released": "2026-12-16",
+      "notes": [
+        {
+          "title": "The face of Aria in the Icon Library and as the icon of MCP Admin"
+        }
+      ]
+    },
     {
       "version": "0.3.156",
       "released": "2026-12-16",
@@ -199,31 +208,22 @@
           "title": "Agents have their own Tool Discovery Mode (Legacy, Unified or Auto); Unified now lists eight tools, so refresh the tool list or reconnect. New blue Windows logo."
         }
       ]
-    },
-    {
-      "version": "0.3.137",
-      "released": "2026-12-14",
-      "notes": [
-        {
-          "title": "New look: the new splash and the new Aria logo (her face, white lines on black)."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "The face of Aria in the Icon Library and as the icon of MCP Admin"
+      "title": "The face of Aria as a one-colour icon"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-16T19:36:34Z",
+  "publishedAt": "2026-12-16T21:19:37Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "7fc0d4cc9559d4aecbb05babcd274f27874e5e036b67b575d487dd729eb33a44",
-    "count": 148
+    "sha256": "ca8271269f5cae91bfd767b54bb4fd1a781ee31bfb428d4e3d472ac7ef7bb6f5",
+    "count": 149
   },
-  "releaseSequence": 148,
+  "releaseSequence": 149,
   "released": "2026-12-16",
   "schemaVersion": 1,
-  "version": "0.3.157"
+  "version": "0.3.158"
 }
