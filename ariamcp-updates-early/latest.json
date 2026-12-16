@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.152/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19511968,
-      "sha256": "d1799b325adb5579f4b5043711530bc0ae3938456b27a55306ca122c9cfbcc37",
+      "file": "releases/0.3.153/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19544723,
+      "sha256": "29f0b19b0397e0c47d66a8ebebf1cab9a2f82d956dc046fea96249a9f69a4ad6",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.152/AriaMCP-Setup.exe",
-      "sizeBytes": 15802694,
-      "sha256": "5792b9aeaad791608a007b4fd37542c88e631b8061420624b2348ee99056231e"
+      "file": "releases/0.3.153/AriaMCP-Setup.exe",
+      "sizeBytes": 15799526,
+      "sha256": "46da04ef3728f0b031c790005ad5a78fd1ee3a6f027414b9231a576362925aea"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.152/AriaMCP-Portable.zip",
-      "sizeBytes": 18828112,
-      "sha256": "998722818cc8ef11afbf5db009ffc2c99fdefd8cea8755d29c2f3665180bc692"
+      "file": "releases/0.3.153/AriaMCP-Portable.zip",
+      "sizeBytes": 18828241,
+      "sha256": "67b52599db8fd404a4d582da814dd8c88678c47a3484539b3f8677f45041d189"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.152",
+      "released": "2026-12-15",
+      "notes": [
+        {
+          "title": "Automatic update tested end to end (no change in behaviour); this release is installed by the service by itself in the 02:00 to 05:00 window"
+        }
+      ]
+    },
     {
       "version": "0.3.151",
       "released": "2026-12-15",
@@ -199,31 +208,22 @@
           "title": "Unified mode: sys_search_tools finds the tool for a task in words."
         }
       ]
-    },
-    {
-      "version": "0.3.132",
-      "released": "2026-12-14",
-      "notes": [
-        {
-          "title": "Unified mode can browse and run tools by id; sys_search_tools comes next."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Automatic update tested end to end (no change in behaviour); this release is installed by the service by itself in the 02:00 to 05:00 window"
+      "title": "Terminal as a shell session (command, status at its end, output below, System switch); Approve All and Reject All on Incoming Requests"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-15T22:07:41Z",
+  "publishedAt": "2026-12-16T06:23:54Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "7922d23a8295b50a8733d6163210d7e0bf1d9cbcce57f61abb3e73f376188dfa",
-    "count": 143
+    "sha256": "c56087912256a131f9de8d0adfe75058ead7c8dc46c5288a39c96e27b2b7c6da",
+    "count": 144
   },
-  "releaseSequence": 143,
-  "released": "2026-12-15",
+  "releaseSequence": 144,
+  "released": "2026-12-16",
   "schemaVersion": 1,
-  "version": "0.3.152"
+  "version": "0.3.153"
 }

@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.153",
+      "released": "2026-12-16",
+      "notes": [
+        {
+          "title": "Terminal as a shell session (command, status at its end, output below, System switch); Approve All and Reject All on Incoming Requests"
+        }
+      ]
+    },
+    {
       "version": "0.3.152",
       "released": "2026-12-15",
       "notes": [
