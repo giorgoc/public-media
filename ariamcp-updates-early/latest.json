@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.154/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19541405,
-      "sha256": "312d4be77261a72310bceb419c173b08bafddad7a75afb301afa66b773bfe666",
+      "file": "releases/0.3.155/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19545622,
+      "sha256": "6642872121d2dc323e458d76c8807896db48a86293a284b2fa6b51a56f9eaa3e",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.154/AriaMCP-Setup.exe",
-      "sizeBytes": 15814658,
-      "sha256": "7c71882ba9a7da3cba7997cd1d2fc2d4f2b322bd3714011bfcde7da6be7a8408"
+      "file": "releases/0.3.155/AriaMCP-Setup.exe",
+      "sizeBytes": 15834358,
+      "sha256": "c44096a90fdd8223830460d4f00d755c54bbe45d697facfde403e9572f8ccb00"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.154/AriaMCP-Portable.zip",
-      "sizeBytes": 18851811,
-      "sha256": "60fb175041bec16247038a9de6e2b47c0c7ddd9f9d1da68eaaf4e3396aa24fae"
+      "file": "releases/0.3.155/AriaMCP-Portable.zip",
+      "sizeBytes": 18874761,
+      "sha256": "1869a183fa6e9b25fe6de461c3c76f00b931692785f1d304fb9eb7149093257e"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.154",
+      "released": "2026-12-16",
+      "notes": [
+        {
+          "title": "Tool relationships in Academy tree imports (one request for tree and links)"
+        }
+      ]
+    },
     {
       "version": "0.3.153",
       "released": "2026-12-16",
@@ -199,31 +208,22 @@
           "title": "Unified mode: native tool, MCP Admin, revocation and 500-App scale are tested."
         }
       ]
-    },
-    {
-      "version": "0.3.134",
-      "released": "2026-12-14",
-      "notes": [
-        {
-          "title": "Unified mode: a search also names the expertise worth reading first."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Tool relationships in Academy tree imports (one request for tree and links)"
+      "title": "Submit to Marketplace: sign and publish an Application or a Profession from the desktop"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-16T06:59:33Z",
+  "publishedAt": "2026-12-16T17:18:24Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "a67785025c8c63a2004ee1f8ce4728bf83d97e7bc9ae67aef612b96ee1ea4483",
-    "count": 145
+    "sha256": "2c276dba09dde5184ed1c96ca9b72c996cac82f22bf052c8f5a0e02dfe5ee955",
+    "count": 146
   },
-  "releaseSequence": 145,
+  "releaseSequence": 146,
   "released": "2026-12-16",
   "schemaVersion": 1,
-  "version": "0.3.154"
+  "version": "0.3.155"
 }
