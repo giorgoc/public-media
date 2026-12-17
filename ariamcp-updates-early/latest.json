@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.171/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19705398,
-      "sha256": "c4a41dab5f17432258a9df87e47815e246a90eb0aa809e6b32e28b3e97a71342",
+      "file": "releases/0.3.172/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19677709,
+      "sha256": "51ee7b0f9a9d3112aed2d1270d7ca75d41110df6e4cc21ecd832262ef4f7301c",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.171/AriaMCP-Setup.exe",
-      "sizeBytes": 15921041,
-      "sha256": "22cbb7232ac4bd7df9efa0efcc8ef524dc4c3b5d1fd695bb90a04cdd12653994"
+      "file": "releases/0.3.172/AriaMCP-Setup.exe",
+      "sizeBytes": 15926558,
+      "sha256": "481e77a862f3e50d0d99cbe387a835da7135db63daf7574834b99640f6a592a1"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.171/AriaMCP-Portable.zip",
-      "sizeBytes": 18581745,
-      "sha256": "b20b094efce85b1466856fc3d41b0278bb4080898d6cc61a35cf52cfdd15f001"
+      "file": "releases/0.3.172/AriaMCP-Portable.zip",
+      "sizeBytes": 18585371,
+      "sha256": "029f52d90b59d1dce7b48a4c677595b07c735579b4f61c6bd41e31b579e51d0e"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.171",
+      "released": "2026-12-17",
+      "notes": [
+        {
+          "title": "In Edit Tool the Version card (compare, use package version, reset) is now its own last tab."
+        }
+      ]
+    },
     {
       "version": "0.3.170",
       "released": "2026-12-17",
@@ -199,31 +208,22 @@
           "title": "Review: Run Test is enabled as soon as the project is chosen (urgent fix; the change is in the Review dialog only, native review tests passed)"
         }
       ]
-    },
-    {
-      "version": "0.3.147",
-      "released": "2026-12-15",
-      "notes": [
-        {
-          "title": "Academy import Help is complete (every object, categories and tags, examples), errors name the field path; the Terminal types a call before showing its answer (Go suite passed before this build)"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "In Edit Tool the Version card (compare, use package version, reset) is now its own last tab."
+      "title": "New Settings \u003e Environment page: parameters of the server, read by tools as .NAME (scripts, HTTP headers). First part of the unified Environment."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-17T19:51:48Z",
+  "publishedAt": "2026-12-17T20:25:00Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "5b01b486daa3b3a1a75dcf7ab2e1d9e2cc210941193d5d3072f0109b8d556fa3",
-    "count": 158
+    "sha256": "b62e444ea2fb8d52232537852eaa903691d00d9cccc57609c8e229a683e4f11c",
+    "count": 159
   },
-  "releaseSequence": 158,
+  "releaseSequence": 159,
   "released": "2026-12-17",
   "schemaVersion": 1,
-  "version": "0.3.171"
+  "version": "0.3.172"
 }

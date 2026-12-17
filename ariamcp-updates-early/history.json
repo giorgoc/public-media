@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.172",
+      "released": "2026-12-17",
+      "notes": [
+        {
+          "title": "New Settings \u003e Environment page: parameters of the server, read by tools as .NAME (scripts, HTTP headers). First part of the unified Environment."
+        }
+      ]
+    },
+    {
       "version": "0.3.171",
       "released": "2026-12-17",
       "notes": [
