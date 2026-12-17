@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.168/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19634121,
-      "sha256": "7f0c209ea6df55aa879cc2d2a4f6502c5a9662e6b6f37932aaee90254cccb229",
+      "file": "releases/0.3.169/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19696597,
+      "sha256": "671c47ecf21ea53dbe8f5a17e68e91f79962275829a4b5fb4a1c522449ba74ed",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.168/AriaMCP-Setup.exe",
-      "sizeBytes": 15894050,
-      "sha256": "d95c98a6fd98680197b34c45bbe7782a8c59ed64816693c26c2e9c0581d0f314"
+      "file": "releases/0.3.169/AriaMCP-Setup.exe",
+      "sizeBytes": 15920913,
+      "sha256": "3a35542ca27c5e693b10e6e12953de8fcf79210f7f1ab3660c4bf022c82ca056"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.168/AriaMCP-Portable.zip",
-      "sizeBytes": 18962363,
-      "sha256": "28346ae139fe6c7277eb82406a2d07adf9c6fb8c808f305a9382efb63d51ef99"
+      "file": "releases/0.3.169/AriaMCP-Portable.zip",
+      "sizeBytes": 18964486,
+      "sha256": "408c552605bcddc58be67ce9db010345d1a6a3f45bce989d0d4408937fbc7f73"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.168",
+      "released": "2026-12-17",
+      "notes": [
+        {
+          "title": "Cloud mark with the version on the cards of submitted Professions and Applications"
+        }
+      ]
+    },
     {
       "version": "0.3.167",
       "released": "2026-12-17",
@@ -199,31 +208,22 @@
           "title": "The compact About: two columns, update history, one footer action"
         }
       ]
-    },
-    {
-      "version": "0.3.144",
-      "released": "2026-12-15",
-      "notes": [
-        {
-          "title": "Unified: project_id errors point to projects_list, first-contact instructions"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Cloud mark with the version on the cards of submitted Professions and Applications"
+      "title": "Cloud mark says Changed when a submitted item was changed after the Submit"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-17T15:21:56Z",
+  "publishedAt": "2026-12-17T15:52:56Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "3e034a8217b4d2d6f8c03b980b0ede89ba2a6abf2b920529847df2f11b0477a8",
-    "count": 155
+    "sha256": "f0ffe9f4750c5dde93199d49c3e21920fdff9dae43db4065c958a3d9063b8cc2",
+    "count": 156
   },
-  "releaseSequence": 155,
+  "releaseSequence": 156,
   "released": "2026-12-17",
   "schemaVersion": 1,
-  "version": "0.3.168"
+  "version": "0.3.169"
 }

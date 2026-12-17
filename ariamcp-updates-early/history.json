@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.169",
+      "released": "2026-12-17",
+      "notes": [
+        {
+          "title": "Cloud mark says Changed when a submitted item was changed after the Submit"
+        }
+      ]
+    },
+    {
       "version": "0.3.168",
       "released": "2026-12-17",
       "notes": [
