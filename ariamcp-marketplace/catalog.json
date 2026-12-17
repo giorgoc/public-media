@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 7,
-  "generatedAt": "2026-12-17T15:43:42Z",
+  "sequence": 8,
+  "generatedAt": "2026-12-17T15:44:00Z",
   "apps": [
     {
       "id": "adobe-coldfusion",
@@ -497,6 +497,112 @@
           "title": "Update IIS website",
           "description": "Set website server auto-start flag only; does not start or stop the site. Writer permission required; mandatory dry_run.",
           "writes": true
+        }
+      ]
+    },
+    {
+      "id": "microsoft-windows",
+      "name": "Microsoft Windows",
+      "description": "Discover Windows administration tools for managing operating system settings, the registry, scheduled tasks, Windows updates, event logs, local users and groups, and other Windows-specific components.",
+      "version": "1.0.0",
+      "publisher": "DW Dynamic Works Ltd",
+      "minAppVersion": "0.3.168",
+      "file": "packages/microsoft-windows/1.0.0/microsoft-windows-1.0.0.zip",
+      "size": 15472,
+      "sha256": "fec6351ad3f762a6f52255a822e2ee7837df21f9d454b44a83a8047cfbd02b93",
+      "icon": {
+        "type": "fontawesome",
+        "family": "classic",
+        "style": "brands",
+        "name": "microsoft"
+      },
+      "tags": [
+        "windows",
+        "maintenance",
+        "diagnostics"
+      ],
+      "tools": 14,
+      "discoveryTools": 5,
+      "types": [
+        "discovery",
+        "powershell"
+      ],
+      "risk": {
+        "changesSystem": true,
+        "needsConnection": false,
+        "needsAccessPaths": false
+      },
+      "toolList": [
+        {
+          "name": "list_windows_event_logs",
+          "title": "List Windows Event Logs",
+          "description": "List local Event Viewer channels with enabled state and readable configuration. Filter by literal name substring."
+        },
+        {
+          "name": "query_windows_events",
+          "title": "Query Windows Events",
+          "description": "Query one exact local event channel with lookback, provider, event ID and severity filters. Return bounded event messages."
+        },
+        {
+          "name": "get_scheduled_task_status",
+          "title": "Get Scheduled Task Status",
+          "description": "Read current state, last and next run, last result code and missed runs for one exact local scheduled task."
+        },
+        {
+          "name": "get_windows_service_details",
+          "title": "Get Windows Service Details",
+          "description": "Read configuration, runtime state, service account and immediate dependencies for one exact local Windows service."
+        },
+        {
+          "name": "list_scheduled_tasks",
+          "title": "List Scheduled Tasks",
+          "description": "List registered local scheduled tasks by exact folder, literal name substring and current state."
+        },
+        {
+          "name": "manage_windows_service",
+          "title": "Manage Windows Service",
+          "description": "Starts, stops or restarts an existing Windows service by exact service name. Protects AriaMCP services and refuses to stop services with active dependents. Restart requires a running service.",
+          "writes": true
+        },
+        {
+          "name": "get_windows_services",
+          "title": "Windows Services",
+          "description": "Lists local Windows services, optionally filtering by partial service name or display name and running/stopped state."
+        },
+        {
+          "name": "get_disk_space",
+          "title": "Disk Space",
+          "description": "Returns disk capacity and free-space information for Windows fixed local drives. Supports querying a specific drive or all fixed drives. Reports total, used, and free space in bytes and GiB, plus free-space percentage. Excludes network, removable, and optical drives. Read-only; no changes are made."
+        },
+        {
+          "name": "get_windows_features",
+          "title": "Get Windows Features",
+          "description": "Read the state of local Windows optional features, such as IIS components, .NET Framework and Hyper-V, where exposed by the Windows provider."
+        },
+        {
+          "name": "get_windows_update_history",
+          "title": "Get Windows Update History",
+          "description": "Read recent local Windows Update Agent history, including successful and failed operations, without starting an update scan."
+        },
+        {
+          "name": "list_installed_programs",
+          "title": "List Installed Programs",
+          "description": "Read traditional installed-program registrations from machine and executing-account Windows uninstall registry views."
+        },
+        {
+          "name": "get_windows_version",
+          "title": "Windows Version",
+          "description": "Returns Windows OS name, version, build, architecture, computer name, installation date and last boot time. Read-only."
+        },
+        {
+          "name": "get_local_group_members",
+          "title": "Get Local Group Members",
+          "description": "Read direct members of one local Windows group by exact local group name or SID."
+        },
+        {
+          "name": "list_local_users",
+          "title": "List Local Users",
+          "description": "List local Windows user accounts with enabled state, SID and lockout state. Filter by literal username substring and account state."
         }
       ]
     }
