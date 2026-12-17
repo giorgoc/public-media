@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "sequence": 14,
-  "generatedAt": "2026-12-17T15:45:06Z",
+  "sequence": 15,
+  "generatedAt": "2026-12-17T19:06:05Z",
   "apps": [
     {
       "id": "adobe-coldfusion",
       "name": "Adobe ColdFusion",
       "description": "Diagnose local Adobe ColdFusion instances on Windows using bounded, read-only access to standard runtime logs.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "publisher": "DW Dynamic Works Ltd",
-      "minAppVersion": "0.3.168",
-      "file": "packages/adobe-coldfusion/1.0.0/adobe-coldfusion-1.0.0.zip",
-      "size": 35191,
-      "sha256": "c20d835ffbbd9ea579eab1a90f85d038d0a1a84a68b1167224a274e095e64baa",
+      "minAppVersion": "0.3.170",
+      "file": "packages/adobe-coldfusion/1.0.1/adobe-coldfusion-1.0.1.zip",
+      "size": 35211,
+      "sha256": "b7916a36608df816216a5960c0cebc62622a238831f480c052e7bac52fbffbc7",
       "hasIcon": true,
       "tags": [
         "diagnostics",
