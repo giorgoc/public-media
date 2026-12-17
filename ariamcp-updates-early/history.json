@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.173",
+      "released": "2026-12-17",
+      "notes": [
+        {
+          "title": "Environment is now one editor in Project, App and Agent: Edit App has an Environment tab (parameters as ), an agent has one Environment tab, and the HTTP Domains list moved into the project Parameters. Dialogs are titled Edit App, Edit Discovery Tool and Edit Tool."
+        }
+      ]
+    },
+    {
       "version": "0.3.172",
       "released": "2026-12-17",
       "notes": [
