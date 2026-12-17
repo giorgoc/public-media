@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.166/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19636407,
-      "sha256": "41bf2c97ff8801270723f0e0808e45155b8200ab51705713e61f87d01837395b",
+      "file": "releases/0.3.167/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19639389,
+      "sha256": "98e5e2a1278020b451f1590ad3ce01682c935132cc323402679cbf8f2fd1221a",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.166/AriaMCP-Setup.exe",
-      "sizeBytes": 15903839,
-      "sha256": "4fe32f0af09b61744d0b2ab4082616b32a0ec8b8a4194881c591ff3b771a7be0"
+      "file": "releases/0.3.167/AriaMCP-Setup.exe",
+      "sizeBytes": 15905248,
+      "sha256": "7b17a3d12c531b9d78295b9040527c58648834bc5be29833a1f74355655ddc2f"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.166/AriaMCP-Portable.zip",
-      "sizeBytes": 18961491,
-      "sha256": "ca1f7ee0714a9b7676722a206e30878e274fc59e74532b784c145f0c1f1bdc04"
+      "file": "releases/0.3.167/AriaMCP-Portable.zip",
+      "sizeBytes": 18961727,
+      "sha256": "c23021e2d1051c220686f6e0178d6a358bad9f8caa7d441558eccc1d8158408c"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.166",
+      "released": "2026-12-17",
+      "notes": [
+        {
+          "title": "View As shows only what was selected (Profession, App, tool): scoped tree and details, no tabs, no agent summary"
+        }
+      ]
+    },
     {
       "version": "0.3.165",
       "released": "2026-12-16",
@@ -199,31 +208,22 @@
           "title": "Unified: nine roots, projects_list and projects_get, the group Helpers"
         }
       ]
-    },
-    {
-      "version": "0.3.142",
-      "released": "2026-12-15",
-      "notes": [
-        {
-          "title": "Terminal: every MCP call is two lines, the request with its arguments and the answer with its diagnostics, status and numbers."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "View As shows only what was selected (Profession, App, tool): scoped tree and details, no tabs, no agent summary"
+      "title": "Submit to Marketplace: shallow sparse clone (seconds instead of a 6.5 GB download)"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-17T06:11:50Z",
+  "publishedAt": "2026-12-17T14:58:56Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "eddcccb1d34bb0841f7730f4eb70201fd3e4d2be784fb21ff6a2bee1425c76b0",
-    "count": 153
+    "sha256": "661f733b1e59f8a270f30b96b676f8e36dd3f9487f3f9f566573713ef25654de",
+    "count": 154
   },
-  "releaseSequence": 153,
+  "releaseSequence": 154,
   "released": "2026-12-17",
   "schemaVersion": 1,
-  "version": "0.3.166"
+  "version": "0.3.167"
 }

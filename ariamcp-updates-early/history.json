@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.167",
+      "released": "2026-12-17",
+      "notes": [
+        {
+          "title": "Submit to Marketplace: shallow sparse clone (seconds instead of a 6.5 GB download)"
+        }
+      ]
+    },
+    {
       "version": "0.3.166",
       "released": "2026-12-17",
       "notes": [
