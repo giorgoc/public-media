@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 5,
-  "generatedAt": "2026-12-17T15:43:10Z",
+  "sequence": 6,
+  "generatedAt": "2026-12-17T15:43:21Z",
   "apps": [
     {
       "id": "adobe-coldfusion",
@@ -136,6 +136,105 @@
           "name": "resume_coldfusion_scheduled_task",
           "title": "Resume ColdFusion scheduled task",
           "description": "Resume ColdFusion scheduled task at server scope. Accepts the exact task name and optional scheduler group. Dry run identifies the task without changing it.",
+          "writes": true
+        }
+      ]
+    },
+    {
+      "id": "docker",
+      "name": "Docker",
+      "description": "Manage and monitor Docker containers on the connected host. Discover authorized capabilities for container operations and diagnostics.",
+      "version": "1.0.0",
+      "publisher": "DW Dynamic Works Ltd",
+      "minAppVersion": "0.3.168",
+      "file": "packages/docker/1.0.0/docker-1.0.0.zip",
+      "size": 5565,
+      "sha256": "a70551b1936b9c4173ccbecac6afa7d037fc42ca1d524ad2753763871c311db9",
+      "icon": {
+        "type": "fontawesome",
+        "family": "classic",
+        "style": "brands",
+        "name": "docker"
+      },
+      "tags": [
+        "discovery",
+        "monitoring",
+        "diagnostics",
+        "maintenance"
+      ],
+      "tools": 12,
+      "discoveryTools": 1,
+      "types": [
+        "discovery",
+        "powershell"
+      ],
+      "risk": {
+        "changesSystem": true,
+        "needsConnection": false,
+        "needsAccessPaths": false
+      },
+      "toolList": [
+        {
+          "name": "get_docker_container_logs",
+          "title": "Get Docker Container Logs",
+          "description": "Returns a bounded tail of container logs. Common credential patterns are masked; logs may still contain sensitive information."
+        },
+        {
+          "name": "get_docker_container_stats",
+          "title": "Get Docker Container Stats",
+          "description": "Returns a one-shot CPU, memory, network and block I/O snapshot for a running container."
+        },
+        {
+          "name": "get_docker_disk_usage",
+          "title": "Get Docker Disk Usage",
+          "description": "Returns Docker disk usage summary for images, containers, volumes and build cache. Does not remove data."
+        },
+        {
+          "name": "get_docker_engine_info",
+          "title": "Get Docker Engine Info",
+          "description": "Returns selected Docker Engine version, platform, resource and container inventory information."
+        },
+        {
+          "name": "inspect_docker_container",
+          "title": "Inspect Docker Container",
+          "description": "Returns selected configuration and runtime details for a Docker container by name or ID, excluding environment variables. Read-only."
+        },
+        {
+          "name": "list_docker_containers",
+          "title": "List Docker Containers",
+          "description": "Lists Docker containers and their current status, including stopped containers by default. Requires access to the Docker Engine. Read-only."
+        },
+        {
+          "name": "list_docker_images",
+          "title": "List Docker Images",
+          "description": "Lists local Docker images with repository, tag, image ID and size."
+        },
+        {
+          "name": "list_docker_networks",
+          "title": "List Docker Networks",
+          "description": "Lists Docker networks with their identifiers, drivers and scope."
+        },
+        {
+          "name": "list_docker_volumes",
+          "title": "List Docker Volumes",
+          "description": "Lists Docker volumes and their drivers without reading stored data."
+        },
+        {
+          "name": "restart_docker_container",
+          "title": "Restart Docker Container",
+          "description": "Restarts an existing running container by exact name or ID. May interrupt active workloads; refuses stopped containers.",
+          "writes": true
+        },
+        {
+          "name": "start_docker_container",
+          "title": "Start Docker Container",
+          "description": "Starts an existing Docker container by exact name or ID. Changes running state only; does not delete or recreate it.",
+          "writes": true
+        },
+        {
+          "name": "stop_docker_container",
+          "title": "Stop Docker Container",
+          "description": "Stops an existing Docker container by exact name or ID. Changes running state only; does not delete or recreate it.",
           "writes": true
         }
       ]
