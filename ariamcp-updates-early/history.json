@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.171",
+      "released": "2026-12-17",
+      "notes": [
+        {
+          "title": "In Edit Tool the Version card (compare, use package version, reset) is now its own last tab."
+        }
+      ]
+    },
+    {
       "version": "0.3.170",
       "released": "2026-12-17",
       "notes": [

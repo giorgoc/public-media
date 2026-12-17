@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.170/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19689157,
-      "sha256": "5be143cbc605254e7d61588a5095cd9a5304e0948952eb85872d487ed0e2ace1",
+      "file": "releases/0.3.171/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19705398,
+      "sha256": "c4a41dab5f17432258a9df87e47815e246a90eb0aa809e6b32e28b3e97a71342",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.170/AriaMCP-Setup.exe",
-      "sizeBytes": 15921705,
-      "sha256": "0e4c2e45633e7a7d643861f51d3532e32ff67920ae4a3efb3e57b5e4aa060118"
+      "file": "releases/0.3.171/AriaMCP-Setup.exe",
+      "sizeBytes": 15921041,
+      "sha256": "22cbb7232ac4bd7df9efa0efcc8ef524dc4c3b5d1fd695bb90a04cdd12653994"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.170/AriaMCP-Portable.zip",
-      "sizeBytes": 18581492,
-      "sha256": "6553c4f05f9797bc5a1a898483bf658c46541304c946fc2ad11d3842d9b04791"
+      "file": "releases/0.3.171/AriaMCP-Portable.zip",
+      "sizeBytes": 18581745,
+      "sha256": "b20b094efce85b1466856fc3d41b0278bb4080898d6cc61a35cf52cfdd15f001"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.170",
+      "released": "2026-12-17",
+      "notes": [
+        {
+          "title": "Show Tree View now governs the Academy as well as the Toolkit: while it is off the Academy has only the cards."
+        }
+      ]
+    },
     {
       "version": "0.3.169",
       "released": "2026-12-17",
@@ -199,31 +208,22 @@
           "title": "Academy import Help is complete (every object, categories and tags, examples), errors name the field path; the Terminal types a call before showing its answer (Go suite passed before this build)"
         }
       ]
-    },
-    {
-      "version": "0.3.146",
-      "released": "2026-12-15",
-      "notes": [
-        {
-          "title": "Search is much faster: the library fingerprint and the taxonomy are no longer read again for every answer or every Resource (full Go suite passed before this build)"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Show Tree View now governs the Academy as well as the Toolkit: while it is off the Academy has only the cards."
+      "title": "In Edit Tool the Version card (compare, use package version, reset) is now its own last tab."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-17T17:38:42Z",
+  "publishedAt": "2026-12-17T19:51:48Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "fa18828aac86f1257639fae588e51ffc74b5493d805b86ec2958592d5b49939d",
-    "count": 157
+    "sha256": "5b01b486daa3b3a1a75dcf7ab2e1d9e2cc210941193d5d3072f0109b8d556fa3",
+    "count": 158
   },
-  "releaseSequence": 157,
+  "releaseSequence": 158,
   "released": "2026-12-17",
   "schemaVersion": 1,
-  "version": "0.3.170"
+  "version": "0.3.171"
 }
