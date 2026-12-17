@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 11,
-  "generatedAt": "2026-12-17T15:44:33Z",
+  "sequence": 12,
+  "generatedAt": "2026-12-17T15:44:46Z",
   "apps": [
     {
       "id": "adobe-coldfusion",
@@ -1114,6 +1114,46 @@
           "name": "get_route_table",
           "title": "Route Table",
           "description": "Read local active IPv4 and IPv6 routes with optional address-family filtering. Bounded to 200 rows; no network changes."
+        }
+      ]
+    },
+    {
+      "id": "syntellicore",
+      "name": "Syntellicore",
+      "description": "A collection of tools for working with the Syntellicore platform.",
+      "version": "1.0.0",
+      "publisher": "DW Dynamic Works Ltd",
+      "minAppVersion": "0.3.168",
+      "file": "packages/syntellicore/1.0.0/syntellicore-1.0.0.zip",
+      "size": 18273,
+      "sha256": "db39c865abcf14133d6ba8e818627617df9aff92769763ec1798ae5daff4a0af",
+      "hasIcon": true,
+      "tags": [
+        "syntellicore",
+        "source-code",
+        "read"
+      ],
+      "tools": 2,
+      "discoveryTools": 1,
+      "types": [
+        "discovery",
+        "filesystem"
+      ],
+      "risk": {
+        "changesSystem": false,
+        "needsConnection": false,
+        "needsAccessPaths": true
+      },
+      "toolList": [
+        {
+          "name": "read_crm_source",
+          "title": "Read CRM source",
+          "description": "Inspect Syntellicore CRM back office source (read-only). Select root crm and give a relative folder path, or leave it empty for the root. Use list or list_recursive to browse, search_files for filenames, search_contents for text, and read with name to open a file."
+        },
+        {
+          "name": "read_ma_source",
+          "title": "Read MA source",
+          "description": "Inspect Syntellicore Members Area source (read-only). Select root ma and give a relative folder path, or leave it empty for the root. Use list or list_recursive to browse, search_files for filenames, search_contents for text, and read with name to open a file."
         }
       ]
     }
