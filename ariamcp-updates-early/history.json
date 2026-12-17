@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.166",
+      "released": "2026-12-17",
+      "notes": [
+        {
+          "title": "View As shows only what was selected (Profession, App, tool): scoped tree and details, no tabs, no agent summary"
+        }
+      ]
+    },
+    {
       "version": "0.3.165",
       "released": "2026-12-16",
       "notes": [
