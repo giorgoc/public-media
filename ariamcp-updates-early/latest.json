@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.173/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19649797,
-      "sha256": "12135be98132d8922d43b9dd6723dd36040d40e715455749600b3d47d14d808b",
+      "file": "releases/0.3.174/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19651873,
+      "sha256": "ae140e651f3aea2b542267df268623d090621a83de6301418aa39083ed44f6ce",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.173/AriaMCP-Setup.exe",
-      "sizeBytes": 15926198,
-      "sha256": "e216193400b22fa896ff89edff55d55fbff21eb338c8511bba81e7e79f8608e5"
+      "file": "releases/0.3.174/AriaMCP-Setup.exe",
+      "sizeBytes": 15906316,
+      "sha256": "cc5d9499e5f27d0f5812edcea43549c79e0722c1873bae0a6e43f00c44766b6e"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.173/AriaMCP-Portable.zip",
-      "sizeBytes": 18586107,
-      "sha256": "25d658488fb4f01a1fe6fbb97e9e7b7b3592bcb91d7bed305f41664f63493149"
+      "file": "releases/0.3.174/AriaMCP-Portable.zip",
+      "sizeBytes": 18595769,
+      "sha256": "a3591216e4b1f4c65054fb76046182e6d90d9f87f4d3911d32f8a63c80337345"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.173",
+      "released": "2026-12-17",
+      "notes": [
+        {
+          "title": "Environment is now one editor in Project, App and Agent: Edit App has an Environment tab (parameters as ), an agent has one Environment tab, and the HTTP Domains list moved into the project Parameters. Dialogs are titled Edit App, Edit Discovery Tool and Edit Tool."
+        }
+      ]
+    },
     {
       "version": "0.3.172",
       "released": "2026-12-17",
@@ -199,31 +208,22 @@
           "title": "Roles: root rows (All Apps, All Professions) and bulk Set Permissions menu; account cards count inherited tools (frontend only; Go suite passed on 0.3.149, native role tests passed)"
         }
       ]
-    },
-    {
-      "version": "0.3.149",
-      "released": "2026-12-15",
-      "notes": [
-        {
-          "title": "Terminal: tool names, answer preview, very fast typing, no line stuck (full Go suite and the native terminal tests passed before this build)"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Environment is now one editor in Project, App and Agent: Edit App has an Environment tab (parameters as ), an agent has one Environment tab, and the HTTP Domains list moved into the project Parameters. Dialogs are titled Edit App, Edit Discovery Tool and Edit Tool."
+      "title": "Fixed: a Change Request to set a project parameter no longer asks for the value of unrelated stored secure credentials. MCP Admin can now propose parameters at server, app and agent scope (new permissions, off until ticked). The Terminal shows as much of an answer as the window is wide."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-17T21:03:14Z",
+  "publishedAt": "2026-12-17T21:31:22Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "e840a2b9fbdb2000719e150517ce2a1d2ed9a2e524e0b1b8477ce65a6fb798d1",
-    "count": 160
+    "sha256": "044ad1a7b9cebb1cf81d6b25df2927c300e24dd8b7d0b3d0111b7166e62f7e99",
+    "count": 161
   },
-  "releaseSequence": 160,
+  "releaseSequence": 161,
   "released": "2026-12-17",
   "schemaVersion": 1,
-  "version": "0.3.173"
+  "version": "0.3.174"
 }
