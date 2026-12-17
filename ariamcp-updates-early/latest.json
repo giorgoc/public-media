@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.169/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19696597,
-      "sha256": "671c47ecf21ea53dbe8f5a17e68e91f79962275829a4b5fb4a1c522449ba74ed",
+      "file": "releases/0.3.170/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19689157,
+      "sha256": "5be143cbc605254e7d61588a5095cd9a5304e0948952eb85872d487ed0e2ace1",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.169/AriaMCP-Setup.exe",
-      "sizeBytes": 15920913,
-      "sha256": "3a35542ca27c5e693b10e6e12953de8fcf79210f7f1ab3660c4bf022c82ca056"
+      "file": "releases/0.3.170/AriaMCP-Setup.exe",
+      "sizeBytes": 15921705,
+      "sha256": "0e4c2e45633e7a7d643861f51d3532e32ff67920ae4a3efb3e57b5e4aa060118"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.169/AriaMCP-Portable.zip",
-      "sizeBytes": 18964486,
-      "sha256": "408c552605bcddc58be67ce9db010345d1a6a3f45bce989d0d4408937fbc7f73"
+      "file": "releases/0.3.170/AriaMCP-Portable.zip",
+      "sizeBytes": 18581492,
+      "sha256": "6553c4f05f9797bc5a1a898483bf658c46541304c946fc2ad11d3842d9b04791"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.169",
+      "released": "2026-12-17",
+      "notes": [
+        {
+          "title": "Cloud mark says Changed when a submitted item was changed after the Submit"
+        }
+      ]
+    },
     {
       "version": "0.3.168",
       "released": "2026-12-17",
@@ -199,31 +208,22 @@
           "title": "Search is much faster: the library fingerprint and the taxonomy are no longer read again for every answer or every Resource (full Go suite passed before this build)"
         }
       ]
-    },
-    {
-      "version": "0.3.145",
-      "released": "2026-12-15",
-      "notes": [
-        {
-          "title": "The compact About: two columns, update history, one footer action"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Cloud mark says Changed when a submitted item was changed after the Submit"
+      "title": "Show Tree View now governs the Academy as well as the Toolkit: while it is off the Academy has only the cards."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-17T15:52:56Z",
+  "publishedAt": "2026-12-17T17:38:42Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "f0ffe9f4750c5dde93199d49c3e21920fdff9dae43db4065c958a3d9063b8cc2",
-    "count": 156
+    "sha256": "fa18828aac86f1257639fae588e51ffc74b5493d805b86ec2958592d5b49939d",
+    "count": 157
   },
-  "releaseSequence": 156,
+  "releaseSequence": 157,
   "released": "2026-12-17",
   "schemaVersion": 1,
-  "version": "0.3.169"
+  "version": "0.3.170"
 }

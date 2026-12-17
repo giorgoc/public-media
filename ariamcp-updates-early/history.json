@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.170",
+      "released": "2026-12-17",
+      "notes": [
+        {
+          "title": "Show Tree View now governs the Academy as well as the Toolkit: while it is off the Academy has only the cards."
+        }
+      ]
+    },
+    {
       "version": "0.3.169",
       "released": "2026-12-17",
       "notes": [
