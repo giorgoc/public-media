@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 15,
-  "generatedAt": "2026-12-17T19:06:05Z",
+  "sequence": 16,
+  "generatedAt": "2026-12-17T19:07:38Z",
   "apps": [
     {
       "id": "adobe-coldfusion",
@@ -1121,12 +1121,12 @@
       "id": "syntellicore",
       "name": "Syntellicore",
       "description": "A collection of tools for working with the Syntellicore platform.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "publisher": "DW Dynamic Works Ltd",
-      "minAppVersion": "0.3.168",
-      "file": "packages/syntellicore/1.0.0/syntellicore-1.0.0.zip",
-      "size": 18273,
-      "sha256": "db39c865abcf14133d6ba8e818627617df9aff92769763ec1798ae5daff4a0af",
+      "minAppVersion": "0.3.170",
+      "file": "packages/syntellicore/1.0.1/syntellicore-1.0.1.zip",
+      "size": 18292,
+      "sha256": "64855588eee6a3bbbaaa557bcc044b2e61b731192ef5f2a1ea8559480baab32f",
       "hasIcon": true,
       "tags": [
         "syntellicore",
