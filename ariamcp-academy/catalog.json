@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 2,
-  "generatedAt": "2026-12-17T15:41:27Z",
+  "sequence": 3,
+  "generatedAt": "2026-12-17T15:41:42Z",
   "apps": [
     {
       "kind": "expertise",
@@ -46,6 +46,34 @@
       "size": 40134,
       "sha256": "c73c5e18a9c38be99a1078d3919497a1a345ea39e8f3e4f5756695e394bc19cf",
       "hasIcon": true,
+      "tools": 0,
+      "discoveryTools": 0,
+      "risk": {
+        "changesSystem": false,
+        "needsConnection": false,
+        "needsAccessPaths": false
+      }
+    },
+    {
+      "kind": "expertise",
+      "professions": 1,
+      "specialties": 11,
+      "resources": 69,
+      "id": "iis-specialist",
+      "name": "IIS Specialist",
+      "description": "Administration, diagnostics, security and optimization of Microsoft IIS.",
+      "version": "1.0.0",
+      "publisher": "DW Dynamic Works Ltd",
+      "minAppVersion": "0.3.168",
+      "file": "packages/iis-specialist/1.0.0/iis-specialist-1.0.0.zip",
+      "size": 53237,
+      "sha256": "82ae0eff0fd23a96ae7be686ca11def8d88c4cc43078196b620beeaa3dff463b",
+      "icon": {
+        "type": "fontawesome",
+        "family": "classic",
+        "style": "brands",
+        "name": "windows"
+      },
       "tools": 0,
       "discoveryTools": 0,
       "risk": {
