@@ -1,6 +1,144 @@
 {
   "schema": 1,
-  "sequence": 4,
-  "generatedAt": "2026-12-16T17:19:15Z",
-  "apps": []
+  "sequence": 5,
+  "generatedAt": "2026-12-17T15:43:10Z",
+  "apps": [
+    {
+      "id": "adobe-coldfusion",
+      "name": "Adobe ColdFusion",
+      "description": "Diagnose local Adobe ColdFusion instances on Windows using bounded, read-only access to standard runtime logs.",
+      "version": "1.0.0",
+      "publisher": "DW Dynamic Works Ltd",
+      "minAppVersion": "0.3.168",
+      "file": "packages/adobe-coldfusion/1.0.0/adobe-coldfusion-1.0.0.zip",
+      "size": 35191,
+      "sha256": "c20d835ffbbd9ea579eab1a90f85d038d0a1a84a68b1167224a274e095e64baa",
+      "hasIcon": true,
+      "tags": [
+        "diagnostics",
+        "read"
+      ],
+      "tools": 19,
+      "discoveryTools": 5,
+      "types": [
+        "discovery",
+        "powershell"
+      ],
+      "risk": {
+        "changesSystem": true,
+        "needsConnection": false,
+        "needsAccessPaths": false
+      },
+      "toolList": [
+        {
+          "name": "configure_coldfusion_client_storage",
+          "title": "Configure ColdFusion client storage",
+          "description": "Register or update a ColdFusion client variable store for an existing SQL Server datasource. Dry run reports missing client tables. Creating tables and changing the instance default require separate explicit switches.",
+          "writes": true
+        },
+        {
+          "name": "list_coldfusion_client_storage",
+          "title": "List ColdFusion client storage",
+          "description": "List configured client variable stores, their retention settings and the default store for one local Adobe ColdFusion instance. Requires the cfadmin_password_cf2023 project Secure credential. Does not change client storage settings.",
+          "writes": true
+        },
+        {
+          "name": "remove_coldfusion_client_storage",
+          "title": "Remove ColdFusion client storage",
+          "description": "Remove a DSN-backed client store registration from ColdFusion. Dry run previews the removal. The instance default is protected. Database tables and data are not removed.",
+          "writes": true
+        },
+        {
+          "name": "create_coldfusion_datasource",
+          "title": "Create ColdFusion SQL Server datasource",
+          "description": "Create ColdFusion SQL Server datasource through the local ColdFusion Administrator API. Writes require cfadmin_password_cf2023 and cfdsn_password_<datasource_name> as project Secure credentials. Dry run checks datasource existence and, for update, its driver.",
+          "writes": true
+        },
+        {
+          "name": "delete_coldfusion_datasource",
+          "title": "Delete ColdFusion datasource",
+          "description": "Remove one named datasource definition through the local ColdFusion Administrator API. Requires cfadmin_password_cf2023 as a Secure credential in the selected AriaMCP project. Does not delete the database. Test with a disposable datasource or a name that does not exist. Set dry_run to true to previ…",
+          "writes": true
+        },
+        {
+          "name": "get_coldfusion_datasource",
+          "title": "Get ColdFusion datasource",
+          "description": "Read recognized non-credential settings for one named datasource in a local Adobe ColdFusion instance on Windows. Omits usernames, passwords, JDBC URLs, connection strings and arbitrary driver properties. Reads saved configuration; does not verify connectivity."
+        },
+        {
+          "name": "list_coldfusion_datasources",
+          "title": "List ColdFusion datasources",
+          "description": "List configured datasource names for one local Adobe ColdFusion instance on Windows. Reads saved configuration; does not connect to databases."
+        },
+        {
+          "name": "update_coldfusion_datasource",
+          "title": "Update ColdFusion SQL Server datasource",
+          "description": "Update ColdFusion SQL Server datasource through the local ColdFusion Administrator API. Writes require cfadmin_password_cf2023 and cfdsn_password_<datasource_name> as project Secure credentials. Dry run checks datasource existence and, for update, its driver.",
+          "writes": true
+        },
+        {
+          "name": "verify_coldfusion_datasource",
+          "title": "Verify ColdFusion datasource",
+          "description": "Verify connectivity for a named datasource through a local Windows Adobe ColdFusion instance using a temporary fixed CFML probe and cfdbinfo. Use a datasource name from List ColdFusion datasources. The probe uses the datasource's configured credentials, returns no database metadata or driver errors…",
+          "writes": true
+        },
+        {
+          "name": "clear_coldfusion_template_cache",
+          "title": "Clear ColdFusion template cache for folder",
+          "description": "Clear compiled templates recursively for one existing subfolder under the selected ColdFusion instance wwwroot. Dry run validates the folder without clearing cached templates. Requires the cfadmin_password_cf2023 project Secure credential.",
+          "writes": true
+        },
+        {
+          "name": "get_coldfusion_configuration_summary",
+          "title": "Get ColdFusion configuration summary",
+          "description": "Read ColdFusion and Java versions, selected request limits and Trusted Cache from one local ColdFusion instance. Requires the cfadmin_password_cf2023 project Secure credential.",
+          "writes": true
+        },
+        {
+          "name": "get_coldfusion_instance_for_iis_site",
+          "title": "Get ColdFusion instance for IIS site",
+          "description": "Inspect a local IIS website root and resolve the standard Adobe ColdFusion ISAPI CFML mounts to local ColdFusion Application Server instances by AJP port. Reports multiple or unsupported mappings without guessing. Does not send HTTP requests or change IIS or ColdFusion settings."
+        },
+        {
+          "name": "get_coldfusion_runtime_health",
+          "title": "Get ColdFusion runtime health",
+          "description": "Run a loopback CFML probe for one local instance and report JVM uptime, heap usage and probe round-trip time. No credentials required.",
+          "writes": true
+        },
+        {
+          "name": "list_coldfusion_log_files",
+          "title": "List ColdFusion log files",
+          "description": "List supported logs present in the default logs directory for a local Windows ColdFusion instance. Returns metadata only. Custom log directories are outside this tool's scope."
+        },
+        {
+          "name": "read_coldfusion_log",
+          "title": "Read a ColdFusion log",
+          "description": "Read recent physical lines from a supported built-in log in the local ColdFusion instance's default log directory. The UTF-8 read is limited to the last 64 KiB, 100 lines and 1,000 characters per line. Common credential markers cause the whole matching line to be redacted."
+        },
+        {
+          "name": "list_coldfusion_instances",
+          "title": "List ColdFusion instances",
+          "description": "List local Windows services registered as Adobe ColdFusion Application Server instances, including stopped instances. Use the exact service name with the ColdFusion log tools, and check the IIS connector to confirm which instance serves a specific site."
+        },
+        {
+          "name": "list_coldfusion_scheduled_tasks",
+          "title": "List ColdFusion scheduled tasks",
+          "description": "List configured scheduled tasks for one local Adobe ColdFusion instance. Returns task names, available schedule and status fields. Requires the ColdFusion Administrator project Secure credential. Does not start or change tasks.",
+          "writes": true
+        },
+        {
+          "name": "pause_coldfusion_scheduled_task",
+          "title": "Pause ColdFusion scheduled task",
+          "description": "Pause ColdFusion scheduled task at server scope. Accepts the exact task name and optional scheduler group. Dry run identifies the task without changing it.",
+          "writes": true
+        },
+        {
+          "name": "resume_coldfusion_scheduled_task",
+          "title": "Resume ColdFusion scheduled task",
+          "description": "Resume ColdFusion scheduled task at server scope. Accepts the exact task name and optional scheduler group. Dry run identifies the task without changing it.",
+          "writes": true
+        }
+      ]
+    }
+  ]
 }
