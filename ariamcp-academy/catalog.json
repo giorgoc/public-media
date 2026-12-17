@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "sequence": 1,
+  "generatedAt": "2026-12-17T15:03:11Z",
+  "apps": [
+    {
+      "kind": "expertise",
+      "professions": 1,
+      "specialties": 16,
+      "resources": 69,
+      "id": "cfml-software-engineer",
+      "name": "CFML Software Engineer",
+      "description": "Design, build, debug and maintain CFML applications across supported runtimes.",
+      "version": "1.0.0",
+      "publisher": "DW Dynamic Works Ltd",
+      "minAppVersion": "0.3.167",
+      "file": "packages/cfml-software-engineer/1.0.0/cfml-software-engineer-1.0.0.zip",
+      "size": 35696,
+      "sha256": "ed2e7cf36c052bc4e7d3ee3fbc8c88f0ca421061f812ef1511cbff41f724e980",
+      "icon": {
+        "type": "fontawesome",
+        "family": "classic",
+        "style": "solid",
+        "name": "code"
+      },
+      "tools": 0,
+      "discoveryTools": 0,
+      "risk": {
+        "changesSystem": false,
+        "needsConnection": false,
+        "needsAccessPaths": false
+      }
+    }
+  ]
+}
