@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 8,
-  "generatedAt": "2026-12-17T15:44:00Z",
+  "sequence": 9,
+  "generatedAt": "2026-12-17T15:44:11Z",
   "apps": [
     {
       "id": "adobe-coldfusion",
@@ -603,6 +603,268 @@
           "name": "list_local_users",
           "title": "List Local Users",
           "description": "List local Windows user accounts with enabled state, SID and lockout state. Filter by literal username substring and account state."
+        }
+      ]
+    },
+    {
+      "id": "mssql-server",
+      "name": "MSSQL Server",
+      "description": "Inspect database schema and diagnose Microsoft SQL Server using the connections configured for the project.",
+      "version": "1.0.0",
+      "publisher": "DW Dynamic Works Ltd",
+      "minAppVersion": "0.3.168",
+      "file": "packages/mssql-server/1.0.0/mssql-server-1.0.0.zip",
+      "size": 25677,
+      "sha256": "4115fa1ff52199294ec94ffde2e71c7e57902bf88a857129df53318ee2361502",
+      "icon": {
+        "type": "fontawesome",
+        "family": "classic",
+        "style": "solid",
+        "name": "database"
+      },
+      "tags": [
+        "sql-server",
+        "diagnostics",
+        "monitoring",
+        "performance",
+        "read"
+      ],
+      "tools": 45,
+      "discoveryTools": 8,
+      "types": [
+        "discovery",
+        "sqlserver"
+      ],
+      "risk": {
+        "changesSystem": false,
+        "needsConnection": true,
+        "needsAccessPaths": false
+      },
+      "toolList": [
+        {
+          "name": "get_mssql_ag_connection_role",
+          "title": "Always On connected database role",
+          "description": "Identify the current tool session and its database role. Does not prove placement of any separate application session. NULL indicates unresolved role. Returns HADR_DISABLED or HADR_UNKNOWN when unavailable. Empty rows can reflect local visibility. Requires appropriate catalog or monitoring rights."
+        },
+        {
+          "name": "get_mssql_ag_database_sync",
+          "title": "Always On database synchronization",
+          "description": "Review per-database synchronization and suspension reasons. Use local observations on each partner to resolve missing remote evidence. Returns HADR_DISABLED or HADR_UNKNOWN when unavailable. Empty rows can reflect local visibility. Requires appropriate catalog or monitoring rights."
+        },
+        {
+          "name": "get_mssql_ag_failover_readiness",
+          "title": "Always On failover readiness evidence",
+          "description": "Compare configured databases and replicas with cluster-reported join and failover flags. Missing flags are unknown. Verify cluster type, ownership, synchronization and recovery independently. This never approves or performs failover. Returns HADR_DISABLED or HADR_UNKNOWN when unavailable. Empty row…"
+        },
+        {
+          "name": "get_mssql_ag_listeners",
+          "title": "Always On listener inventory",
+          "description": "Inspect configured listener DNS names, ports and address states. Configuration metadata cannot establish connectivity from a client. Returns HADR_DISABLED or HADR_UNKNOWN when unavailable. Empty rows can reflect local visibility. Requires appropriate catalog or monitoring rights."
+        },
+        {
+          "name": "get_mssql_ag_read_only_routing",
+          "title": "Always On read-only routing matrix",
+          "description": "Review routing tiers under each possible primary including those without a route. Equal priorities can represent a load-balanced set. Actual application placement requires original-session evidence. Returns HADR_DISABLED or HADR_UNKNOWN when unavailable. Empty rows can reflect local visibility. Req…"
+        },
+        {
+          "name": "get_mssql_ag_replica_health",
+          "title": "Always On replica health",
+          "description": "Compare configured replicas with observed roles, connection state and last connection error number. Remote status may be unavailable or stale. Returns HADR_DISABLED or HADR_UNKNOWN when unavailable. Empty rows can reflect local visibility. Requires appropriate catalog or monitoring rights."
+        },
+        {
+          "name": "get_mssql_ag_failover_history",
+          "title": "Always On role transition log evidence",
+          "description": "Inspect up to 100 matching English availability replica state changes in one engine log. Requires error log read rights. Correlate with cluster history. Empty or rotated logs cannot rule out failover. Excerpts are restricted and opt-in. Returns HADR_DISABLED or HADR_UNKNOWN when unavailable. Empty …"
+        },
+        {
+          "name": "get_mssql_ag_queue_metrics",
+          "title": "Always On send and redo queues",
+          "description": "Take repeated samples per stable replica role. Sizes in KB and rates in KB/s. Redo rate is an active-time average. Do not equate queue bytes to read freshness or failover time. Returns HADR_DISABLED or HADR_UNKNOWN when unavailable. Empty rows can reflect local visibility. Requires appropriate cata…"
+        },
+        {
+          "name": "get_mssql_connection_permissions",
+          "title": "Get SQL Server connection permissions",
+          "description": "Report the current login, database user and effective permissions at server and connected-database scope. Useful for verifying the AriaMCP connection. Does not enumerate another user's permissions or object-level grants."
+        },
+        {
+          "name": "get_mssql_database_settings",
+          "title": "Get SQL Server database settings",
+          "description": "Show selected operational settings for the connected database, including compatibility level, recovery model, isolation settings and database state."
+        },
+        {
+          "name": "get_mssql_instance_info",
+          "title": "Get SQL Server instance info",
+          "description": "Read SQL Server engine version, edition, update level, instance name and high availability capability flags. Does not enumerate databases or return connection credentials."
+        },
+        {
+          "name": "list_mssql_database_scoped_settings",
+          "title": "List SQL Server database-scoped settings",
+          "description": "Show selected optimizer and execution settings in the connected database, including MAXDOP, parameter sniffing and cardinality estimation."
+        },
+        {
+          "name": "get_mssql_database_file_usage",
+          "title": "Get SQL Server database file usage",
+          "description": "Inspect logical files in the connected SQL Server database, including allocated size, data-file space used, growth settings and maximum size. Omits physical paths. Space-used fields are null for non-data files."
+        },
+        {
+          "name": "get_mssql_last_successful_checkdb",
+          "title": "Get SQL Server last successful CHECKDB",
+          "description": "Read the recorded last successful database consistency check for the connected database. Does not run DBCC CHECKDB."
+        },
+        {
+          "name": "get_mssql_table_storage_usage",
+          "title": "Get SQL Server table storage usage",
+          "description": "Report approximate row count and reserved and used storage for one table, including its indexes. Requires permission to read partition statistics."
+        },
+        {
+          "name": "get_mssql_tempdb_space_usage",
+          "title": "Get SQL Server TempDB space usage",
+          "description": "Inspect TempDB data-file allocation, free space, user objects, internal objects and version store on the connected SQL Server instance. Uses the fixed tempdb catalog even when the connection defaults to an application database."
+        },
+        {
+          "name": "get_mssql_transaction_log_usage",
+          "title": "Get SQL Server transaction log usage",
+          "description": "Show current transaction-log allocation, used space, usage percentage and log reuse wait for the connected database."
+        },
+        {
+          "name": "list_mssql_agent_job_history",
+          "title": "List SQL Server Agent job history",
+          "description": "List recent job-level outcomes for one SQL Server Agent job by exact name. Requires SELECT on msdb.dbo.sysjobs and msdb.dbo.sysjobhistory. Returns status, recorded start and duration without message text or job commands."
+        },
+        {
+          "name": "list_mssql_agent_jobs",
+          "title": "List SQL Server Agent jobs",
+          "description": "List SQL Server Agent jobs on the connected instance. Returns names, enabled state and modification dates. Requires SELECT on msdb.dbo.sysjobs. Does not read job steps or commands."
+        },
+        {
+          "name": "list_mssql_backup_history",
+          "title": "List SQL Server backup history",
+          "description": "List recent completed backup history recorded in msdb for the database selected by the connection, including backup type, dates and size. Requires SELECT on msdb.dbo.backupset. Omits media paths."
+        },
+        {
+          "name": "get_mssql_agent_job_steps",
+          "title": "SQL Agent job step configuration",
+          "description": "Map the current start step, subsystem, retry settings and success or failure branches of one job. Requires msdb job and step reads. Excludes commands, paths and credentials. Action codes 1 quit success, 2 quit failure, 3 next, 4 jump."
+        },
+        {
+          "name": "get_mssql_agent_job_step_history",
+          "title": "SQL Agent job step history",
+          "description": "Inspect the newest 100 retained step results for one exact job, including retry and SQL error codes. Excludes job summaries. Message excerpts are opt-in, sensitive and capped at 512 characters. Requires msdb job and history reads."
+        },
+        {
+          "name": "get_mssql_backup_chain",
+          "title": "SQL Server backup chain evidence",
+          "description": "Inspect up to 500 most recent completed full, differential and log backup records for the connected database in local msdb. Includes copy-only and fork evidence. Verify database identity, media, stripes and off-host history separately. Does not certify restorability."
+        },
+        {
+          "name": "get_mssql_database_integrity_history",
+          "title": "SQL Server database integrity history",
+          "description": "Return last known good CHECKDB time and up to 100 CHECKDB log leads for the current database name in one engine log. Name matches can overlap. Requires error log read permission. Handles no retained matches separately from the last good date. Never runs CHECKDB."
+        },
+        {
+          "name": "get_mssql_error_log",
+          "title": "SQL Server error log diagnostics",
+          "description": "Read one engine error log for a fixed topic. Latest 100 matches by recorded date. Requires error log read permission. Restricted message excerpts require opt-in. Uses a transient table variable for filtering and never writes persistent data. English filters may miss localized entries."
+        },
+        {
+          "name": "get_mssql_file_io_stats",
+          "title": "Get SQL Server file I/O stats",
+          "description": "Show cumulative read/write counts, bytes and average I/O stall per operation for the connected database files. Averages are cumulative, not a current latency sample. Omits physical paths."
+        },
+        {
+          "name": "get_mssql_index_fragmentation",
+          "title": "Get SQL Server index fragmentation",
+          "description": "Read rowstore index fragmentation and page counts for one exact table using LIMITED scan mode. Missing or invisible table names do not trigger a database-wide scan."
+        },
+        {
+          "name": "get_mssql_index_usage",
+          "title": "Get SQL Server index usage",
+          "description": "Show usage counters for indexes on one exact table in the connected database. Reports permission and table visibility checks before metrics. Missing or zero counters are not evidence that an index can be dropped."
+        },
+        {
+          "name": "get_mssql_table_statistics_status",
+          "title": "Get SQL Server table statistics status",
+          "description": "List statistics on one visible table, with available last-updated date, rows sampled and modification counters. Missing properties are returned as null."
+        },
+        {
+          "name": "list_mssql_blocked_requests",
+          "title": "List SQL Server blocked requests",
+          "description": "List current requests in the connected database that report a blocking session or a SQL Server blocker sentinel. Returns wait details and the blocking session ID. Does not read SQL text or change sessions."
+        },
+        {
+          "name": "list_mssql_database_sessions",
+          "title": "List SQL Server database sessions",
+          "description": "List user sessions whose current context is the connected database, including sleeping sessions, open transaction counts and last request times. Omits client identity and SQL text."
+        },
+        {
+          "name": "list_mssql_instance_wait_stats",
+          "title": "List SQL Server instance wait stats",
+          "description": "List the top cumulative wait types on the connected instance. Includes total, resource and signal wait milliseconds. Counters cover completed waits since startup or the last reset."
+        },
+        {
+          "name": "list_mssql_long_running_requests",
+          "title": "List SQL Server long-running requests",
+          "description": "List current requests in the connected database whose elapsed time meets a threshold. Returns elapsed time, CPU, waits and I/O counters. Does not read SQL text or change sessions."
+        },
+        {
+          "name": "list_mssql_open_transactions",
+          "title": "List SQL Server open transactions",
+          "description": "List active database transactions oldest first, with associated session IDs when available and transaction log bytes used and reserved. Does not read SQL text or end transactions."
+        },
+        {
+          "name": "list_mssql_query_store_plans",
+          "title": "List SQL Server Query Store plans",
+          "description": "List plan metadata for one Query Store query ID in the connected database, including forced-plan state and force failure counts. Omits SQL text and execution-plan XML."
+        },
+        {
+          "name": "list_mssql_query_store_top_queries",
+          "title": "List SQL Server Query Store top queries",
+          "description": "Rank Query Store queries by estimated total CPU in captured intervals overlapping the lookback window. Returns query IDs, object names and aggregate counters, without SQL text. Requires database performance monitoring access."
+        },
+        {
+          "name": "get_mssql_duplicate_indexes",
+          "title": "SQL Server duplicate index candidates",
+          "description": "Compare up to 200 pairs of enabled nonconstraint nonclustered rowstore indexes on one table. Matches ordered keys, sort direction, includes, uniqueness, visible filter text and placement. Check storage options, hints and workload independently before any change."
+        },
+        {
+          "name": "get_mssql_object_definition",
+          "title": "Get SQL Server object definition",
+          "description": "Read the stored definition of an exact visible SQL view, stored procedure or SQL function in the connected database. A null definition means the module text is unavailable to the connection."
+        },
+        {
+          "name": "get_mssql_table_details",
+          "title": "Get SQL Server table details",
+          "description": "Inspect a visible user table by exact schema and name. Returns column metadata, indexes with ordered key and included columns, and incoming and outgoing foreign keys. Reads system catalogs only."
+        },
+        {
+          "name": "list_mssql_databases",
+          "title": "List SQL Server databases",
+          "description": "List databases visible to the connection login, with state, compatibility, access mode and whether the login can access each database."
+        },
+        {
+          "name": "list_mssql_object_dependencies",
+          "title": "List SQL Server object dependencies",
+          "description": "List catalog-recorded incoming and outgoing dependencies for a named object, including outbound cross-database references. Dynamic SQL and unresolved inbound references may be absent."
+        },
+        {
+          "name": "list_mssql_synonyms",
+          "title": "List SQL Server synonyms",
+          "description": "List visible synonyms and their declared target names. With a search fragment, returns matches in synonym names, schemas or target names. Does not resolve or access synonym targets."
+        },
+        {
+          "name": "list_mssql_table_check_constraints",
+          "title": "List SQL Server table check constraints",
+          "description": "Read CHECK constraint definitions and trust or disabled state for one exact table. Does not read table rows or evaluate constraints."
+        },
+        {
+          "name": "list_mssql_table_triggers",
+          "title": "List SQL Server table triggers",
+          "description": "List triggers defined on one exact user table, with events, enabled state and whether each is INSTEAD OF. Does not run triggers or read table data."
+        },
+        {
+          "name": "search_mssql_objects",
+          "title": "Search SQL Server objects",
+          "description": "Search visible tables, views, SQL procedures and SQL functions by a literal fragment of their object or schema-qualified name in the connected database."
         }
       ]
     }
