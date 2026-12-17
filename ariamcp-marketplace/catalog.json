@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 9,
-  "generatedAt": "2026-12-17T15:44:11Z",
+  "sequence": 10,
+  "generatedAt": "2026-12-17T15:44:24Z",
   "apps": [
     {
       "id": "adobe-coldfusion",
@@ -865,6 +865,106 @@
           "name": "search_mssql_objects",
           "title": "Search SQL Server objects",
           "description": "Search visible tables, views, SQL procedures and SQL functions by a literal fragment of their object or schema-qualified name in the connected database."
+        }
+      ]
+    },
+    {
+      "id": "server-tools",
+      "name": "Network Tools",
+      "description": "Discover network diagnostics tools for connectivity, DNS, routing, ports and network configuration",
+      "version": "1.0.0",
+      "publisher": "DW Dynamic Works Ltd",
+      "minAppVersion": "0.3.168",
+      "file": "packages/server-tools/1.0.0/server-tools-1.0.0.zip",
+      "size": 13944,
+      "sha256": "70e85dc92e3a5da06a6b5c337d68d3b7ab6cddf132e5640c0767334053bc4a2c",
+      "icon": {
+        "type": "fontawesome",
+        "family": "classic",
+        "style": "light",
+        "name": "network-wired"
+      },
+      "tags": [
+        "diagnostics",
+        "monitoring",
+        "read"
+      ],
+      "tools": 13,
+      "discoveryTools": 4,
+      "types": [
+        "discovery",
+        "powershell"
+      ],
+      "risk": {
+        "changesSystem": false,
+        "needsConnection": false,
+        "needsAccessPaths": false
+      },
+      "toolList": [
+        {
+          "name": "get_dns_cache",
+          "title": "DNS Client Cache",
+          "description": "Read up to 200 entries from the local Windows DNS client cache. May reveal recently resolved hostnames; does not flush the cache."
+        },
+        {
+          "name": "http_request",
+          "title": "HTTP Request",
+          "description": "Send GET or POST to a configured HTTPS endpoint. Supports two fixed AllManage routes on port 443. Returns status, selected response headers and body. Redirects are disabled."
+        },
+        {
+          "name": "ping_host",
+          "title": "Ping Host",
+          "description": "Send 1 to 10 ICMP echo requests from this Windows host to one IPv4 address, IPv6 address, or DNS hostname. Resolves hostnames using the Windows resolver and reports successful replies and mean latency. Each echo waits at most one second."
+        },
+        {
+          "name": "resolve_dns",
+          "title": "Resolve DNS",
+          "description": "Resolve a DNS hostname to IPv4 and IPv6 records, or query A, AAAA, MX, NS, TXT, CNAME and PTR records using Windows DNS. Read-only; bounded timeout and results."
+        },
+        {
+          "name": "test_tcp_port",
+          "title": "Test TCP Port",
+          "description": "Test whether a TCP port on a remote hostname or IP accepts connections, with a connection timeout of up to 5 seconds. Does not send application payloads."
+        },
+        {
+          "name": "trace_route",
+          "title": "Trace Route",
+          "description": "Trace the IP route to a hostname or IP address, at most 20 hops with bounded per-hop timeout. Read-only ICMP diagnostics."
+        },
+        {
+          "name": "list_listening_ports",
+          "title": "List Listening Ports",
+          "description": "List local TCP listening sockets and UDP bound endpoints with owning process IDs; at most 500 entries per protocol."
+        },
+        {
+          "name": "list_tcp_connections",
+          "title": "List TCP Connections",
+          "description": "Read local TCP connection endpoints, state and owning process ID, up to 500 entries."
+        },
+        {
+          "name": "get_network_statistics",
+          "title": "Network Adapter Statistics",
+          "description": "Read cumulative traffic, packet errors and discard counters for local network adapters."
+        },
+        {
+          "name": "list_network_adapters",
+          "title": "List Network Adapters",
+          "description": "List local physical and virtual network adapters, operational state and link speed."
+        },
+        {
+          "name": "get_network_configuration",
+          "title": "Network Configuration",
+          "description": "Read local network adapters, IPv4/IPv6 addresses, gateways and DNS resolvers; omit MAC addresses and credentials."
+        },
+        {
+          "name": "get_neighbor_table",
+          "title": "Network Neighbor Table",
+          "description": "Read the local IPv4 ARP and IPv6 neighbor cache without sending discovery traffic; at most 300 entries."
+        },
+        {
+          "name": "get_route_table",
+          "title": "Route Table",
+          "description": "Read local active IPv4 and IPv6 routes with optional address-family filtering. Bounded to 200 rows; no network changes."
         }
       ]
     }
