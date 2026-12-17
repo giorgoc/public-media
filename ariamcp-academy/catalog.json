@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 1,
-  "generatedAt": "2026-12-17T15:03:11Z",
+  "sequence": 2,
+  "generatedAt": "2026-12-17T15:41:27Z",
   "apps": [
     {
       "kind": "expertise",
@@ -23,6 +23,29 @@
         "style": "solid",
         "name": "code"
       },
+      "tools": 0,
+      "discoveryTools": 0,
+      "risk": {
+        "changesSystem": false,
+        "needsConnection": false,
+        "needsAccessPaths": false
+      }
+    },
+    {
+      "kind": "expertise",
+      "professions": 1,
+      "specialties": 16,
+      "resources": 69,
+      "id": "coldfusion-expert",
+      "name": "ColdFusion Expert",
+      "description": "Operate, secure and troubleshoot Adobe ColdFusion application servers.",
+      "version": "1.0.0",
+      "publisher": "DW Dynamic Works Ltd",
+      "minAppVersion": "0.3.168",
+      "file": "packages/coldfusion-expert/1.0.0/coldfusion-expert-1.0.0.zip",
+      "size": 40134,
+      "sha256": "c73c5e18a9c38be99a1078d3919497a1a345ea39e8f3e4f5756695e394bc19cf",
+      "hasIcon": true,
       "tools": 0,
       "discoveryTools": 0,
       "risk": {
