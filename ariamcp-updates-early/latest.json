@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.174/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19651873,
-      "sha256": "ae140e651f3aea2b542267df268623d090621a83de6301418aa39083ed44f6ce",
+      "file": "releases/0.3.175/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19665530,
+      "sha256": "6371d26c7283e35bbb6614586bb7d6af5833368f2ec60438afd349821f89f34b",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.174/AriaMCP-Setup.exe",
-      "sizeBytes": 15906316,
-      "sha256": "cc5d9499e5f27d0f5812edcea43549c79e0722c1873bae0a6e43f00c44766b6e"
+      "file": "releases/0.3.175/AriaMCP-Setup.exe",
+      "sizeBytes": 15909052,
+      "sha256": "0c9ac813926a1cb8df08cdbb35f8f4918a67cd137735f7a0d28c8a127d6c578b"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.174/AriaMCP-Portable.zip",
-      "sizeBytes": 18595769,
-      "sha256": "a3591216e4b1f4c65054fb76046182e6d90d9f87f4d3911d32f8a63c80337345"
+      "file": "releases/0.3.175/AriaMCP-Portable.zip",
+      "sizeBytes": 18605004,
+      "sha256": "4f15572c8e2e378e49e8defbfb5d1d5931dad90fdafebb88540437bd769d5ffc"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.174",
+      "released": "2026-12-17",
+      "notes": [
+        {
+          "title": "Fixed: a Change Request to set a project parameter no longer asks for the value of unrelated stored secure credentials. MCP Admin can now propose parameters at server, app and agent scope (new permissions, off until ticked). The Terminal shows as much of an answer as the window is wide."
+        }
+      ]
+    },
     {
       "version": "0.3.173",
       "released": "2026-12-17",
@@ -199,31 +208,22 @@
           "title": "Tool Call Limit: a setting (Security and per policy), real retry-after (full Go suite passed before this build)"
         }
       ]
-    },
-    {
-      "version": "0.3.150",
-      "released": "2026-12-15",
-      "notes": [
-        {
-          "title": "Roles: root rows (All Apps, All Professions) and bulk Set Permissions menu; account cards count inherited tools (frontend only; Go suite passed on 0.3.149, native role tests passed)"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Fixed: a Change Request to set a project parameter no longer asks for the value of unrelated stored secure credentials. MCP Admin can now propose parameters at server, app and agent scope (new permissions, off until ticked). The Terminal shows as much of an answer as the window is wide."
+      "title": "A Discovery Tool menu has Tools \u003e Enable Children and Disable Children: every tool under it, nested folders included, switched in one action after a confirmation."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-17T21:31:22Z",
+  "publishedAt": "2026-12-17T22:36:24Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "044ad1a7b9cebb1cf81d6b25df2927c300e24dd8b7d0b3d0111b7166e62f7e99",
-    "count": 161
+    "sha256": "16584cb7ef8e6f638a2b3c2d648d6981b92c0ec1efc4b7e7f88fb4562457af82",
+    "count": 162
   },
-  "releaseSequence": 161,
+  "releaseSequence": 162,
   "released": "2026-12-17",
   "schemaVersion": 1,
-  "version": "0.3.174"
+  "version": "0.3.175"
 }

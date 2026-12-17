@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.175",
+      "released": "2026-12-17",
+      "notes": [
+        {
+          "title": "A Discovery Tool menu has Tools \u003e Enable Children and Disable Children: every tool under it, nested folders included, switched in one action after a confirmation."
+        }
+      ]
+    },
+    {
       "version": "0.3.174",
       "released": "2026-12-17",
       "notes": [
