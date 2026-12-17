@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 12,
-  "generatedAt": "2026-12-17T15:44:46Z",
+  "sequence": 13,
+  "generatedAt": "2026-12-17T15:44:56Z",
   "apps": [
     {
       "id": "adobe-coldfusion",
@@ -1154,6 +1154,101 @@
           "name": "read_ma_source",
           "title": "Read MA source",
           "description": "Inspect Syntellicore Members Area source (read-only). Select root ma and give a relative folder path, or leave it empty for the root. Use list or list_recursive to browse, search_files for filenames, search_contents for text, and read with name to open a file."
+        }
+      ]
+    },
+    {
+      "id": "system-health",
+      "name": "System Health",
+      "description": "Discover read-only tools for system health, uptime, CPU, memory, processes, hardware, performance and recent errors.",
+      "version": "1.0.0",
+      "publisher": "DW Dynamic Works Ltd",
+      "minAppVersion": "0.3.168",
+      "file": "packages/system-health/1.0.0/system-health-1.0.0.zip",
+      "size": 10465,
+      "sha256": "6e09ada9b8dd70de86a94863dff24551ee72c4f69a89dd4a5579c5d4a609063d",
+      "icon": {
+        "type": "fontawesome",
+        "family": "classic",
+        "style": "solid",
+        "name": "wave-pulse"
+      },
+      "tags": [
+        "monitoring",
+        "diagnostics",
+        "read"
+      ],
+      "tools": 12,
+      "discoveryTools": 4,
+      "types": [
+        "discovery",
+        "powershell"
+      ],
+      "risk": {
+        "changesSystem": false,
+        "needsConnection": false,
+        "needsAccessPaths": false
+      },
+      "toolList": [
+        {
+          "name": "get_recent_errors",
+          "title": "Recent system errors",
+          "description": "Lists the most recent errors, and optionally warnings, from the Windows System event log, newest first, at most 20. It only reads the log."
+        },
+        {
+          "name": "get_system_temperatures",
+          "title": "System Temperatures",
+          "description": "Read Windows firmware-reported ACPI thermal zones when exposed. The readings identify zones and may reflect firmware polling intervals."
+        },
+        {
+          "name": "get_top_processes",
+          "title": "Busiest processes",
+          "description": "Lists the processes that use the most memory, largest first. Use it to see what is using the computer. It only reads and never stops a process."
+        },
+        {
+          "name": "get_cpu_information",
+          "title": "CPU Information",
+          "description": "Read processor model, core and thread counts, and clock speeds reported by Windows. Clock values reflect the firmware and provider view."
+        },
+        {
+          "name": "get_cpu_usage",
+          "title": "CPU Usage",
+          "description": "Read overall CPU utilization and utilization by logical processor, including SMT threads, from the Windows performance provider."
+        },
+        {
+          "name": "get_memory_usage",
+          "title": "Memory usage",
+          "description": "Returns the total, free and used physical memory of the computer, in megabytes, and the percentage in use. It only reads."
+        },
+        {
+          "name": "get_pagefile_usage",
+          "title": "Pagefile Usage",
+          "description": "Read allocated, current and peak usage of active Windows pagefiles and the OS-reported virtual memory totals."
+        },
+        {
+          "name": "get_top_cpu_processes",
+          "title": "Top CPU Processes",
+          "description": "Rank processes by CPU time gained during a one-second sample. Percentages are normalized to the host's total logical CPU capacity."
+        },
+        {
+          "name": "get_pending_reboot",
+          "title": "Pending Reboot",
+          "description": "Check common Windows restart indicators from Component-Based Servicing, Windows Update and Session Manager. Report which indicators are present or unavailable."
+        },
+        {
+          "name": "get_system_health_summary",
+          "title": "System Health Summary",
+          "description": "Read overall CPU, physical memory, fixed logical disk utilization and uptime in one Windows snapshot. Each section can be independently unavailable."
+        },
+        {
+          "name": "get_system_information",
+          "title": "System Information",
+          "description": "Read computer manufacturer, model, physical memory, processor counts, operating system and BIOS identity from Windows."
+        },
+        {
+          "name": "get_uptime",
+          "title": "Uptime",
+          "description": "Returns when the computer was last started and for how long it has been running. It only reads."
         }
       ]
     }
