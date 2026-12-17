@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 4,
-  "generatedAt": "2026-12-17T15:41:53Z",
+  "sequence": 5,
+  "generatedAt": "2026-12-17T15:42:43Z",
   "apps": [
     {
       "kind": "expertise",
@@ -102,6 +102,27 @@
         "style": "solid",
         "name": "database"
       },
+      "tools": 0,
+      "discoveryTools": 0,
+      "risk": {
+        "changesSystem": false,
+        "needsConnection": false,
+        "needsAccessPaths": false
+      }
+    },
+    {
+      "kind": "expertise",
+      "professions": 1,
+      "id": "syntellicore-engineer",
+      "name": "Syntellicore Engineer",
+      "description": "Development, maintenance and troubleshooting of the Syntellicore platform.",
+      "version": "1.0.0",
+      "publisher": "DW Dynamic Works Ltd",
+      "minAppVersion": "0.3.168",
+      "file": "packages/syntellicore-engineer/1.0.0/syntellicore-engineer-1.0.0.zip",
+      "size": 15957,
+      "sha256": "ccc26f706d66e0f48298cd6062062c3840c3d14dbcfe535c629ad8b4202cebb3",
+      "hasIcon": true,
       "tools": 0,
       "discoveryTools": 0,
       "risk": {
