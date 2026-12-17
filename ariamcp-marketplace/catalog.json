@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 6,
-  "generatedAt": "2026-12-17T15:43:21Z",
+  "sequence": 7,
+  "generatedAt": "2026-12-17T15:43:42Z",
   "apps": [
     {
       "id": "adobe-coldfusion",
@@ -235,6 +235,267 @@
           "name": "stop_docker_container",
           "title": "Stop Docker Container",
           "description": "Stops an existing Docker container by exact name or ID. Changes running state only; does not delete or recreate it.",
+          "writes": true
+        }
+      ]
+    },
+    {
+      "id": "iis-suite",
+      "name": "IIS Suite",
+      "description": "Discover IIS administration tools for managing websites, application pools, bindings, certificates, logs and server configuration.",
+      "version": "1.0.0",
+      "publisher": "DW Dynamic Works Ltd",
+      "minAppVersion": "0.3.168",
+      "file": "packages/iis-suite/1.0.0/iis-suite-1.0.0.zip",
+      "size": 28613,
+      "sha256": "ad3aa01175e750b9d2f8265c3364ddb5fa10b0a997ab54e46f188ef72b4ccdcf",
+      "icon": {
+        "type": "fontawesome",
+        "family": "classic",
+        "style": "solid",
+        "name": "globe"
+      },
+      "tags": [
+        "iis",
+        "web-server",
+        "windows",
+        "administration",
+        "diagnostics"
+      ],
+      "tools": 42,
+      "discoveryTools": 9,
+      "types": [
+        "discovery",
+        "powershell"
+      ],
+      "risk": {
+        "changesSystem": true,
+        "needsConnection": false,
+        "needsAccessPaths": false
+      },
+      "toolList": [
+        {
+          "name": "query_iis_appcmd",
+          "title": "Query IIS AppCmd",
+          "description": "Query allowlisted IIS object names only; no arbitrary options or configuration output."
+        },
+        {
+          "name": "create_iis_application_pool",
+          "title": "Create IIS application pool",
+          "description": "Create a stopped application pool with default ApplicationPoolIdentity and no applications. Mandatory dry_run; true never commits.",
+          "writes": true
+        },
+        {
+          "name": "delete_iis_application_pool",
+          "title": "Delete IIS application pool",
+          "description": "Remove an unused stopped application pool configuration only. Refuses pools referenced by applications or site defaults. Mandatory dry_run; true never commits.",
+          "writes": true
+        },
+        {
+          "name": "get_iis_application_pool_details",
+          "title": "Get IIS application pool details",
+          "description": "List application pool configuration and runtime state without exposing credentials. Read-only; requires IIS and sufficient access."
+        },
+        {
+          "name": "list_iis_application_pools",
+          "title": "List IIS application pools",
+          "description": "List IIS application pools using native AppCmd. Requires IIS and sufficient read access. Does not change configuration or elevate privileges."
+        },
+        {
+          "name": "recycle_iis_application_pool",
+          "title": "Recycle IIS application pool",
+          "description": "recycle an explicitly named IIS application pool. May affect all applications using the pool. Required dry_run string: true previews without mutation; false executes.",
+          "writes": true
+        },
+        {
+          "name": "start_iis_application_pool",
+          "title": "Start IIS application pool",
+          "description": "start an explicitly named IIS application pool. May affect all applications using the pool. Required dry_run string: true previews without mutation; false executes.",
+          "writes": true
+        },
+        {
+          "name": "stop_iis_application_pool",
+          "title": "Stop IIS application pool",
+          "description": "stop an explicitly named IIS application pool. May affect all applications using the pool. Required dry_run string: true previews without mutation; false executes.",
+          "writes": true
+        },
+        {
+          "name": "update_iis_application_pool",
+          "title": "Update IIS application pool",
+          "description": "Set the auto-start flag of an existing application pool; does not start or stop it. Mandatory dry_run; true never commits.",
+          "writes": true
+        },
+        {
+          "name": "list_iis_applications",
+          "title": "List IIS applications",
+          "description": "List IIS applications using native AppCmd. Requires IIS and sufficient read access. Does not change configuration or elevate privileges."
+        },
+        {
+          "name": "list_iis_virtual_directories",
+          "title": "List IIS virtual directories",
+          "description": "List IIS virtual directories using native AppCmd. Requires IIS and sufficient read access. Does not change configuration or elevate privileges."
+        },
+        {
+          "name": "create_iis_backup",
+          "title": "Create IIS backup",
+          "description": "Create a native IIS configuration backup with a unique name.",
+          "writes": true
+        },
+        {
+          "name": "list_iis_backups",
+          "title": "List IIS backups",
+          "description": "List native IIS configuration backups using AppCmd. Does not read backup contents or change configuration."
+        },
+        {
+          "name": "get_iis_ssl_certificates",
+          "title": "Get IIS SSL certificates",
+          "description": "List HTTPS bindings and locally accessible bound certificate metadata and expiry; no private keys."
+        },
+        {
+          "name": "list_iis_bindings",
+          "title": "List IIS bindings",
+          "description": "List IIS bindings using native AppCmd. Requires IIS and sufficient read access. Does not change configuration or elevate privileges."
+        },
+        {
+          "name": "block_iis_ip_address",
+          "title": "Block IP on IIS Website",
+          "description": "Previews or adds one IPv4 deny rule to the selected IIS website's static IP restrictions. Live blocking requires explicit approval and verification that the address is a direct client.",
+          "writes": true
+        },
+        {
+          "name": "get_iis_authentication_settings",
+          "title": "Get IIS authentication settings",
+          "description": "Read effective authentication settings at a website root; no credentials returned."
+        },
+        {
+          "name": "get_iis_compression_settings",
+          "title": "Get IIS compression settings",
+          "description": "Read effective static and dynamic URL compression flags and server-level compression MIME types and schemes."
+        },
+        {
+          "name": "get_iis_default_documents",
+          "title": "Get IIS default documents",
+          "description": "Read effective default document settings and ordered filenames at the website root."
+        },
+        {
+          "name": "get_iis_error_pages",
+          "title": "Get IIS error pages",
+          "description": "Read effective HTTP error handling settings and custom error page mappings at the website root."
+        },
+        {
+          "name": "get_iis_handler_mappings",
+          "title": "Get IIS handler mappings",
+          "description": "List effective ordered handler mappings and access policy at a website root."
+        },
+        {
+          "name": "get_iis_http_redirects",
+          "title": "Get IIS HTTP redirects",
+          "description": "Read effective native HTTP Redirect settings at the website root; excludes URL Rewrite rules."
+        },
+        {
+          "name": "get_iis_installed_modules",
+          "title": "Get IIS installed modules",
+          "description": "List registered native modules and effective modules at a website root."
+        },
+        {
+          "name": "get_iis_ip_restrictions",
+          "title": "Get IIS IP restrictions",
+          "description": "Read effective static IP and domain allow/deny restrictions at the website root; excludes dynamic IP restrictions."
+        },
+        {
+          "name": "get_iis_mime_types",
+          "title": "Get IIS MIME types",
+          "description": "List effective static content MIME mappings at a website root."
+        },
+        {
+          "name": "get_iis_request_filtering",
+          "title": "Get IIS request filtering",
+          "description": "Read effective request limits, extension and verb rules, hidden segments and URL filtering at a website root."
+        },
+        {
+          "name": "get_iis_url_rewrite_rules",
+          "title": "Get IIS URL rewrite rules",
+          "description": "Read inbound URL Rewrite rule metadata at the website root and server global scope; excludes outbound rules and rewrite map contents."
+        },
+        {
+          "name": "unblock_iis_ip_address",
+          "title": "Unblock IP on IIS Website",
+          "description": "Previews or removes an exact, locally stored IPv4 deny rule at the selected IIS website. Other IIS restrictions still apply.",
+          "writes": true
+        },
+        {
+          "name": "get_iis_failed_request_tracing",
+          "title": "Get IIS failed request tracing",
+          "description": "Read website failed request tracing configuration and effective trace rules. Does not read trace XML files or enable tracing."
+        },
+        {
+          "name": "get_iis_log_statistics",
+          "title": "Get IIS log statistics",
+          "description": "Summarize bounded W3C log scan by HTTP status, top client IPs, top URLs and average response time. Partial scans explicitly marked. Local site logging only; no arbitrary paths or reparse points."
+        },
+        {
+          "name": "get_iis_service_status",
+          "title": "Get IIS service status",
+          "description": "Check W3SVC and WAS status; missing services are reported explicitly. Read-only; requires IIS and sufficient access."
+        },
+        {
+          "name": "list_iis_active_requests",
+          "title": "List IIS active requests",
+          "description": "List current IIS requests across worker processes, including elapsed time and pipeline stage. Excludes query strings and headers."
+        },
+        {
+          "name": "list_iis_log_files",
+          "title": "List IIS log files",
+          "description": "List up to 200 newest standard per-site W3C logs. Local site logging only; no arbitrary paths or reparse points."
+        },
+        {
+          "name": "list_iis_worker_processes",
+          "title": "List IIS worker processes",
+          "description": "List IIS worker processes using native AppCmd. Reports unavailable WAS separately from an empty worker process list. Does not start services or elevate privileges."
+        },
+        {
+          "name": "read_iis_logs",
+          "title": "Read IIS logs",
+          "description": "Read bounded W3C records from a selected site log; optional exact HTTP status filter. Returns first matching records, not tail. Local site logging only; no arbitrary paths or reparse points."
+        },
+        {
+          "name": "delete_iis_website",
+          "title": "Delete IIS website",
+          "description": "Remove only a stopped website configuration with no child applications or extra virtual directories. Never deletes physical files. Writer permission and mandatory dry_run.",
+          "writes": true
+        },
+        {
+          "name": "get_iis_website_details",
+          "title": "Get IIS website details",
+          "description": "List website configuration details including configured logging directories and bindings. Read-only; requires IIS and sufficient access."
+        },
+        {
+          "name": "list_iis_websites",
+          "title": "List IIS websites",
+          "description": "List IIS website names, IDs, runtime states and bindings using native AppCmd. Requires IIS and sufficient read access. Does not change configuration or elevate privileges."
+        },
+        {
+          "name": "restart_iis_website",
+          "title": "Restart IIS website",
+          "description": "restart an explicitly selected IIS website by ID. May interrupt traffic. Use only with authorization. Required dry_run string: true previews without mutation; false executes.",
+          "writes": true
+        },
+        {
+          "name": "start_iis_website",
+          "title": "Start IIS website",
+          "description": "start an explicitly selected IIS website by ID. May expose the configured website. Use only with authorization. Required dry_run string: true previews without mutation; false executes.",
+          "writes": true
+        },
+        {
+          "name": "stop_iis_website",
+          "title": "Stop IIS website",
+          "description": "stop an explicitly selected IIS website by ID. May interrupt traffic. Use only with authorization. Required dry_run string: true previews without mutation; false executes.",
+          "writes": true
+        },
+        {
+          "name": "update_iis_website",
+          "title": "Update IIS website",
+          "description": "Set website server auto-start flag only; does not start or stop the site. Writer permission required; mandatory dry_run.",
           "writes": true
         }
       ]
