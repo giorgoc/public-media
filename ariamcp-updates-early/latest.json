@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.167/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19639389,
-      "sha256": "98e5e2a1278020b451f1590ad3ce01682c935132cc323402679cbf8f2fd1221a",
+      "file": "releases/0.3.168/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19634121,
+      "sha256": "7f0c209ea6df55aa879cc2d2a4f6502c5a9662e6b6f37932aaee90254cccb229",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.167/AriaMCP-Setup.exe",
-      "sizeBytes": 15905248,
-      "sha256": "7b17a3d12c531b9d78295b9040527c58648834bc5be29833a1f74355655ddc2f"
+      "file": "releases/0.3.168/AriaMCP-Setup.exe",
+      "sizeBytes": 15894050,
+      "sha256": "d95c98a6fd98680197b34c45bbe7782a8c59ed64816693c26c2e9c0581d0f314"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.167/AriaMCP-Portable.zip",
-      "sizeBytes": 18961727,
-      "sha256": "c23021e2d1051c220686f6e0178d6a358bad9f8caa7d441558eccc1d8158408c"
+      "file": "releases/0.3.168/AriaMCP-Portable.zip",
+      "sizeBytes": 18962363,
+      "sha256": "28346ae139fe6c7277eb82406a2d07adf9c6fb8c808f305a9382efb63d51ef99"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.167",
+      "released": "2026-12-17",
+      "notes": [
+        {
+          "title": "Submit to Marketplace: shallow sparse clone (seconds instead of a 6.5 GB download)"
+        }
+      ]
+    },
     {
       "version": "0.3.166",
       "released": "2026-12-17",
@@ -199,31 +208,22 @@
           "title": "Unified: project_id errors point to projects_list, first-contact instructions"
         }
       ]
-    },
-    {
-      "version": "0.3.143",
-      "released": "2026-12-15",
-      "notes": [
-        {
-          "title": "Unified: nine roots, projects_list and projects_get, the group Helpers"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Submit to Marketplace: shallow sparse clone (seconds instead of a 6.5 GB download)"
+      "title": "Cloud mark with the version on the cards of submitted Professions and Applications"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-17T14:58:56Z",
+  "publishedAt": "2026-12-17T15:21:56Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "661f733b1e59f8a270f30b96b676f8e36dd3f9487f3f9f566573713ef25654de",
-    "count": 154
+    "sha256": "3e034a8217b4d2d6f8c03b980b0ede89ba2a6abf2b920529847df2f11b0477a8",
+    "count": 155
   },
-  "releaseSequence": 154,
+  "releaseSequence": 155,
   "released": "2026-12-17",
   "schemaVersion": 1,
-  "version": "0.3.167"
+  "version": "0.3.168"
 }
