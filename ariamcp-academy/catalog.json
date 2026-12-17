@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 3,
-  "generatedAt": "2026-12-17T15:41:42Z",
+  "sequence": 4,
+  "generatedAt": "2026-12-17T15:41:53Z",
   "apps": [
     {
       "kind": "expertise",
@@ -73,6 +73,34 @@
         "family": "classic",
         "style": "brands",
         "name": "windows"
+      },
+      "tools": 0,
+      "discoveryTools": 0,
+      "risk": {
+        "changesSystem": false,
+        "needsConnection": false,
+        "needsAccessPaths": false
+      }
+    },
+    {
+      "kind": "expertise",
+      "professions": 1,
+      "specialties": 16,
+      "resources": 84,
+      "id": "microsoft-sql-server-dba",
+      "name": "Microsoft SQL Server DBA",
+      "description": "Operate, diagnose and recover SQL Server and Always On availability groups.",
+      "version": "1.0.0",
+      "publisher": "DW Dynamic Works Ltd",
+      "minAppVersion": "0.3.168",
+      "file": "packages/microsoft-sql-server-dba/1.0.0/microsoft-sql-server-dba-1.0.0.zip",
+      "size": 36036,
+      "sha256": "676a719e2edd932293c8bd5b6e64deecc1fdc6d56fe90ee8983563b72cf48309",
+      "icon": {
+        "type": "fontawesome",
+        "family": "classic",
+        "style": "solid",
+        "name": "database"
       },
       "tools": 0,
       "discoveryTools": 0,
