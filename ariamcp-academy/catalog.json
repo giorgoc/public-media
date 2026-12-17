@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 5,
-  "generatedAt": "2026-12-17T15:42:43Z",
+  "sequence": 6,
+  "generatedAt": "2026-12-17T15:42:55Z",
   "apps": [
     {
       "kind": "expertise",
@@ -123,6 +123,34 @@
       "size": 15957,
       "sha256": "ccc26f706d66e0f48298cd6062062c3840c3d14dbcfe535c629ad8b4202cebb3",
       "hasIcon": true,
+      "tools": 0,
+      "discoveryTools": 0,
+      "risk": {
+        "changesSystem": false,
+        "needsConnection": false,
+        "needsAccessPaths": false
+      }
+    },
+    {
+      "kind": "expertise",
+      "professions": 1,
+      "specialties": 16,
+      "resources": 69,
+      "id": "windows-admin",
+      "name": "Windows Admin",
+      "description": "Administer, secure and troubleshoot Windows Server and desktop systems.",
+      "version": "1.0.0",
+      "publisher": "DW Dynamic Works Ltd",
+      "minAppVersion": "0.3.168",
+      "file": "packages/windows-admin/1.0.0/windows-admin-1.0.0.zip",
+      "size": 28057,
+      "sha256": "eaa6bf0428f16500a7f623556c98a2140efe64a18aee7871dc555742fa683eb9",
+      "icon": {
+        "type": "fontawesome",
+        "family": "classic",
+        "style": "brands",
+        "name": "microsoft"
+      },
       "tools": 0,
       "discoveryTools": 0,
       "risk": {
