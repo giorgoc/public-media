@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 13,
-  "generatedAt": "2026-12-17T15:44:56Z",
+  "sequence": 14,
+  "generatedAt": "2026-12-17T15:45:06Z",
   "apps": [
     {
       "id": "adobe-coldfusion",
@@ -1249,6 +1249,254 @@
           "name": "get_uptime",
           "title": "Uptime",
           "description": "Returns when the computer was last started and for how long it has been running. It only reads."
+        }
+      ]
+    },
+    {
+      "id": "windows-security-suite",
+      "name": "Windows Security Suite",
+      "description": "Discover Windows security tools for firewall management, Microsoft Defender Antivirus, security policies, disk encryption, threat detection and security auditing.",
+      "version": "1.0.0",
+      "publisher": "DW Dynamic Works Ltd",
+      "minAppVersion": "0.3.168",
+      "file": "packages/windows-security-suite/1.0.0/windows-security-suite-1.0.0.zip",
+      "size": 25836,
+      "sha256": "984d85f810c6ce98f32f1cd58cbb38c3b2e104769c77f6dc8a5a9b0cee1314d6",
+      "icon": {
+        "type": "fontawesome",
+        "family": "classic",
+        "style": "solid",
+        "name": "shield-halved"
+      },
+      "tags": [
+        "windows",
+        "monitoring",
+        "maintenance",
+        "diagnostics"
+      ],
+      "tools": 41,
+      "discoveryTools": 6,
+      "types": [
+        "discovery",
+        "powershell"
+      ],
+      "risk": {
+        "changesSystem": true,
+        "needsConnection": false,
+        "needsAccessPaths": false
+      },
+      "toolList": [
+        {
+          "name": "get_antivirus_signature_status",
+          "title": "Get Antivirus Signature Status",
+          "description": "Returns installed Defender antivirus and network inspection signature versions, update times, age in days and the reported out-of-date flag. Read-only."
+        },
+        {
+          "name": "get_defender_configuration",
+          "title": "Get Defender Configuration",
+          "description": "Returns selected Defender preferences. Mode values are returned as reported by Defender and unreported fields are null. Read-only."
+        },
+        {
+          "name": "get_defender_status",
+          "title": "Get Defender Status",
+          "description": "Returns Microsoft Defender running mode and protection states. Unreported fields are null. Read-only."
+        },
+        {
+          "name": "get_scan_history",
+          "title": "Get Scan History",
+          "description": "Lists recent Defender Operational log events for scan start, completion and cancellation."
+        },
+        {
+          "name": "get_threat_detections",
+          "title": "Get Threat Detections",
+          "description": "Returns the most recent local Defender detection records, without affected file paths or usernames. Read-only."
+        },
+        {
+          "name": "list_defender_exclusions",
+          "title": "List Defender Exclusions",
+          "description": "Lists path, process, extension and IP exclusions visible to the local Defender cmdlet. Policy may hide exclusions. Read-only."
+        },
+        {
+          "name": "start_antivirus_scan",
+          "title": "Start Antivirus Scan",
+          "description": "Previews or requests a Defender quick or full scan. Standard Defender remediation policy applies.",
+          "writes": true
+        },
+        {
+          "name": "update_antivirus_signatures",
+          "title": "Update Antivirus Signatures",
+          "description": "Previews or requests an update through the host's configured Microsoft Defender signature sources.",
+          "writes": true
+        },
+        {
+          "name": "check_endpoint_protection_status",
+          "title": "Check Endpoint Protection Status",
+          "description": "Reports Defender protection signals and, where supported, antivirus products registered with Windows Security Center. Product registration is inventory only."
+        },
+        {
+          "name": "check_missing_security_updates",
+          "title": "Check Missing Security Updates",
+          "description": "Returns uninstalled Security Updates from the local Windows Update Agent cache. Coverage depends on the cached catalog. Does not download or install updates."
+        },
+        {
+          "name": "check_windows_security_baseline",
+          "title": "Check Windows Security Baseline",
+          "description": "Checks a limited Windows baseline for enabled firewall profiles, enabled UAC and disabled SMBv1 server protocol. Reports pass, fail or unknown per check."
+        },
+        {
+          "name": "get_security_health_summary",
+          "title": "Get Security Health Summary",
+          "description": "Reports observed local Defender, Windows Firewall and UAC signals and whether each source responded."
+        },
+        {
+          "name": "get_security_recommendations",
+          "title": "Get Security Recommendations",
+          "description": "Returns review actions for locally observed Windows Firewall, Defender signature and UAC findings, with a list of unavailable checks."
+        },
+        {
+          "name": "get_account_change_events",
+          "title": "Get Account Change Events",
+          "description": "Lists local Security events for user account creation, enablement, password change or reset attempts, disablement, deletion, modification, unlock and rename."
+        },
+        {
+          "name": "get_account_lockout_events",
+          "title": "Get Account Lockout Events",
+          "description": "Lists local Security log event 4740 records, including the locked account and reported caller computer."
+        },
+        {
+          "name": "get_active_user_sessions",
+          "title": "Get Active User Sessions",
+          "description": "Returns the local Windows session listing from query user, with console and RDP connection state as reported by Windows. The display is localized."
+        },
+        {
+          "name": "get_failed_login_attempts",
+          "title": "Get Failed Login Attempts",
+          "description": "Lists recent local Windows Security event 4625 records with target account, logon type and source address when reported."
+        },
+        {
+          "name": "get_privileged_login_events",
+          "title": "Get Privileged Login Events",
+          "description": "Lists local Security log event 4672 records for special privileges assigned to a new logon, including service and system accounts."
+        },
+        {
+          "name": "get_remote_desktop_login_history",
+          "title": "Get Remote Desktop Login History",
+          "description": "Lists successful RemoteInteractive logons from local Security event 4624, logon type 10."
+        },
+        {
+          "name": "get_security_audit_policy",
+          "title": "Get Security Audit Policy",
+          "description": "Reads the local system advanced audit policy for all categories. Output column names follow the host language."
+        },
+        {
+          "name": "get_successful_login_attempts",
+          "title": "Get Successful Login Attempts",
+          "description": "Lists recent local Windows Security event 4624 records with target account, logon type and source address when reported."
+        },
+        {
+          "name": "get_account_lockout_policy",
+          "title": "Get Account Lockout Policy",
+          "description": "Reads account lockout threshold, duration and reset window from the host account database. On a domain controller this describes its domain account database."
+        },
+        {
+          "name": "get_bitlocker_status",
+          "title": "Get BitLocker Status",
+          "description": "Reads protection and encryption state for BitLocker volumes available to the local cmdlet. Returns volume status fields without recovery material."
+        },
+        {
+          "name": "get_password_policy",
+          "title": "Get Password Policy",
+          "description": "Reads minimum password length, history length and age settings from the host account database. On a domain controller this describes its domain account database."
+        },
+        {
+          "name": "get_remote_desktop_security_settings",
+          "title": "Get Remote Desktop Security Settings",
+          "description": "Reads RDP host connection settings and, where available, the RDP-Tcp listener's NLA, security layer and encryption settings."
+        },
+        {
+          "name": "get_secure_boot_status",
+          "title": "Get Secure Boot Status",
+          "description": "Queries the local UEFI Secure Boot state. Unsupported platforms and unavailable cmdlets have distinct results. Query errors are reported by PowerShell."
+        },
+        {
+          "name": "get_smb_security_configuration",
+          "title": "Get SMB Security Configuration",
+          "description": "Reads local SMB client and server signing, encryption and protocol configuration. Properties unavailable on this Windows version are null."
+        },
+        {
+          "name": "get_tls_configuration",
+          "title": "Get TLS Configuration",
+          "description": "Reads explicit Schannel TLS 1.0 through 1.3 client and server registry overrides and the ordered cipher suite list when available. Null overrides indicate absent registry values."
+        },
+        {
+          "name": "get_tpm_status",
+          "title": "Get TPM Status",
+          "description": "Reads TPM presence, readiness, enabled and activation states, and lockout state. Owner authorization values are omitted."
+        },
+        {
+          "name": "get_uac_configuration",
+          "title": "Get UAC Configuration",
+          "description": "Returns configured User Account Control settings from the local machine registry. Missing values are null."
+        },
+        {
+          "name": "block_ip_address",
+          "title": "Block IP Address",
+          "description": "Previews the deterministic AriaMCP-managed inbound block rule for a single IP. Live execution is rejected until the server can authoritatively protect management connectivity.",
+          "writes": true
+        },
+        {
+          "name": "create_firewall_rule",
+          "title": "Create Firewall Rule",
+          "description": "Preview or stage a disabled inbound local rule for one remote host, one TCP or UDP port and one profile. Live staging requires explicit operator authorization.",
+          "writes": true
+        },
+        {
+          "name": "delete_firewall_rule",
+          "title": "Delete Firewall Rule",
+          "description": "Preview or delete an exact disabled AriaMCP-owned local rule and return its reconstruction settings. Live deletion requires explicit operator authorization.",
+          "writes": true
+        },
+        {
+          "name": "get_firewall_log_settings",
+          "title": "Get Firewall Log Settings",
+          "description": "Inspect effective firewall logging settings for each profile without reading log contents. Read-only."
+        },
+        {
+          "name": "get_firewall_rule_details",
+          "title": "Get Firewall Rule Details",
+          "description": "Inspect an effective firewall rule by exact internal name, including address, port and application filters. Read-only."
+        },
+        {
+          "name": "list_blocked_ip_addresses",
+          "title": "List Blocked IP Addresses",
+          "description": "List explicit remote address filters on enabled inbound block rules. This is not a complete effective traffic-denial assessment. Read-only."
+        },
+        {
+          "name": "list_firewall_profiles",
+          "title": "List Firewall Profiles",
+          "description": "List effective firewall profiles and their policy settings. Read-only."
+        },
+        {
+          "name": "list_firewall_rules",
+          "title": "List Firewall Rules",
+          "description": "List effective firewall rules with a bounded result count and direction filter. Read-only."
+        },
+        {
+          "name": "set_firewall_rule_enabled",
+          "title": "Set Firewall Rule Enabled",
+          "description": "Preview an enabled-state change on an exact local managed rule. Live changes are limited to disabling inbound block rules until management connectivity can be verified.",
+          "writes": true
+        },
+        {
+          "name": "unblock_ip_address",
+          "title": "Unblock IP Address",
+          "description": "Preview or remove an exact AriaMCP-owned inbound single-IP block. Live execution requires explicit operator authorization.",
+          "writes": true
+        },
+        {
+          "name": "get_firewall_status",
+          "title": "Windows Firewall Status",
+          "description": "Returns effective Windows Firewall configuration for Domain, Private and Public profiles. Read-only."
         }
       ]
     }
