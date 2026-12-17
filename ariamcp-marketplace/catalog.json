@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 10,
-  "generatedAt": "2026-12-17T15:44:24Z",
+  "sequence": 11,
+  "generatedAt": "2026-12-17T15:44:33Z",
   "apps": [
     {
       "id": "adobe-coldfusion",
@@ -137,6 +137,155 @@
           "title": "Resume ColdFusion scheduled task",
           "description": "Resume ColdFusion scheduled task at server scope. Accepts the exact task name and optional scheduler group. Dry run identifies the task without changing it.",
           "writes": true
+        }
+      ]
+    },
+    {
+      "id": "disk-space",
+      "name": "Storage Management",
+      "description": "Discover storage management tools for monitoring disk capacity, free space, disk health, partitions, volumes, and storage performance. Analyze folder sizes, identify large files, and perform storage maintenance and cleanup operations on supported operating systems.",
+      "version": "1.0.0",
+      "publisher": "DW Dynamic Works Ltd",
+      "minAppVersion": "0.3.168",
+      "file": "packages/disk-space/1.0.0/disk-space-1.0.0.zip",
+      "size": 10903,
+      "sha256": "b9c5e6963d54de9fbc13c54164d94b18d64ee0ae1c8b6d7db5af0471225824d5",
+      "icon": {
+        "type": "fontawesome",
+        "family": "classic",
+        "style": "solid",
+        "name": "hard-drive"
+      },
+      "tags": [
+        "monitoring",
+        "diagnostics",
+        "maintenance"
+      ],
+      "tools": 22,
+      "discoveryTools": 6,
+      "types": [
+        "discovery",
+        "filesystem",
+        "powershell"
+      ],
+      "risk": {
+        "changesSystem": true,
+        "needsConnection": false,
+        "needsAccessPaths": true
+      },
+      "toolList": [
+        {
+          "name": "get_free_space",
+          "title": "Free disk space",
+          "description": "Returns the total, used and free space of one local drive, in bytes and as a percentage. Use it to check whether a drive is running out of room. It reads capacity only."
+        },
+        {
+          "name": "get_storage_quota",
+          "title": "Get storage quota status",
+          "description": "Reports NTFS disk quota configuration and state for local fixed volumes. Read-only."
+        },
+        {
+          "name": "storage_analysis",
+          "title": "Storage analysis",
+          "description": "Inspect files and folders within administrator-approved storage roots. Supports inventory, size analysis, filename search, metadata, text reading, checksums and file comparison. Never modifies files. Default root is Public Documents; administrators may change it. Operation paths are relative to the…"
+        },
+        {
+          "name": "clean_temp_files",
+          "title": "Clean temporary files",
+          "description": "Preview or permanently delete old regular files directly inside the service account's TEMP directory, minimum age seven days. Never recurses, deletes directories or follows reparse points. Skips files that cannot be removed.",
+          "writes": true
+        },
+        {
+          "name": "empty_recycle_bin",
+          "title": "Empty Recycle Bin",
+          "description": "Preview or permanently empty the service account's Recycle Bin on one local fixed drive. Preview does not delete.",
+          "writes": true
+        },
+        {
+          "name": "get_recycle_bin_size",
+          "title": "Recycle Bin size",
+          "description": "Measure files stored in all accessible user Recycle Bin folders on a local fixed drive, including when running as LocalSystem. Reports inaccessible folders and skipped reparse points; never deletes files. Counts physical stored file bytes, which may differ from disk space recovered."
+        },
+        {
+          "name": "storage_maintenance",
+          "title": "Storage maintenance",
+          "description": "Inspect administrator-approved storage folders and create new text files or ZIP archives without deleting, overwriting or modifying existing files. Default root is Public Documents; administrators may change it. Compression preserves originals.",
+          "writes": true
+        },
+        {
+          "name": "get_temp_files_size",
+          "title": "Temporary files size",
+          "description": "Measure old regular files directly inside the service account's TEMP directory. Excludes subfolders and reparse points. Reports only accessible files; fails if listing is denied."
+        },
+        {
+          "name": "list_partitions",
+          "title": "List disk partitions",
+          "description": "Lists disk partitions, offsets, sizes and assigned drive letters. Read-only; changes nothing."
+        },
+        {
+          "name": "list_drives",
+          "title": "List drives",
+          "description": "Lists the local drives with their size and free space, in bytes. Use it to see which drives exist. It reads capacity only; it never lists or opens files."
+        },
+        {
+          "name": "list_physical_disks",
+          "title": "List physical disks",
+          "description": "Lists physical storage devices and their reported health, media type and capacity. Read-only; changes nothing."
+        },
+        {
+          "name": "list_storage_pools",
+          "title": "List storage pools",
+          "description": "Lists non-primordial Windows storage pools and reported capacity and health. Read-only."
+        },
+        {
+          "name": "list_volumes",
+          "title": "List storage volumes",
+          "description": "Lists volumes with filesystem, label, capacity and reported health. Read-only; changes nothing."
+        },
+        {
+          "name": "list_virtual_disks",
+          "title": "List virtual disks",
+          "description": "Lists Windows Storage Spaces virtual disks, capacity, provisioning and health. Read-only."
+        },
+        {
+          "name": "list_network_drives",
+          "title": "Mapped network drives",
+          "description": "List mapped network drives visible to the AriaMCP service account. Does not connect to shares or change mappings."
+        },
+        {
+          "name": "get_disk_temperature",
+          "title": "Disk temperature",
+          "description": "Report physical disk temperature in Celsius where Windows storage reliability counters expose it. Unsupported readings are null, never estimated. Does not modify disks."
+        },
+        {
+          "name": "get_disk_health",
+          "title": "Get disk health",
+          "description": "Reports physical disk health and available storage reliability counters. Unsupported counters are reported as unavailable. Read-only; changes nothing."
+        },
+        {
+          "name": "get_disk_performance",
+          "title": "Get disk performance",
+          "description": "Samples Windows physical disk performance counters once, excluding aggregate instances. Requires English counter names to be available. Read-only."
+        },
+        {
+          "name": "get_disk_errors",
+          "title": "Get recent disk errors",
+          "description": "Returns up to 100 recent storage-related warnings and errors from the Windows System event log over the last seven days. Read-only; changes nothing."
+        },
+        {
+          "name": "get_volume_dirty_status",
+          "title": "Get volume dirty status",
+          "description": "Queries the filesystem dirty bit of a specified local drive using fsutil. Does not repair or modify the volume. Read-only."
+        },
+        {
+          "name": "get_shadow_copy_usage",
+          "title": "Get shadow copy storage usage",
+          "description": "Reports VSS shadow storage associations and usage using native vssadmin. Returns localized output without parsing. Read-only."
+        },
+        {
+          "name": "list_shadow_copies",
+          "title": "List shadow copies",
+          "description": "Lists existing local volume shadow copies using native Windows vssadmin. Returns localized command output without parsing. Does not create or delete snapshots. Read-only."
         }
       ]
     },
