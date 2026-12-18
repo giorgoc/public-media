@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.175/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19665530,
-      "sha256": "6371d26c7283e35bbb6614586bb7d6af5833368f2ec60438afd349821f89f34b",
+      "file": "releases/0.3.176/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19679731,
+      "sha256": "bab3664db0b8706292cc23ea0865804bc86b2c7ed374153a1db2cb355626df80",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.175/AriaMCP-Setup.exe",
-      "sizeBytes": 15909052,
-      "sha256": "0c9ac813926a1cb8df08cdbb35f8f4918a67cd137735f7a0d28c8a127d6c578b"
+      "file": "releases/0.3.176/AriaMCP-Setup.exe",
+      "sizeBytes": 15917169,
+      "sha256": "8f4fb8dc409eda3f9c2cce3ced180bfd8fcc94913a1668bec33f5c520ebf699d"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.175/AriaMCP-Portable.zip",
-      "sizeBytes": 18605004,
-      "sha256": "4f15572c8e2e378e49e8defbfb5d1d5931dad90fdafebb88540437bd769d5ffc"
+      "file": "releases/0.3.176/AriaMCP-Portable.zip",
+      "sizeBytes": 18991208,
+      "sha256": "cdcba97d1258133f32b7b77f6b97ca75d32461b207b6ea82ddb4c17d720ea815"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.175",
+      "released": "2026-12-17",
+      "notes": [
+        {
+          "title": "A Discovery Tool menu has Tools \u003e Enable Children and Disable Children: every tool under it, nested folders included, switched in one action after a confirmation."
+        }
+      ]
+    },
     {
       "version": "0.3.174",
       "released": "2026-12-17",
@@ -199,31 +208,22 @@
           "title": "Automatic update tested end to end (no change in behaviour); this release is installed by the service by itself in the 02:00 to 05:00 window"
         }
       ]
-    },
-    {
-      "version": "0.3.151",
-      "released": "2026-12-15",
-      "notes": [
-        {
-          "title": "Tool Call Limit: a setting (Security and per policy), real retry-after (full Go suite passed before this build)"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "A Discovery Tool menu has Tools \u003e Enable Children and Disable Children: every tool under it, nested folders included, switched in one action after a confirmation."
+      "title": "Attachments through tools_execute and Discovery execute (top-level file)"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-17T22:36:24Z",
+  "publishedAt": "2026-12-18T06:10:56Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "16584cb7ef8e6f638a2b3c2d648d6981b92c0ec1efc4b7e7f88fb4562457af82",
-    "count": 162
+    "sha256": "71a858ec85f781ddec2d0fbde4fc7943a25d955a2a0c545a10a23310e87c3b7f",
+    "count": 163
   },
-  "releaseSequence": 162,
-  "released": "2026-12-17",
+  "releaseSequence": 163,
+  "released": "2026-12-18",
   "schemaVersion": 1,
-  "version": "0.3.175"
+  "version": "0.3.176"
 }
