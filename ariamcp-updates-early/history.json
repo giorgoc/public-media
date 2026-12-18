@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.177",
+      "released": "2026-12-18",
+      "notes": [
+        {
+          "title": "Application panel redesign"
+        }
+      ]
+    },
+    {
       "version": "0.3.176",
       "released": "2026-12-18",
       "notes": [
