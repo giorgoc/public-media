@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 16,
-  "generatedAt": "2026-12-17T19:07:38Z",
+  "sequence": 17,
+  "generatedAt": "2026-12-19T06:10:08Z",
   "apps": [
     {
       "id": "adobe-coldfusion",
@@ -137,6 +137,70 @@
           "title": "Resume ColdFusion scheduled task",
           "description": "Resume ColdFusion scheduled task at server scope. Accepts the exact task name and optional scheduler group. Dry run identifies the task without changing it.",
           "writes": true
+        }
+      ]
+    },
+    {
+      "id": "comfyui",
+      "name": "ComfyUI",
+      "description": "Check local ComfyUI devices, list checkpoints, queue one text-to-image job and retrieve local preview links. Only loopback ports 8188 and 8000 are supported.",
+      "version": "1.0.0",
+      "publisher": "DW Dynamic Works Ltd",
+      "minAppVersion": "0.3.177",
+      "file": "packages/comfyui/1.0.0/comfyui-1.0.0.zip",
+      "size": 7525,
+      "sha256": "07eff818dfaf3f718ba12cc347021ae99d4ad1110f0f783f81e36e13f9ce3427",
+      "icon": {
+        "type": "fontawesome",
+        "family": "classic",
+        "style": "solid",
+        "name": "images"
+      },
+      "tags": [
+        "image-generation"
+      ],
+      "tools": 6,
+      "discoveryTools": 1,
+      "types": [
+        "discovery",
+        "powershell"
+      ],
+      "risk": {
+        "changesSystem": true,
+        "needsConnection": false,
+        "needsAccessPaths": false
+      },
+      "toolList": [
+        {
+          "name": "comfyui_edit_check",
+          "title": "Check ComfyUI Image Editing Support",
+          "description": "Inspect local ComfyUI node contracts and model choices for Qwen reference image editing. No image names, image content or model loading. Runtime compatibility still requires a test."
+        },
+        {
+          "name": "comfyui_status",
+          "title": "ComfyUI Status",
+          "description": "Check a local ComfyUI instance and report devices and VRAM in bytes. Does not start services."
+        },
+        {
+          "name": "comfyui_generate",
+          "title": "Generate ComfyUI Image",
+          "description": "Queue one local PNG using a standard SD 1.5 or SDXL checkpoint with embedded CLIP and VAE. Requires RTX 4070 as the first CUDA device. Each call creates a job. Prompts can appear in history and PNG metadata. Optional negative prompt and sampling controls. Omit them for the original settings.",
+          "writes": true
+        },
+        {
+          "name": "comfyui_result",
+          "title": "Get ComfyUI Image Result",
+          "description": "Check one prompt ID. Returns output image names and local preview links. Does not read image bytes."
+        },
+        {
+          "name": "comfyui_get_queue",
+          "title": "Get ComfyUI Queue",
+          "description": "Read current running and pending job counts and prompt IDs. Use before restarting ComfyUI. Does not expose prompts, cancel jobs or modify the queue."
+        },
+        {
+          "name": "comfyui_checkpoints",
+          "title": "List ComfyUI Checkpoints",
+          "description": "List installed checkpoint filenames for the standard loader. Does not load models."
         }
       ]
     },
