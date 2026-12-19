@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.181",
+      "released": "2026-12-19",
+      "notes": [
+        {
+          "title": "0.3.181: no heading on the top-level views"
+        }
+      ]
+    },
+    {
       "version": "0.3.180",
       "released": "2026-12-19",
       "notes": [

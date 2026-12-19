@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.180/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19673862,
-      "sha256": "c27deba4ecc5fb4d64da20ca26009177fead0d9aa24ef16d0e5e93564c320674",
+      "file": "releases/0.3.181/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19692794,
+      "sha256": "f73aaf85408fac89eb26dc2f60d761cbd86522961d09102bd4783df9cb26d18d",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.180/AriaMCP-Setup.exe",
-      "sizeBytes": 15929593,
-      "sha256": "ca9ba5c296a2ab4bf6d184dc53bab7ec79d2469c16c3013c6a099ad823829ad5"
+      "file": "releases/0.3.181/AriaMCP-Setup.exe",
+      "sizeBytes": 15929145,
+      "sha256": "782bc4b48923f8ba8a9c05e05d72c8668c9553872800d346b1a4dc79ff51d16a"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.180/AriaMCP-Portable.zip",
-      "sizeBytes": 19013594,
-      "sha256": "0c17e1b60e42f521fb7a8d45f36fd591d3617c304e487e4faf9ef8bb53d79ca5"
+      "file": "releases/0.3.181/AriaMCP-Portable.zip",
+      "sizeBytes": 19013808,
+      "sha256": "cdd4de9d8c33dcfc401b82f95eea056d092fa9245f2db56430973be82d800f3a"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.180",
+      "released": "2026-12-19",
+      "notes": [
+        {
+          "title": "0.3.180: Official application updates, Initialize Instructions in three layers"
+        }
+      ]
+    },
     {
       "version": "0.3.179",
       "released": "2026-12-19",
@@ -199,31 +208,22 @@
           "title": "The face of Aria in the Icon Library and as the icon of MCP Admin"
         }
       ]
-    },
-    {
-      "version": "0.3.156",
-      "released": "2026-12-16",
-      "notes": [
-        {
-          "title": "Marketplace listed in the Academy, Profession icons in packages"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "0.3.180: Official application updates, Initialize Instructions in three layers"
+      "title": "0.3.181: no heading on the top-level views"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-19T11:52:05Z",
+  "publishedAt": "2026-12-19T12:07:19Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "778486b80ad75be57d9e347a46a39fe5b277cb45ff96fc4745a05808bee7fed2",
-    "count": 167
+    "sha256": "976407b9fb4bdd4588eb7f50a26d068d5480b0e0795a57ace02c51863e8de34f",
+    "count": 168
   },
-  "releaseSequence": 167,
+  "releaseSequence": 168,
   "released": "2026-12-19",
   "schemaVersion": 1,
-  "version": "0.3.180"
+  "version": "0.3.181"
 }
