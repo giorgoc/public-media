@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.178",
+      "released": "2026-12-19",
+      "notes": [
+        {
+          "title": "Compact tool list, status dot and pill, Manage menu, counter inside the field, New / Enable All menu labels, narrow tree column, code tab first"
+        }
+      ]
+    },
+    {
       "version": "0.3.177",
       "released": "2026-12-18",
       "notes": [

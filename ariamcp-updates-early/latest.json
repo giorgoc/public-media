@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.177/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19668342,
-      "sha256": "82de19c31dffd9ba51f66b04df3d2dbf811f9c17ebc5350b48e2a0e35f6d259a",
+      "file": "releases/0.3.178/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19696044,
+      "sha256": "a45a594584d086a31405ff9638c972351fef058756dfd1401c918fbdccbdfb86",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.177/AriaMCP-Setup.exe",
-      "sizeBytes": 15914506,
-      "sha256": "4eecd090720e077c425c8476b73d22394771f5f86926454a6d09f2c78d244245"
+      "file": "releases/0.3.178/AriaMCP-Setup.exe",
+      "sizeBytes": 15920357,
+      "sha256": "2160e9cd721044641ecece2dbd50ee7f84711d1e4b23073f965dc1148f5e96c2"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.177/AriaMCP-Portable.zip",
-      "sizeBytes": 18991623,
-      "sha256": "cac7a66ba09c11f4418360f7ba054c6ffcee55f41c1222200f265c4a969c4ac5"
+      "file": "releases/0.3.178/AriaMCP-Portable.zip",
+      "sizeBytes": 18992032,
+      "sha256": "b426d060ac2a348d18f95d6237b0d9c151fda20aa56041753abeda3d39ac9afe"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.177",
+      "released": "2026-12-18",
+      "notes": [
+        {
+          "title": "Application panel redesign"
+        }
+      ]
+    },
     {
       "version": "0.3.176",
       "released": "2026-12-18",
@@ -199,31 +208,22 @@
           "title": "Tool relationships in Academy tree imports (one request for tree and links)"
         }
       ]
-    },
-    {
-      "version": "0.3.153",
-      "released": "2026-12-16",
-      "notes": [
-        {
-          "title": "Terminal as a shell session (command, status at its end, output below, System switch); Approve All and Reject All on Incoming Requests"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Application panel redesign"
+      "title": "Compact tool list, status dot and pill, Manage menu, counter inside the field, New / Enable All menu labels, narrow tree column, code tab first"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-18T23:49:20Z",
+  "publishedAt": "2026-12-19T09:42:33Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "2acf42c821e14b9b8d1788319895937fbdadca38526e50e3fec869707c6ee572",
-    "count": 164
+    "sha256": "72bedbdd9f0773c676ae0f84bbfeba802037bfdcbb94479f7b52998e892b5fdd",
+    "count": 165
   },
-  "releaseSequence": 164,
-  "released": "2026-12-18",
+  "releaseSequence": 165,
+  "released": "2026-12-19",
   "schemaVersion": 1,
-  "version": "0.3.177"
+  "version": "0.3.178"
 }
