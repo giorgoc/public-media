@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.184",
+      "released": "2026-12-19",
+      "notes": [
+        {
+          "title": "Marketplace and My Apps, stage 1"
+        }
+      ]
+    },
+    {
       "version": "0.3.183",
       "released": "2026-12-19",
       "notes": [

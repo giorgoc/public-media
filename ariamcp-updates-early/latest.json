@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.183/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19754940,
-      "sha256": "9b50ba1c84f4792fc63323038a1ee315b0b4e50fea965833a6ec3b9e1902762c",
+      "file": "releases/0.3.184/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19740067,
+      "sha256": "3d5aa6a5c81e19dc9fcdd733b3e7a7fd09a012502267f83ba92fa3205090d55a",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.183/AriaMCP-Setup.exe",
-      "sizeBytes": 15958435,
-      "sha256": "d2278ff311a26e8992b1ccb2326497758297e95c61f7b17b79db9c15695342e5"
+      "file": "releases/0.3.184/AriaMCP-Setup.exe",
+      "sizeBytes": 15954464,
+      "sha256": "f5601f210a3d5a76472a5892d77f1b6f2fb27f89e48b162ec67212006cdfe493"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.183/AriaMCP-Portable.zip",
-      "sizeBytes": 19056302,
-      "sha256": "1cbb6b7c4e20a87cfa718da51e340c40abd18d257877d2cbf87548ec9b636504"
+      "file": "releases/0.3.184/AriaMCP-Portable.zip",
+      "sizeBytes": 19056635,
+      "sha256": "df5e499c37f8fa4d1630530e1c32398ac3d5f994c46ed76ae3d6467d3c1cd51d"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.183",
+      "released": "2026-12-19",
+      "notes": [
+        {
+          "title": "Unified Environment: Connections and Data Sources at Server and App, Inheritance mode"
+        }
+      ]
+    },
     {
       "version": "0.3.182",
       "released": "2026-12-19",
@@ -199,31 +208,22 @@
           "title": "Private destinations, scoped references, test context"
         }
       ]
-    },
-    {
-      "version": "0.3.159",
-      "released": "2026-12-16",
-      "notes": [
-        {
-          "title": "Request a secure project variable"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Unified Environment: Connections and Data Sources at Server and App, Inheritance mode"
+      "title": "Marketplace and My Apps, stage 1"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-19T17:41:32Z",
+  "publishedAt": "2026-12-19T17:51:24Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "9c44b12c9d0dc41c10eb37ffbe1d8b1ef78e8d5f7d6ccff32a8041cb4e1fc7b7",
-    "count": 170
+    "sha256": "43a1aff1ad7a00d90757ff915157b973fb2082bb1a49b628aa5d3662dbf3dc2f",
+    "count": 171
   },
-  "releaseSequence": 170,
+  "releaseSequence": 171,
   "released": "2026-12-19",
   "schemaVersion": 1,
-  "version": "0.3.183"
+  "version": "0.3.184"
 }
