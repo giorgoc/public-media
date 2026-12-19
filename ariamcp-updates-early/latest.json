@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.185/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19739835,
-      "sha256": "671301b9c898febe1933ec7fc2f7ca42ed45ba10fbdc9a0c1852eef2c1f16559",
+      "file": "releases/0.3.186/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19746616,
+      "sha256": "3a122b90cc5ee356e4896b427d89944f07da451f3927f1513cfc79f383c6d1e7",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.185/AriaMCP-Setup.exe",
-      "sizeBytes": 15957879,
-      "sha256": "521f181d036b26822b5a8dda8e5bb161e78c136d1dc3b66a5ccdd85d4e4e88ca"
+      "file": "releases/0.3.186/AriaMCP-Setup.exe",
+      "sizeBytes": 15959474,
+      "sha256": "a4eb56876d21a13ce1e56fe4ef2b077c76e514bd7dbd831842404ac7d04fd022"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.185/AriaMCP-Portable.zip",
-      "sizeBytes": 19056725,
-      "sha256": "1d34ccc62545f14b6f29951589474fad5f6459d819a39def7a2583b751f588a0"
+      "file": "releases/0.3.186/AriaMCP-Portable.zip",
+      "sizeBytes": 19056772,
+      "sha256": "f98bac7aa631a7ef5d72d19bc94aa39f69377f7a1d287b42e1954252bec733d0"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.185",
+      "released": "2026-12-19",
+      "notes": [
+        {
+          "title": "Marketplace and My Apps replace Toolkit and Academy"
+        }
+      ]
+    },
     {
       "version": "0.3.184",
       "released": "2026-12-19",
@@ -199,31 +208,22 @@
           "title": "View As shows only what was selected (Profession, App, tool): scoped tree and details, no tabs, no agent summary"
         }
       ]
-    },
-    {
-      "version": "0.3.165",
-      "released": "2026-12-16",
-      "notes": [
-        {
-          "title": "Test presets, role tool counts, special instructions per project"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Marketplace and My Apps replace Toolkit and Academy"
+      "title": "Profession panel like an application, Checked ago"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-19T18:06:20Z",
+  "publishedAt": "2026-12-19T18:14:20Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "23b046a91eba185b06e35b5974438a5677ccde8f23ac0dab244a9e08c11e15ad",
-    "count": 172
+    "sha256": "53d90b3bfc312b2506bcde63178eca23cd9602774abf168b85861c5800e0e9cc",
+    "count": 173
   },
-  "releaseSequence": 172,
+  "releaseSequence": 173,
   "released": "2026-12-19",
   "schemaVersion": 1,
-  "version": "0.3.185"
+  "version": "0.3.186"
 }

@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.186",
+      "released": "2026-12-19",
+      "notes": [
+        {
+          "title": "Profession panel like an application, Checked ago"
+        }
+      ]
+    },
+    {
       "version": "0.3.185",
       "released": "2026-12-19",
       "notes": [
