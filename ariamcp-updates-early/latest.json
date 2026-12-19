@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.179/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19692936,
-      "sha256": "1493414fc24f0c382945176c0c219dd065b0ce0f2ee7592423959082c37739ea",
+      "file": "releases/0.3.180/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19673862,
+      "sha256": "c27deba4ecc5fb4d64da20ca26009177fead0d9aa24ef16d0e5e93564c320674",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.179/AriaMCP-Setup.exe",
-      "sizeBytes": 15920928,
-      "sha256": "121a7394f761be5d602d53fd0f553ba1233a5b22185361516ba51bd456b740e4"
+      "file": "releases/0.3.180/AriaMCP-Setup.exe",
+      "sizeBytes": 15929593,
+      "sha256": "ca9ba5c296a2ab4bf6d184dc53bab7ec79d2469c16c3013c6a099ad823829ad5"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.179/AriaMCP-Portable.zip",
-      "sizeBytes": 18998684,
-      "sha256": "a666e6a648eecfa5f33a4fbe70927d2ceae82287dde5acf7ccf688dbe38c4f71"
+      "file": "releases/0.3.180/AriaMCP-Portable.zip",
+      "sizeBytes": 19013594,
+      "sha256": "0c17e1b60e42f521fb7a8d45f36fd591d3617c304e487e4faf9ef8bb53d79ca5"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.179",
+      "released": "2026-12-19",
+      "notes": [
+        {
+          "title": "0.3.179: card headings, icon in the name row, Unified default, Enable All respects the test"
+        }
+      ]
+    },
     {
       "version": "0.3.178",
       "released": "2026-12-19",
@@ -199,31 +208,22 @@
           "title": "Marketplace listed in the Academy, Profession icons in packages"
         }
       ]
-    },
-    {
-      "version": "0.3.155",
-      "released": "2026-12-16",
-      "notes": [
-        {
-          "title": "Submit to Marketplace: sign and publish an Application or a Profession from the desktop"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "0.3.179: card headings, icon in the name row, Unified default, Enable All respects the test"
+      "title": "0.3.180: Official application updates, Initialize Instructions in three layers"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-19T10:59:07Z",
+  "publishedAt": "2026-12-19T11:52:05Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "6e71d1925b352111ef698e177a670850ebb4054b555efb0a2223b77386a6d7cc",
-    "count": 166
+    "sha256": "778486b80ad75be57d9e347a46a39fe5b277cb45ff96fc4745a05808bee7fed2",
+    "count": 167
   },
-  "releaseSequence": 166,
+  "releaseSequence": 167,
   "released": "2026-12-19",
   "schemaVersion": 1,
-  "version": "0.3.179"
+  "version": "0.3.180"
 }

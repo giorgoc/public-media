@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.180",
+      "released": "2026-12-19",
+      "notes": [
+        {
+          "title": "0.3.180: Official application updates, Initialize Instructions in three layers"
+        }
+      ]
+    },
+    {
       "version": "0.3.179",
       "released": "2026-12-19",
       "notes": [
