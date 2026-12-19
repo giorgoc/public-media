@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.181/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19692794,
-      "sha256": "f73aaf85408fac89eb26dc2f60d761cbd86522961d09102bd4783df9cb26d18d",
+      "file": "releases/0.3.182/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19737296,
+      "sha256": "aee19f811d170a4079eca687d51995b56a78d61b9e34aa62b251a1cbbe8bcada",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.181/AriaMCP-Setup.exe",
-      "sizeBytes": 15929145,
-      "sha256": "782bc4b48923f8ba8a9c05e05d72c8668c9553872800d346b1a4dc79ff51d16a"
+      "file": "releases/0.3.182/AriaMCP-Setup.exe",
+      "sizeBytes": 15942442,
+      "sha256": "caa84dcb09d071a7aeb3fe2bf58fe4581d75dd734e9019e31dd376b397fbd685"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.181/AriaMCP-Portable.zip",
-      "sizeBytes": 19013808,
-      "sha256": "cdd4de9d8c33dcfc401b82f95eea056d092fa9245f2db56430973be82d800f3a"
+      "file": "releases/0.3.182/AriaMCP-Portable.zip",
+      "sizeBytes": 19032677,
+      "sha256": "ee2b32af832c7d998b446370c9eb8e295b5fed39d3fcf6b43867d6d5a994cdaa"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.181",
+      "released": "2026-12-19",
+      "notes": [
+        {
+          "title": "0.3.181: no heading on the top-level views"
+        }
+      ]
+    },
     {
       "version": "0.3.180",
       "released": "2026-12-19",
@@ -199,31 +208,22 @@
           "title": "The face of Aria as a one-colour icon"
         }
       ]
-    },
-    {
-      "version": "0.3.157",
-      "released": "2026-12-16",
-      "notes": [
-        {
-          "title": "The face of Aria in the Icon Library and as the icon of MCP Admin"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "0.3.181: no heading on the top-level views"
+      "title": "Test All, Supports dry run, Complete Output Examples, application settings in packages"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-19T12:07:19Z",
+  "publishedAt": "2026-12-19T17:16:15Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "976407b9fb4bdd4588eb7f50a26d068d5480b0e0795a57ace02c51863e8de34f",
-    "count": 168
+    "sha256": "326d5d434102c6efa4ec776d5590174b8eb1ee8beafdeaf37afe9bf05ecdd297",
+    "count": 169
   },
-  "releaseSequence": 168,
+  "releaseSequence": 169,
   "released": "2026-12-19",
   "schemaVersion": 1,
-  "version": "0.3.181"
+  "version": "0.3.182"
 }

@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.182",
+      "released": "2026-12-19",
+      "notes": [
+        {
+          "title": "Test All, Supports dry run, Complete Output Examples, application settings in packages"
+        }
+      ]
+    },
+    {
       "version": "0.3.181",
       "released": "2026-12-19",
       "notes": [
