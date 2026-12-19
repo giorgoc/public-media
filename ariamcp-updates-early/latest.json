@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.184/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19740067,
-      "sha256": "3d5aa6a5c81e19dc9fcdd733b3e7a7fd09a012502267f83ba92fa3205090d55a",
+      "file": "releases/0.3.185/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19739835,
+      "sha256": "671301b9c898febe1933ec7fc2f7ca42ed45ba10fbdc9a0c1852eef2c1f16559",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.184/AriaMCP-Setup.exe",
-      "sizeBytes": 15954464,
-      "sha256": "f5601f210a3d5a76472a5892d77f1b6f2fb27f89e48b162ec67212006cdfe493"
+      "file": "releases/0.3.185/AriaMCP-Setup.exe",
+      "sizeBytes": 15957879,
+      "sha256": "521f181d036b26822b5a8dda8e5bb161e78c136d1dc3b66a5ccdd85d4e4e88ca"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.184/AriaMCP-Portable.zip",
-      "sizeBytes": 19056635,
-      "sha256": "df5e499c37f8fa4d1630530e1c32398ac3d5f994c46ed76ae3d6467d3c1cd51d"
+      "file": "releases/0.3.185/AriaMCP-Portable.zip",
+      "sizeBytes": 19056725,
+      "sha256": "1d34ccc62545f14b6f29951589474fad5f6459d819a39def7a2583b751f588a0"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.184",
+      "released": "2026-12-19",
+      "notes": [
+        {
+          "title": "Marketplace and My Apps, stage 1"
+        }
+      ]
+    },
     {
       "version": "0.3.183",
       "released": "2026-12-19",
@@ -199,31 +208,22 @@
           "title": "Test presets, role tool counts, special instructions per project"
         }
       ]
-    },
-    {
-      "version": "0.3.162",
-      "released": "2026-12-16",
-      "notes": [
-        {
-          "title": "Private destinations, scoped references, test context"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Marketplace and My Apps, stage 1"
+      "title": "Marketplace and My Apps replace Toolkit and Academy"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-19T17:51:24Z",
+  "publishedAt": "2026-12-19T18:06:20Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "43a1aff1ad7a00d90757ff915157b973fb2082bb1a49b628aa5d3662dbf3dc2f",
-    "count": 171
+    "sha256": "23b046a91eba185b06e35b5974438a5677ccde8f23ac0dab244a9e08c11e15ad",
+    "count": 172
   },
-  "releaseSequence": 171,
+  "releaseSequence": 172,
   "released": "2026-12-19",
   "schemaVersion": 1,
-  "version": "0.3.184"
+  "version": "0.3.185"
 }
