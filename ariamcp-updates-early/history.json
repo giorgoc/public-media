@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.183",
+      "released": "2026-12-19",
+      "notes": [
+        {
+          "title": "Unified Environment: Connections and Data Sources at Server and App, Inheritance mode"
+        }
+      ]
+    },
+    {
       "version": "0.3.182",
       "released": "2026-12-19",
       "notes": [

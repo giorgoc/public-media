@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.182/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19737296,
-      "sha256": "aee19f811d170a4079eca687d51995b56a78d61b9e34aa62b251a1cbbe8bcada",
+      "file": "releases/0.3.183/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19754940,
+      "sha256": "9b50ba1c84f4792fc63323038a1ee315b0b4e50fea965833a6ec3b9e1902762c",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.182/AriaMCP-Setup.exe",
-      "sizeBytes": 15942442,
-      "sha256": "caa84dcb09d071a7aeb3fe2bf58fe4581d75dd734e9019e31dd376b397fbd685"
+      "file": "releases/0.3.183/AriaMCP-Setup.exe",
+      "sizeBytes": 15958435,
+      "sha256": "d2278ff311a26e8992b1ccb2326497758297e95c61f7b17b79db9c15695342e5"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.182/AriaMCP-Portable.zip",
-      "sizeBytes": 19032677,
-      "sha256": "ee2b32af832c7d998b446370c9eb8e295b5fed39d3fcf6b43867d6d5a994cdaa"
+      "file": "releases/0.3.183/AriaMCP-Portable.zip",
+      "sizeBytes": 19056302,
+      "sha256": "1cbb6b7c4e20a87cfa718da51e340c40abd18d257877d2cbf87548ec9b636504"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.182",
+      "released": "2026-12-19",
+      "notes": [
+        {
+          "title": "Test All, Supports dry run, Complete Output Examples, application settings in packages"
+        }
+      ]
+    },
     {
       "version": "0.3.181",
       "released": "2026-12-19",
@@ -199,31 +208,22 @@
           "title": "Request a secure project variable"
         }
       ]
-    },
-    {
-      "version": "0.3.158",
-      "released": "2026-12-16",
-      "notes": [
-        {
-          "title": "The face of Aria as a one-colour icon"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Test All, Supports dry run, Complete Output Examples, application settings in packages"
+      "title": "Unified Environment: Connections and Data Sources at Server and App, Inheritance mode"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-19T17:16:15Z",
+  "publishedAt": "2026-12-19T17:41:32Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "326d5d434102c6efa4ec776d5590174b8eb1ee8beafdeaf37afe9bf05ecdd297",
-    "count": 169
+    "sha256": "9c44b12c9d0dc41c10eb37ffbe1d8b1ef78e8d5f7d6ccff32a8041cb4e1fc7b7",
+    "count": 170
   },
-  "releaseSequence": 169,
+  "releaseSequence": 170,
   "released": "2026-12-19",
   "schemaVersion": 1,
-  "version": "0.3.182"
+  "version": "0.3.183"
 }
