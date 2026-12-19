@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.178/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19696044,
-      "sha256": "a45a594584d086a31405ff9638c972351fef058756dfd1401c918fbdccbdfb86",
+      "file": "releases/0.3.179/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19692936,
+      "sha256": "1493414fc24f0c382945176c0c219dd065b0ce0f2ee7592423959082c37739ea",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.178/AriaMCP-Setup.exe",
-      "sizeBytes": 15920357,
-      "sha256": "2160e9cd721044641ecece2dbd50ee7f84711d1e4b23073f965dc1148f5e96c2"
+      "file": "releases/0.3.179/AriaMCP-Setup.exe",
+      "sizeBytes": 15920928,
+      "sha256": "121a7394f761be5d602d53fd0f553ba1233a5b22185361516ba51bd456b740e4"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.178/AriaMCP-Portable.zip",
-      "sizeBytes": 18992032,
-      "sha256": "b426d060ac2a348d18f95d6237b0d9c151fda20aa56041753abeda3d39ac9afe"
+      "file": "releases/0.3.179/AriaMCP-Portable.zip",
+      "sizeBytes": 18998684,
+      "sha256": "a666e6a648eecfa5f33a4fbe70927d2ceae82287dde5acf7ccf688dbe38c4f71"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.178",
+      "released": "2026-12-19",
+      "notes": [
+        {
+          "title": "Compact tool list, status dot and pill, Manage menu, counter inside the field, New / Enable All menu labels, narrow tree column, code tab first"
+        }
+      ]
+    },
     {
       "version": "0.3.177",
       "released": "2026-12-18",
@@ -199,31 +208,22 @@
           "title": "Submit to Marketplace: sign and publish an Application or a Profession from the desktop"
         }
       ]
-    },
-    {
-      "version": "0.3.154",
-      "released": "2026-12-16",
-      "notes": [
-        {
-          "title": "Tool relationships in Academy tree imports (one request for tree and links)"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Compact tool list, status dot and pill, Manage menu, counter inside the field, New / Enable All menu labels, narrow tree column, code tab first"
+      "title": "0.3.179: card headings, icon in the name row, Unified default, Enable All respects the test"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-19T09:42:33Z",
+  "publishedAt": "2026-12-19T10:59:07Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "72bedbdd9f0773c676ae0f84bbfeba802037bfdcbb94479f7b52998e892b5fdd",
-    "count": 165
+    "sha256": "6e71d1925b352111ef698e177a670850ebb4054b555efb0a2223b77386a6d7cc",
+    "count": 166
   },
-  "releaseSequence": 165,
+  "releaseSequence": 166,
   "released": "2026-12-19",
   "schemaVersion": 1,
-  "version": "0.3.178"
+  "version": "0.3.179"
 }
