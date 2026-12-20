@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.188/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19767270,
-      "sha256": "7ed1f0b1cfe47383e3ff48bb2550fcd8a8f5311f2c4e1a80be1f6b6081651c9d",
+      "file": "releases/0.3.189/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19789910,
+      "sha256": "715de3f2145d74a8eac39e11cc8f01030c0402a8cb5ef7aa75f8476c0afa53dd",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.188/AriaMCP-Setup.exe",
-      "sizeBytes": 15958709,
-      "sha256": "c60f1415e2e33e0d653d47f556788039572e34b5179ec0d22f9b472ec3ae7eb3"
+      "file": "releases/0.3.189/AriaMCP-Setup.exe",
+      "sizeBytes": 15972976,
+      "sha256": "32aa114a73bfda2cb25c90eb4b81226b0328aa5f92f97446b1e9f608e47e3610"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.188/AriaMCP-Portable.zip",
-      "sizeBytes": 19057484,
-      "sha256": "a0a138f63978ac627200bf58bde1954721886ee38ee8f1d60421a00bdc27ac26"
+      "file": "releases/0.3.189/AriaMCP-Portable.zip",
+      "sizeBytes": 19057769,
+      "sha256": "4358c77a9c840baca5a4ff6cfe860c8e8e474afaddbdca4b2801d4ce501ae594"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.188",
+      "released": "2026-12-20",
+      "notes": [
+        {
+          "title": "One Marketplace section, page margins 24 px, 24 px gap beside the tree card"
+        }
+      ]
+    },
     {
       "version": "0.3.187",
       "released": "2026-12-20",
@@ -199,31 +208,22 @@
           "title": "Cloud mark says Changed when a submitted item was changed after the Submit"
         }
       ]
-    },
-    {
-      "version": "0.3.168",
-      "released": "2026-12-17",
-      "notes": [
-        {
-          "title": "Cloud mark with the version on the cards of submitted Professions and Applications"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "One Marketplace section, page margins 24 px, 24 px gap beside the tree card"
+      "title": "Marketplace: one Search drawer, Toolkit and Profession badges, Create App menu with icons"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-20T10:36:00Z",
+  "publishedAt": "2026-12-20T17:01:14Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "5996a253f0743e815606ea3641edd888224a63d2aae6bd7a96d57d0bb60f91e8",
-    "count": 175
+    "sha256": "1e8e3c84033b662086b4249e5e7a3aa6961c2b4798fae23b925a9c2602d448a5",
+    "count": 176
   },
-  "releaseSequence": 175,
+  "releaseSequence": 176,
   "released": "2026-12-20",
   "schemaVersion": 1,
-  "version": "0.3.188"
+  "version": "0.3.189"
 }
