@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.187/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19769170,
-      "sha256": "a8309d6b7ebaae200c98497d032084ee481b3528b387dab980d26f480fb0dd8b",
+      "file": "releases/0.3.188/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19767270,
+      "sha256": "7ed1f0b1cfe47383e3ff48bb2550fcd8a8f5311f2c4e1a80be1f6b6081651c9d",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.187/AriaMCP-Setup.exe",
-      "sizeBytes": 15958975,
-      "sha256": "1c9f1e8e1a0b2bd18c110ca7f8c74be75b04146e9460b867f3cf9c788b24770a"
+      "file": "releases/0.3.188/AriaMCP-Setup.exe",
+      "sizeBytes": 15958709,
+      "sha256": "c60f1415e2e33e0d653d47f556788039572e34b5179ec0d22f9b472ec3ae7eb3"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.187/AriaMCP-Portable.zip",
-      "sizeBytes": 19057095,
-      "sha256": "20d69790d2f7dcd3774cbbdbbbe846f057dcf0276f54d3b0aadc6ca0d23a4fef"
+      "file": "releases/0.3.188/AriaMCP-Portable.zip",
+      "sizeBytes": 19057484,
+      "sha256": "a0a138f63978ac627200bf58bde1954721886ee38ee8f1d60421a00bdc27ac26"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.187",
+      "released": "2026-12-20",
+      "notes": [
+        {
+          "title": "My Apps: one card with the roots Toolkit and Academy and one table; Marketplace cards without Available"
+        }
+      ]
+    },
     {
       "version": "0.3.186",
       "released": "2026-12-19",
@@ -199,31 +208,22 @@
           "title": "Cloud mark with the version on the cards of submitted Professions and Applications"
         }
       ]
-    },
-    {
-      "version": "0.3.167",
-      "released": "2026-12-17",
-      "notes": [
-        {
-          "title": "Submit to Marketplace: shallow sparse clone (seconds instead of a 6.5 GB download)"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "My Apps: one card with the roots Toolkit and Academy and one table; Marketplace cards without Available"
+      "title": "One Marketplace section, page margins 24 px, 24 px gap beside the tree card"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-20T05:22:04Z",
+  "publishedAt": "2026-12-20T10:36:00Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "40db71d21b6582d3a1c3e1e1b53508fa7d06b234b1b510e809e0c203fc39a3a2",
-    "count": 174
+    "sha256": "5996a253f0743e815606ea3641edd888224a63d2aae6bd7a96d57d0bb60f91e8",
+    "count": 175
   },
-  "releaseSequence": 174,
+  "releaseSequence": 175,
   "released": "2026-12-20",
   "schemaVersion": 1,
-  "version": "0.3.187"
+  "version": "0.3.188"
 }

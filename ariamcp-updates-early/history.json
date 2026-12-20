@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.188",
+      "released": "2026-12-20",
+      "notes": [
+        {
+          "title": "One Marketplace section, page margins 24 px, 24 px gap beside the tree card"
+        }
+      ]
+    },
+    {
       "version": "0.3.187",
       "released": "2026-12-20",
       "notes": [
