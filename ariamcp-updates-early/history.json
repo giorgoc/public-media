@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.187",
+      "released": "2026-12-20",
+      "notes": [
+        {
+          "title": "My Apps: one card with the roots Toolkit and Academy and one table; Marketplace cards without Available"
+        }
+      ]
+    },
+    {
       "version": "0.3.186",
       "released": "2026-12-19",
       "notes": [
