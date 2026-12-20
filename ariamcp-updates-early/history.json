@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.190",
+      "released": "2026-12-20",
+      "notes": [
+        {
+          "title": "Marketplace: Type and Status filters in the Search drawer, Clear filters"
+        }
+      ]
+    },
+    {
       "version": "0.3.189",
       "released": "2026-12-20",
       "notes": [
