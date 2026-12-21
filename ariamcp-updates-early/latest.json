@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.192/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19760692,
-      "sha256": "a848b53557b4f8dc75bd755c3636f72565f8d29a5a3cd30faddf331a6197bfaf",
+      "file": "releases/0.3.196/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19814947,
+      "sha256": "9f1e88f1e81615f29e2213cc6eb35ebcd30953f65c91e47b0f54e98796010d75",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.192/AriaMCP-Setup.exe",
-      "sizeBytes": 15976549,
-      "sha256": "c441ccc2339d10487c31b8b0d843fa81328dbc53d704400aadd2caad2ebf27a3"
+      "file": "releases/0.3.196/AriaMCP-Setup.exe",
+      "sizeBytes": 15984740,
+      "sha256": "8a9b424af94ca1538e0193660ed8932fd8e340c5c29fb904a3bf2a555f8a44dc"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.192/AriaMCP-Portable.zip",
-      "sizeBytes": 19075999,
-      "sha256": "6b5e11a38ae1883c6af5c979d385f2a045d148f19f249d49e855f8074670cfd4"
+      "file": "releases/0.3.196/AriaMCP-Portable.zip",
+      "sizeBytes": 19092363,
+      "sha256": "321e7b7f8f37d001d5c827a236f7ea55e47a2e992ae536d3f2818ee0012992ef"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.192",
+      "released": "2026-12-21",
+      "notes": [
+        {
+          "title": "Environment dependencies: tools declare the variables they read, packages carry the declarations, the Marketplace shows requirements and Install reviews them"
+        }
+      ]
+    },
     {
       "version": "0.3.191",
       "released": "2026-12-21",
@@ -199,31 +208,22 @@
           "title": "Environment is now one editor in Project, App and Agent: Edit App has an Environment tab (parameters as ), an agent has one Environment tab, and the HTTP Domains list moved into the project Parameters. Dialogs are titled Edit App, Edit Discovery Tool and Edit Tool."
         }
       ]
-    },
-    {
-      "version": "0.3.172",
-      "released": "2026-12-17",
-      "notes": [
-        {
-          "title": "New Settings \u003e Environment page: parameters of the server, read by tools as .NAME (scripts, HTTP headers). First part of the unified Environment."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Environment dependencies: tools declare the variables they read, packages carry the declarations, the Marketplace shows requirements and Install reviews them"
+      "title": "Environment dependencies: empty declared variables, clear diagnostics, Needs configuration, update preview, MCP Admin requirements"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-21T13:39:56Z",
+  "publishedAt": "2026-12-21T14:14:51Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "d0f60c521837085caf409ad96cc1f7ac0d1f3dedda5e5ca58217cc342835b4da",
-    "count": 179
+    "sha256": "0d97ef73c075474791aedd5c95883f6e25d5507fae3fa1f27bed027855a3425e",
+    "count": 180
   },
-  "releaseSequence": 179,
+  "releaseSequence": 180,
   "released": "2026-12-21",
   "schemaVersion": 1,
-  "version": "0.3.192"
+  "version": "0.3.196"
 }
