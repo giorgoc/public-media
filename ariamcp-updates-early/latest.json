@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.199/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19813329,
-      "sha256": "e37b17ee178312b52e91d740f159f41959c50fbd5767aa2036ef021cd1aaacd0",
+      "file": "releases/0.3.200/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19781313,
+      "sha256": "27adbf52d6923001ced8f0baa7f7764dd926095993dd75a5cb2a3ffa566114a6",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.199/AriaMCP-Setup.exe",
-      "sizeBytes": 15982262,
-      "sha256": "a92c0ca9e7a34f73a2c5b23325de5f839e14b02d3689a9f4e525c80891b67e56"
+      "file": "releases/0.3.200/AriaMCP-Setup.exe",
+      "sizeBytes": 15991842,
+      "sha256": "de4f0a6ab494071143322b8a8bc6e45f3b33eba1982dcbccbf1865f11b0c4e47"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.199/AriaMCP-Portable.zip",
-      "sizeBytes": 19092300,
-      "sha256": "808470d56a4d033a220f0085817803082993345cd6f07e38344ab9ac07c333cd"
+      "file": "releases/0.3.200/AriaMCP-Portable.zip",
+      "sizeBytes": 19094065,
+      "sha256": "155fba2998b136f527f808e5fcb78cb605316dfcc300c47ede6086437a8bed8e"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.199",
+      "released": "2026-12-21",
+      "notes": [
+        {
+          "title": "Version badge in the style of the tab count"
+        }
+      ]
+    },
     {
       "version": "0.3.198",
       "released": "2026-12-21",
@@ -199,31 +208,22 @@
           "title": "Application panel redesign"
         }
       ]
-    },
-    {
-      "version": "0.3.176",
-      "released": "2026-12-18",
-      "notes": [
-        {
-          "title": "Attachments through tools_execute and Discovery execute (top-level file)"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Version badge in the style of the tab count"
+      "title": "Monitoring is now Audit Trail, with a Customize drawer for filters and columns"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-21T16:33:27Z",
+  "publishedAt": "2026-12-21T20:14:39Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "586ce0cf8189616728eafcdce5ba9b1502f8bc31610cd0f4957ac5819415abf8",
-    "count": 183
+    "sha256": "e6e057e207b2f150db95f3fa4bb7385fd3e005546d590a3ead4fdd218a1cbde7",
+    "count": 184
   },
-  "releaseSequence": 183,
+  "releaseSequence": 184,
   "released": "2026-12-21",
   "schemaVersion": 1,
-  "version": "0.3.199"
+  "version": "0.3.200"
 }

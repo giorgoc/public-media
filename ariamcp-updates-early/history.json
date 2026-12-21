@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.200",
+      "released": "2026-12-21",
+      "notes": [
+        {
+          "title": "Monitoring is now Audit Trail, with a Customize drawer for filters and columns"
+        }
+      ]
+    },
+    {
       "version": "0.3.199",
       "released": "2026-12-21",
       "notes": [
