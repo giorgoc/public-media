@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.198",
+      "released": "2026-12-21",
+      "notes": [
+        {
+          "title": "Marketplace cards: light version badge instead of the type badge"
+        }
+      ]
+    },
+    {
       "version": "0.3.197",
       "released": "2026-12-21",
       "notes": [
