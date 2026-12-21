@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.190/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19738127,
-      "sha256": "036aff5f6300db5117714434cbc9787f74c99c6fad620d2c6131d9a327751555",
+      "file": "releases/0.3.191/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19761335,
+      "sha256": "ddfdfb88d0a4a84e43e34ed01259b8ad26a742f915afa510dd4306ba28fe1f74",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.190/AriaMCP-Setup.exe",
-      "sizeBytes": 15962127,
-      "sha256": "5579110f576b7153e380a8fa965d13e429dcd6e3bba2e865954b6238440de774"
+      "file": "releases/0.3.191/AriaMCP-Setup.exe",
+      "sizeBytes": 15957778,
+      "sha256": "b47c31da450b291fd141197bda835c4bb4ac66307823595828ff15d8ac9813d8"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.190/AriaMCP-Portable.zip",
-      "sizeBytes": 19058484,
-      "sha256": "d03adede534cac7a1519ad0e14ed74e9da7387826bc5b6f2867d7fed09a87175"
+      "file": "releases/0.3.191/AriaMCP-Portable.zip",
+      "sizeBytes": 19058681,
+      "sha256": "2ca676359a67123d73d3a578c0aa98c7924803f511e3137bdc2a0ea0f69cf7f2"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.190",
+      "released": "2026-12-20",
+      "notes": [
+        {
+          "title": "Marketplace: Type and Status filters in the Search drawer, Clear filters"
+        }
+      ]
+    },
     {
       "version": "0.3.189",
       "released": "2026-12-20",
@@ -199,31 +208,22 @@
           "title": "In Edit Tool the Version card (compare, use package version, reset) is now its own last tab."
         }
       ]
-    },
-    {
-      "version": "0.3.170",
-      "released": "2026-12-17",
-      "notes": [
-        {
-          "title": "Show Tree View now governs the Academy as well as the Toolkit: while it is off the Academy has only the cards."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Marketplace: Type and Status filters in the Search drawer, Clear filters"
+      "title": "Marketplace: one blended grid, type badge and version in the card foot"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-20T21:11:57Z",
+  "publishedAt": "2026-12-21T06:29:56Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "42af6e666add34e3414635d5b60994713a75cc09e3d71aec11d8f443da71190e",
-    "count": 177
+    "sha256": "9de93bed488b74f198e23ba3a0f59aa57dcc33970d0a9325ece0917621f8594a",
+    "count": 178
   },
-  "releaseSequence": 177,
-  "released": "2026-12-20",
+  "releaseSequence": 178,
+  "released": "2026-12-21",
   "schemaVersion": 1,
-  "version": "0.3.190"
+  "version": "0.3.191"
 }
