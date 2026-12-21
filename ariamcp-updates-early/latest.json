@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.198/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19812938,
-      "sha256": "409f73ce176516043ae2d9ecd0fc432536271574ba5f98e5332533c7dbec86a7",
+      "file": "releases/0.3.199/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19813329,
+      "sha256": "e37b17ee178312b52e91d740f159f41959c50fbd5767aa2036ef021cd1aaacd0",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.198/AriaMCP-Setup.exe",
-      "sizeBytes": 15987374,
-      "sha256": "10c34a25995404d2f695217d18f18751c03dd147201edb5501743e7427f949f8"
+      "file": "releases/0.3.199/AriaMCP-Setup.exe",
+      "sizeBytes": 15982262,
+      "sha256": "a92c0ca9e7a34f73a2c5b23325de5f839e14b02d3689a9f4e525c80891b67e56"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.198/AriaMCP-Portable.zip",
-      "sizeBytes": 19092298,
-      "sha256": "9ffebddb5fbb854808687371e60c65926fe0436f6fcaf8b6c7f6449bfab21dc3"
+      "file": "releases/0.3.199/AriaMCP-Portable.zip",
+      "sizeBytes": 19092300,
+      "sha256": "808470d56a4d033a220f0085817803082993345cd6f07e38344ab9ac07c333cd"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.198",
+      "released": "2026-12-21",
+      "notes": [
+        {
+          "title": "Marketplace cards: light version badge instead of the type badge"
+        }
+      ]
+    },
     {
       "version": "0.3.197",
       "released": "2026-12-21",
@@ -199,31 +208,22 @@
           "title": "Attachments through tools_execute and Discovery execute (top-level file)"
         }
       ]
-    },
-    {
-      "version": "0.3.175",
-      "released": "2026-12-17",
-      "notes": [
-        {
-          "title": "A Discovery Tool menu has Tools \u003e Enable Children and Disable Children: every tool under it, nested folders included, switched in one action after a confirmation."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Marketplace cards: light version badge instead of the type badge"
+      "title": "Version badge in the style of the tab count"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-21T15:54:16Z",
+  "publishedAt": "2026-12-21T16:33:27Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "84c8d8864e5db052bbdee3b524e298be83bcac7d68068bdf3c02e34db641390e",
-    "count": 182
+    "sha256": "586ce0cf8189616728eafcdce5ba9b1502f8bc31610cd0f4957ac5819415abf8",
+    "count": 183
   },
-  "releaseSequence": 182,
+  "releaseSequence": 183,
   "released": "2026-12-21",
   "schemaVersion": 1,
-  "version": "0.3.198"
+  "version": "0.3.199"
 }
