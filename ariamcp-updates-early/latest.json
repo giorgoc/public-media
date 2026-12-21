@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.191/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19761335,
-      "sha256": "ddfdfb88d0a4a84e43e34ed01259b8ad26a742f915afa510dd4306ba28fe1f74",
+      "file": "releases/0.3.192/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19760692,
+      "sha256": "a848b53557b4f8dc75bd755c3636f72565f8d29a5a3cd30faddf331a6197bfaf",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.191/AriaMCP-Setup.exe",
-      "sizeBytes": 15957778,
-      "sha256": "b47c31da450b291fd141197bda835c4bb4ac66307823595828ff15d8ac9813d8"
+      "file": "releases/0.3.192/AriaMCP-Setup.exe",
+      "sizeBytes": 15976549,
+      "sha256": "c441ccc2339d10487c31b8b0d843fa81328dbc53d704400aadd2caad2ebf27a3"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.191/AriaMCP-Portable.zip",
-      "sizeBytes": 19058681,
-      "sha256": "2ca676359a67123d73d3a578c0aa98c7924803f511e3137bdc2a0ea0f69cf7f2"
+      "file": "releases/0.3.192/AriaMCP-Portable.zip",
+      "sizeBytes": 19075999,
+      "sha256": "6b5e11a38ae1883c6af5c979d385f2a045d148f19f249d49e855f8074670cfd4"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.191",
+      "released": "2026-12-21",
+      "notes": [
+        {
+          "title": "Marketplace: one blended grid, type badge and version in the card foot"
+        }
+      ]
+    },
     {
       "version": "0.3.190",
       "released": "2026-12-20",
@@ -199,31 +208,22 @@
           "title": "New Settings \u003e Environment page: parameters of the server, read by tools as .NAME (scripts, HTTP headers). First part of the unified Environment."
         }
       ]
-    },
-    {
-      "version": "0.3.171",
-      "released": "2026-12-17",
-      "notes": [
-        {
-          "title": "In Edit Tool the Version card (compare, use package version, reset) is now its own last tab."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Marketplace: one blended grid, type badge and version in the card foot"
+      "title": "Environment dependencies: tools declare the variables they read, packages carry the declarations, the Marketplace shows requirements and Install reviews them"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-21T06:29:56Z",
+  "publishedAt": "2026-12-21T13:39:56Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "9de93bed488b74f198e23ba3a0f59aa57dcc33970d0a9325ece0917621f8594a",
-    "count": 178
+    "sha256": "d0f60c521837085caf409ad96cc1f7ac0d1f3dedda5e5ca58217cc342835b4da",
+    "count": 179
   },
-  "releaseSequence": 178,
+  "releaseSequence": 179,
   "released": "2026-12-21",
   "schemaVersion": 1,
-  "version": "0.3.191"
+  "version": "0.3.192"
 }
