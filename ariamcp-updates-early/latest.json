@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.201/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19805371,
-      "sha256": "c44df7656bca02c5ac1c1f139200cd28f80d55f9d50921cd2528babb8ebefb01",
+      "file": "releases/0.3.202/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19745795,
+      "sha256": "211da494e5382e03ee24ba1f2a2921f5a46d007198b009a10aad491b8123db42",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.201/AriaMCP-Setup.exe",
-      "sizeBytes": 15988259,
-      "sha256": "68afd6229d3ca9b8684b6a02158d9388bdb324273cece1f02c0c513246a45ad1"
+      "file": "releases/0.3.202/AriaMCP-Setup.exe",
+      "sizeBytes": 15991224,
+      "sha256": "386e8c8b1fda06d428db4b8f8f1e4b74fcc152987dc90db5516bb6ddc275fb33"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.201/AriaMCP-Portable.zip",
-      "sizeBytes": 19094172,
-      "sha256": "9f021a10b25df7acbdb8f13ce03cbd6b4a3a0be7743fd482c1e3c0161ce87d13"
+      "file": "releases/0.3.202/AriaMCP-Portable.zip",
+      "sizeBytes": 19103719,
+      "sha256": "d0e34b96faa8edf1a9d5c59b04e7c9f82409e506041306ff02f231a2ec3aaefe"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.201",
+      "released": "2026-12-22",
+      "notes": [
+        {
+          "title": "Marketplace is a cube icon left of the bell."
+        }
+      ]
+    },
     {
       "version": "0.3.200",
       "released": "2026-12-21",
@@ -199,31 +208,22 @@
           "title": "0.3.179: card headings, icon in the name row, Unified default, Enable All respects the test"
         }
       ]
-    },
-    {
-      "version": "0.3.178",
-      "released": "2026-12-19",
-      "notes": [
-        {
-          "title": "Compact tool list, status dot and pill, Manage menu, counter inside the field, New / Enable All menu labels, narrow tree column, code tab first"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Marketplace is a cube icon left of the bell."
+      "title": "Enable and Disable for this one or the whole branch; no Move To; tool names in the Audit Trail; spacing above captions."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-22T10:47:02Z",
+  "publishedAt": "2026-12-22T13:49:43Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "ad348a22c6a17b6bf0ffe654038bc3d27509679f8a6e9bdfd83525634fad3f4d",
-    "count": 185
+    "sha256": "12b09b677a6dcbddf94dfee70018c6c28bc92715e88fcc6bd3aec5962fae2311",
+    "count": 186
   },
-  "releaseSequence": 185,
+  "releaseSequence": 186,
   "released": "2026-12-22",
   "schemaVersion": 1,
-  "version": "0.3.201"
+  "version": "0.3.202"
 }

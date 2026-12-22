@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.202",
+      "released": "2026-12-22",
+      "notes": [
+        {
+          "title": "Enable and Disable for this one or the whole branch; no Move To; tool names in the Audit Trail; spacing above captions."
+        }
+      ]
+    },
+    {
       "version": "0.3.201",
       "released": "2026-12-22",
       "notes": [
