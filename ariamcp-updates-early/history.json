@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.204",
+      "released": "2026-12-22",
+      "notes": [
+        {
+          "title": "The buttons at the top of every page have the same size and the same place."
+        }
+      ]
+    },
+    {
       "version": "0.3.203",
       "released": "2026-12-22",
       "notes": [

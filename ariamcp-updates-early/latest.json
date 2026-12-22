@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.203/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19763321,
-      "sha256": "524284d7e79276df7ea7be84b91e5131881f1d627338f45845bee262115c271c",
+      "file": "releases/0.3.204/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19779174,
+      "sha256": "8337e1cab4b2193c1423e116db559198bda754100b9faa3705dfcbf3bf11ed23",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.203/AriaMCP-Setup.exe",
-      "sizeBytes": 15995507,
-      "sha256": "66718b81e8f5023943fd0112c9cc4f79d3d7adee4ee05952edb139f1f04cbfa3"
+      "file": "releases/0.3.204/AriaMCP-Setup.exe",
+      "sizeBytes": 15990229,
+      "sha256": "dd156aef427b8c7b1cad9030f548669e241d3a5e11d3f9c7bc2dbba1668c71a6"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.203/AriaMCP-Portable.zip",
-      "sizeBytes": 19105431,
-      "sha256": "d3825d252be9d3235c208f1199672e462573e9f704c6832c63a4040924f332c6"
+      "file": "releases/0.3.204/AriaMCP-Portable.zip",
+      "sizeBytes": 19105465,
+      "sha256": "787bf9778149b804693fe3fe4ad0c74a50c400f5768cbaaab12166f3676c4d0d"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.203",
+      "released": "2026-12-22",
+      "notes": [
+        {
+          "title": "Requests has the layout of the Audit Trail: filters and columns under Customize, a row opens the request, Approve All and Reject All above the table."
+        }
+      ]
+    },
     {
       "version": "0.3.202",
       "released": "2026-12-22",
@@ -199,31 +208,22 @@
           "title": "0.3.181: no heading on the top-level views"
         }
       ]
-    },
-    {
-      "version": "0.3.180",
-      "released": "2026-12-19",
-      "notes": [
-        {
-          "title": "0.3.180: Official application updates, Initialize Instructions in three layers"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Requests has the layout of the Audit Trail: filters and columns under Customize, a row opens the request, Approve All and Reject All above the table."
+      "title": "The buttons at the top of every page have the same size and the same place."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-22T16:42:25Z",
+  "publishedAt": "2026-12-22T18:56:54Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "051db080cafa5dc801b3ac1434561f709c5dcf6b758b6e112f71670cda596bc6",
-    "count": 187
+    "sha256": "89f59cd95004f4a46a8f0927571abb02a7c4f9a3254d7817d123c32128ecb675",
+    "count": 188
   },
-  "releaseSequence": 187,
+  "releaseSequence": 188,
   "released": "2026-12-22",
   "schemaVersion": 1,
-  "version": "0.3.203"
+  "version": "0.3.204"
 }
