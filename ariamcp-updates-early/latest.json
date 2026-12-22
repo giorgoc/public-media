@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.202/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19745795,
-      "sha256": "211da494e5382e03ee24ba1f2a2921f5a46d007198b009a10aad491b8123db42",
+      "file": "releases/0.3.203/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19763321,
+      "sha256": "524284d7e79276df7ea7be84b91e5131881f1d627338f45845bee262115c271c",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.202/AriaMCP-Setup.exe",
-      "sizeBytes": 15991224,
-      "sha256": "386e8c8b1fda06d428db4b8f8f1e4b74fcc152987dc90db5516bb6ddc275fb33"
+      "file": "releases/0.3.203/AriaMCP-Setup.exe",
+      "sizeBytes": 15995507,
+      "sha256": "66718b81e8f5023943fd0112c9cc4f79d3d7adee4ee05952edb139f1f04cbfa3"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.202/AriaMCP-Portable.zip",
-      "sizeBytes": 19103719,
-      "sha256": "d0e34b96faa8edf1a9d5c59b04e7c9f82409e506041306ff02f231a2ec3aaefe"
+      "file": "releases/0.3.203/AriaMCP-Portable.zip",
+      "sizeBytes": 19105431,
+      "sha256": "d3825d252be9d3235c208f1199672e462573e9f704c6832c63a4040924f332c6"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.202",
+      "released": "2026-12-22",
+      "notes": [
+        {
+          "title": "Enable and Disable for this one or the whole branch; no Move To; tool names in the Audit Trail; spacing above captions."
+        }
+      ]
+    },
     {
       "version": "0.3.201",
       "released": "2026-12-22",
@@ -199,31 +208,22 @@
           "title": "0.3.180: Official application updates, Initialize Instructions in three layers"
         }
       ]
-    },
-    {
-      "version": "0.3.179",
-      "released": "2026-12-19",
-      "notes": [
-        {
-          "title": "0.3.179: card headings, icon in the name row, Unified default, Enable All respects the test"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Enable and Disable for this one or the whole branch; no Move To; tool names in the Audit Trail; spacing above captions."
+      "title": "Requests has the layout of the Audit Trail: filters and columns under Customize, a row opens the request, Approve All and Reject All above the table."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-22T13:49:43Z",
+  "publishedAt": "2026-12-22T16:42:25Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "12b09b677a6dcbddf94dfee70018c6c28bc92715e88fcc6bd3aec5962fae2311",
-    "count": 186
+    "sha256": "051db080cafa5dc801b3ac1434561f709c5dcf6b758b6e112f71670cda596bc6",
+    "count": 187
   },
-  "releaseSequence": 186,
+  "releaseSequence": 187,
   "released": "2026-12-22",
   "schemaVersion": 1,
-  "version": "0.3.202"
+  "version": "0.3.203"
 }
