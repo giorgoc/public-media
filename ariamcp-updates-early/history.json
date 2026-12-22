@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.201",
+      "released": "2026-12-22",
+      "notes": [
+        {
+          "title": "Marketplace is a cube icon left of the bell."
+        }
+      ]
+    },
+    {
       "version": "0.3.200",
       "released": "2026-12-21",
       "notes": [

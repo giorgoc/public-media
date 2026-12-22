@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.200/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19781313,
-      "sha256": "27adbf52d6923001ced8f0baa7f7764dd926095993dd75a5cb2a3ffa566114a6",
+      "file": "releases/0.3.201/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19805371,
+      "sha256": "c44df7656bca02c5ac1c1f139200cd28f80d55f9d50921cd2528babb8ebefb01",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.200/AriaMCP-Setup.exe",
-      "sizeBytes": 15991842,
-      "sha256": "de4f0a6ab494071143322b8a8bc6e45f3b33eba1982dcbccbf1865f11b0c4e47"
+      "file": "releases/0.3.201/AriaMCP-Setup.exe",
+      "sizeBytes": 15988259,
+      "sha256": "68afd6229d3ca9b8684b6a02158d9388bdb324273cece1f02c0c513246a45ad1"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.200/AriaMCP-Portable.zip",
-      "sizeBytes": 19094065,
-      "sha256": "155fba2998b136f527f808e5fcb78cb605316dfcc300c47ede6086437a8bed8e"
+      "file": "releases/0.3.201/AriaMCP-Portable.zip",
+      "sizeBytes": 19094172,
+      "sha256": "9f021a10b25df7acbdb8f13ce03cbd6b4a3a0be7743fd482c1e3c0161ce87d13"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.200",
+      "released": "2026-12-21",
+      "notes": [
+        {
+          "title": "Monitoring is now Audit Trail, with a Customize drawer for filters and columns"
+        }
+      ]
+    },
     {
       "version": "0.3.199",
       "released": "2026-12-21",
@@ -199,31 +208,22 @@
           "title": "Compact tool list, status dot and pill, Manage menu, counter inside the field, New / Enable All menu labels, narrow tree column, code tab first"
         }
       ]
-    },
-    {
-      "version": "0.3.177",
-      "released": "2026-12-18",
-      "notes": [
-        {
-          "title": "Application panel redesign"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Monitoring is now Audit Trail, with a Customize drawer for filters and columns"
+      "title": "Marketplace is a cube icon left of the bell."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-21T20:14:39Z",
+  "publishedAt": "2026-12-22T10:47:02Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "e6e057e207b2f150db95f3fa4bb7385fd3e005546d590a3ead4fdd218a1cbde7",
-    "count": 184
+    "sha256": "ad348a22c6a17b6bf0ffe654038bc3d27509679f8a6e9bdfd83525634fad3f4d",
+    "count": 185
   },
-  "releaseSequence": 184,
-  "released": "2026-12-21",
+  "releaseSequence": 185,
+  "released": "2026-12-22",
   "schemaVersion": 1,
-  "version": "0.3.200"
+  "version": "0.3.201"
 }
