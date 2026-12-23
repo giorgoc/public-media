@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.209/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19839262,
-      "sha256": "a9a221b5936794a4d780fd298410bc430d9d09f51acf05c8d181dc2af556805f",
+      "file": "releases/0.3.210/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19833310,
+      "sha256": "2fe3377c4c64d4b2476d699951b53f2d0072428ddf696c8a80eef1d98be15286",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.209/AriaMCP-Setup.exe",
-      "sizeBytes": 16008774,
-      "sha256": "3102486b298fcd72f5b1276e6801ec56232d54af3d0b4ddca36aebaf729d5122"
+      "file": "releases/0.3.210/AriaMCP-Setup.exe",
+      "sizeBytes": 16022300,
+      "sha256": "3db85ac17fd183c02cd5f0d36b3d830a10f28aa390ae1c8a8bc65431e43b2207"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.209/AriaMCP-Portable.zip",
-      "sizeBytes": 18745472,
-      "sha256": "a82ea0d49fa9197051e5c1b2f7f9887fce96dc976455e1bba9d1f705e4c8520f"
+      "file": "releases/0.3.210/AriaMCP-Portable.zip",
+      "sizeBytes": 18764330,
+      "sha256": "1b056bef5652cae914ebb87cd3fbfcbbd9ed149a95185bc20bb90777d5a05d8f"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.209",
+      "released": "2026-12-23",
+      "notes": [
+        {
+          "title": "Dashboard: Activity Heat gauge; the Security Status card is removed for now"
+        }
+      ]
+    },
     {
       "version": "0.3.208",
       "released": "2026-12-23",
@@ -199,31 +208,22 @@
           "title": "My Apps: one card with the roots Toolkit and Academy and one table; Marketplace cards without Available"
         }
       ]
-    },
-    {
-      "version": "0.3.186",
-      "released": "2026-12-19",
-      "notes": [
-        {
-          "title": "Profession panel like an application, Checked ago"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Dashboard: Activity Heat gauge; the Security Status card is removed for now"
+      "title": "New exception: MSSQL Server \u003e Data \u003e select_query accepts one read-only SELECT"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-23T12:15:59Z",
+  "publishedAt": "2026-12-23T12:36:08Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "2e3810899f00a2b1bb3c594a3190853aa06afa6aa31050d308c90e35d6bbbbfe",
-    "count": 193
+    "sha256": "40eb70751b1a3788bbf17af72d1c71abe857afc6be6d3bc33874e090e19b48a6",
+    "count": 194
   },
-  "releaseSequence": 193,
+  "releaseSequence": 194,
   "released": "2026-12-23",
   "schemaVersion": 1,
-  "version": "0.3.209"
+  "version": "0.3.210"
 }

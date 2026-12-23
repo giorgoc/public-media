@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.210",
+      "released": "2026-12-23",
+      "notes": [
+        {
+          "title": "New exception: MSSQL Server \u003e Data \u003e select_query accepts one read-only SELECT"
+        }
+      ]
+    },
+    {
       "version": "0.3.209",
       "released": "2026-12-23",
       "notes": [
