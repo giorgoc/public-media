@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.205",
+      "released": "2026-12-23",
+      "notes": [
+        {
+          "title": "The Dashboard has a Terminal card; a click on a line opens it on the Terminal page."
+        }
+      ]
+    },
+    {
       "version": "0.3.204",
       "released": "2026-12-22",
       "notes": [
