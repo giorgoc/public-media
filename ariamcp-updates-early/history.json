@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.206",
+      "released": "2026-12-23",
+      "notes": [
+        {
+          "title": "A Security Status gauge on the Dashboard; the chart has the Terminal's background."
+        }
+      ]
+    },
+    {
       "version": "0.3.205",
       "released": "2026-12-23",
       "notes": [

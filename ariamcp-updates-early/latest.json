@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.205/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19764149,
-      "sha256": "f6509240e9fb9b12f876b989870e4c2e6f9d2124ed5037147cb30d2a7d2d1e06",
+      "file": "releases/0.3.206/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19798285,
+      "sha256": "7495102396fcfae006a3f481074a4ce6e0f3a0180ccd864ad771de892337a019",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.205/AriaMCP-Setup.exe",
-      "sizeBytes": 15994373,
-      "sha256": "54d4b8818522646b91cfc80bb12d6c10467b21092fb816e837fecb58033f11b5"
+      "file": "releases/0.3.206/AriaMCP-Setup.exe",
+      "sizeBytes": 15997683,
+      "sha256": "5e917401beb411a16ebce9f8abf70970f95246dd224fc0a5cb2845386a32eea1"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.205/AriaMCP-Portable.zip",
-      "sizeBytes": 19106177,
-      "sha256": "bb6e441e9d6437cee48ed87dbc6b9d30bf1e24b1cd70b085b492b476bf070b90"
+      "file": "releases/0.3.206/AriaMCP-Portable.zip",
+      "sizeBytes": 19115099,
+      "sha256": "6f14032892b246d2b2cfe5baa36fc568ee27b2a46784c2a648439d3aa872ef56"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.205",
+      "released": "2026-12-23",
+      "notes": [
+        {
+          "title": "The Dashboard has a Terminal card; a click on a line opens it on the Terminal page."
+        }
+      ]
+    },
     {
       "version": "0.3.204",
       "released": "2026-12-22",
@@ -199,31 +208,22 @@
           "title": "Unified Environment: Connections and Data Sources at Server and App, Inheritance mode"
         }
       ]
-    },
-    {
-      "version": "0.3.182",
-      "released": "2026-12-19",
-      "notes": [
-        {
-          "title": "Test All, Supports dry run, Complete Output Examples, application settings in packages"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "The Dashboard has a Terminal card; a click on a line opens it on the Terminal page."
+      "title": "A Security Status gauge on the Dashboard; the chart has the Terminal's background."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-23T07:14:20Z",
+  "publishedAt": "2026-12-23T08:10:51Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "13dd260b6c2ddce5554d5555100d6f4ac07f0464416f55973285dd528382a1ea",
-    "count": 189
+    "sha256": "c2199cb8c988967112c6ccfe460be8080186bab53335872cfe8d58b7ecf5ae4c",
+    "count": 190
   },
-  "releaseSequence": 189,
+  "releaseSequence": 190,
   "released": "2026-12-23",
   "schemaVersion": 1,
-  "version": "0.3.205"
+  "version": "0.3.206"
 }
