@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.210/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19833310,
-      "sha256": "2fe3377c4c64d4b2476d699951b53f2d0072428ddf696c8a80eef1d98be15286",
+      "file": "releases/0.3.211/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19823271,
+      "sha256": "8547bcf032ae2a639977ae2c09a41c3d7584fa03f6f719250c94267f2969f91b",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.210/AriaMCP-Setup.exe",
-      "sizeBytes": 16022300,
-      "sha256": "3db85ac17fd183c02cd5f0d36b3d830a10f28aa390ae1c8a8bc65431e43b2207"
+      "file": "releases/0.3.211/AriaMCP-Setup.exe",
+      "sizeBytes": 16022652,
+      "sha256": "e280122dac374b43d754c4813e487a73321a5fe7248e675a66de6dd349352a8a"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.210/AriaMCP-Portable.zip",
-      "sizeBytes": 18764330,
-      "sha256": "1b056bef5652cae914ebb87cd3fbfcbbd9ed149a95185bc20bb90777d5a05d8f"
+      "file": "releases/0.3.211/AriaMCP-Portable.zip",
+      "sizeBytes": 18764668,
+      "sha256": "cb8b3f703cfd2f75448aade74e482d35547bbc46b8f4c67f84e623c4c5dff931"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.210",
+      "released": "2026-12-23",
+      "notes": [
+        {
+          "title": "New exception: MSSQL Server \u003e Data \u003e select_query accepts one read-only SELECT"
+        }
+      ]
+    },
     {
       "version": "0.3.209",
       "released": "2026-12-23",
@@ -199,31 +208,22 @@
           "title": "One Marketplace section, page margins 24 px, 24 px gap beside the tree card"
         }
       ]
-    },
-    {
-      "version": "0.3.187",
-      "released": "2026-12-20",
-      "notes": [
-        {
-          "title": "My Apps: one card with the roots Toolkit and Academy and one table; Marketplace cards without Available"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "New exception: MSSQL Server \u003e Data \u003e select_query accepts one read-only SELECT"
+      "title": "The review test of a proposed select_query runs at its proposed place; Decision fields full width"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-23T12:36:08Z",
+  "publishedAt": "2026-12-23T13:45:52Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "40eb70751b1a3788bbf17af72d1c71abe857afc6be6d3bc33874e090e19b48a6",
-    "count": 194
+    "sha256": "76860d1935cc6e24520e780053a342a9856ea6c53bffe77d80719e797deb421b",
+    "count": 195
   },
-  "releaseSequence": 194,
+  "releaseSequence": 195,
   "released": "2026-12-23",
   "schemaVersion": 1,
-  "version": "0.3.210"
+  "version": "0.3.211"
 }

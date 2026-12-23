@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.211",
+      "released": "2026-12-23",
+      "notes": [
+        {
+          "title": "The review test of a proposed select_query runs at its proposed place; Decision fields full width"
+        }
+      ]
+    },
+    {
       "version": "0.3.210",
       "released": "2026-12-23",
       "notes": [
