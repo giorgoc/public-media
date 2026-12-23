@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.207",
+      "released": "2026-12-23",
+      "notes": [
+        {
+          "title": "My Apps: the right-hand list updates at once after Enable / Disable"
+        }
+      ]
+    },
+    {
       "version": "0.3.206",
       "released": "2026-12-23",
       "notes": [

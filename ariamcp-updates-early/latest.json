@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.206/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19798285,
-      "sha256": "7495102396fcfae006a3f481074a4ce6e0f3a0180ccd864ad771de892337a019",
+      "file": "releases/0.3.207/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19763876,
+      "sha256": "709770b8b2a3cbba3dbf29d5bc9e65bc4d08350e6dc5a11a6d5ee9ccede0e78d",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.206/AriaMCP-Setup.exe",
-      "sizeBytes": 15997683,
-      "sha256": "5e917401beb411a16ebce9f8abf70970f95246dd224fc0a5cb2845386a32eea1"
+      "file": "releases/0.3.207/AriaMCP-Setup.exe",
+      "sizeBytes": 15998259,
+      "sha256": "283ae5ab846c540135ab3ea1569e12f57b0a3f60da6ba69e24616f773e36ff34"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.206/AriaMCP-Portable.zip",
-      "sizeBytes": 19115099,
-      "sha256": "6f14032892b246d2b2cfe5baa36fc568ee27b2a46784c2a648439d3aa872ef56"
+      "file": "releases/0.3.207/AriaMCP-Portable.zip",
+      "sizeBytes": 18731108,
+      "sha256": "7b7e7c984bbca5a35d87af7087c4fdc9635abdbfb2774772c3c2832be7b83903"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.206",
+      "released": "2026-12-23",
+      "notes": [
+        {
+          "title": "A Security Status gauge on the Dashboard; the chart has the Terminal's background."
+        }
+      ]
+    },
     {
       "version": "0.3.205",
       "released": "2026-12-23",
@@ -199,31 +208,22 @@
           "title": "Marketplace and My Apps, stage 1"
         }
       ]
-    },
-    {
-      "version": "0.3.183",
-      "released": "2026-12-19",
-      "notes": [
-        {
-          "title": "Unified Environment: Connections and Data Sources at Server and App, Inheritance mode"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "A Security Status gauge on the Dashboard; the chart has the Terminal's background."
+      "title": "My Apps: the right-hand list updates at once after Enable / Disable"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-23T08:10:51Z",
+  "publishedAt": "2026-12-23T10:23:54Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "c2199cb8c988967112c6ccfe460be8080186bab53335872cfe8d58b7ecf5ae4c",
-    "count": 190
+    "sha256": "5944a16301f0ab388b15c2e9c3a5994c5435ca8634e50dc17a4f01dde939541d",
+    "count": 191
   },
-  "releaseSequence": 190,
+  "releaseSequence": 191,
   "released": "2026-12-23",
   "schemaVersion": 1,
-  "version": "0.3.206"
+  "version": "0.3.207"
 }
