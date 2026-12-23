@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.207/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19763876,
-      "sha256": "709770b8b2a3cbba3dbf29d5bc9e65bc4d08350e6dc5a11a6d5ee9ccede0e78d",
+      "file": "releases/0.3.208/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19831123,
+      "sha256": "2dbc89cf276f86b25376e21babe7cad0ffadc99189fcb4446fd3ba90f4d0b105",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.207/AriaMCP-Setup.exe",
-      "sizeBytes": 15998259,
-      "sha256": "283ae5ab846c540135ab3ea1569e12f57b0a3f60da6ba69e24616f773e36ff34"
+      "file": "releases/0.3.208/AriaMCP-Setup.exe",
+      "sizeBytes": 16003284,
+      "sha256": "0d2b02290e839c80c8176ef369a2e4d4d480918cf3997bf109029b5fd28a0225"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.207/AriaMCP-Portable.zip",
-      "sizeBytes": 18731108,
-      "sha256": "7b7e7c984bbca5a35d87af7087c4fdc9635abdbfb2774772c3c2832be7b83903"
+      "file": "releases/0.3.208/AriaMCP-Portable.zip",
+      "sizeBytes": 18735902,
+      "sha256": "a1c8d07e35a3278fd4d8a82283af098e97f0930acdde199a4f139fca7c32ad00"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.207",
+      "released": "2026-12-23",
+      "notes": [
+        {
+          "title": "My Apps: the right-hand list updates at once after Enable / Disable"
+        }
+      ]
+    },
     {
       "version": "0.3.206",
       "released": "2026-12-23",
@@ -199,31 +208,22 @@
           "title": "Marketplace and My Apps replace Toolkit and Academy"
         }
       ]
-    },
-    {
-      "version": "0.3.184",
-      "released": "2026-12-19",
-      "notes": [
-        {
-          "title": "Marketplace and My Apps, stage 1"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "My Apps: the right-hand list updates at once after Enable / Disable"
+      "title": "PowerShell tools can use the mapped Data Sources: $server, $project, $app, $agent .datasource1"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-23T10:23:54Z",
+  "publishedAt": "2026-12-23T11:28:49Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "5944a16301f0ab388b15c2e9c3a5994c5435ca8634e50dc17a4f01dde939541d",
-    "count": 191
+    "sha256": "084bacc6f2f64492e1234f8bfb80914c806d5701f52cc5262e423efd287e0a20",
+    "count": 192
   },
-  "releaseSequence": 191,
+  "releaseSequence": 192,
   "released": "2026-12-23",
   "schemaVersion": 1,
-  "version": "0.3.207"
+  "version": "0.3.208"
 }

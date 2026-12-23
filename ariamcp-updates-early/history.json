@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.208",
+      "released": "2026-12-23",
+      "notes": [
+        {
+          "title": "PowerShell tools can use the mapped Data Sources: $server, $project, $app, $agent .datasource1"
+        }
+      ]
+    },
+    {
       "version": "0.3.207",
       "released": "2026-12-23",
       "notes": [
