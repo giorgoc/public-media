@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.209",
+      "released": "2026-12-23",
+      "notes": [
+        {
+          "title": "Dashboard: Activity Heat gauge; the Security Status card is removed for now"
+        }
+      ]
+    },
+    {
       "version": "0.3.208",
       "released": "2026-12-23",
       "notes": [
