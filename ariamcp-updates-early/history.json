@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.214",
+      "released": "2026-12-24",
+      "notes": [
+        {
+          "title": "New Windows icon: the A of the AriaMCP wordmark. MCP Admin in the Marketplace shows the flat A."
+        }
+      ]
+    },
+    {
       "version": "0.3.213",
       "released": "2026-12-24",
       "notes": [
