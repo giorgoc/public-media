@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.211/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19823271,
-      "sha256": "8547bcf032ae2a639977ae2c09a41c3d7584fa03f6f719250c94267f2969f91b",
+      "file": "releases/0.3.213/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19846234,
+      "sha256": "7ac83563c1cb7b8f1913b0447a8fd9210e0b18c5ee1de1c9f8e0a496219bf0f7",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.211/AriaMCP-Setup.exe",
-      "sizeBytes": 16022652,
-      "sha256": "e280122dac374b43d754c4813e487a73321a5fe7248e675a66de6dd349352a8a"
+      "file": "releases/0.3.213/AriaMCP-Setup.exe",
+      "sizeBytes": 16022051,
+      "sha256": "b01108a9a294c7110d2581d2b26c780dc7bb64487925eede095f7a1b9d2e3e03"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.211/AriaMCP-Portable.zip",
-      "sizeBytes": 18764668,
-      "sha256": "cb8b3f703cfd2f75448aade74e482d35547bbc46b8f4c67f84e623c4c5dff931"
+      "file": "releases/0.3.213/AriaMCP-Portable.zip",
+      "sizeBytes": 18766433,
+      "sha256": "73494f5e15b5e3c9c0f415ccfba7fd2b982bc14c0570e30bbe17057cb756decd"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.211",
+      "released": "2026-12-23",
+      "notes": [
+        {
+          "title": "The review test of a proposed select_query runs at its proposed place; Decision fields full width"
+        }
+      ]
+    },
     {
       "version": "0.3.210",
       "released": "2026-12-23",
@@ -199,31 +208,22 @@
           "title": "Marketplace: one Search drawer, Toolkit and Profession badges, Create App menu with icons"
         }
       ]
-    },
-    {
-      "version": "0.3.188",
-      "released": "2026-12-20",
-      "notes": [
-        {
-          "title": "One Marketplace section, page margins 24 px, 24 px gap beside the tree card"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "The review test of a proposed select_query runs at its proposed place; Decision fields full width"
+      "title": "Security fix: a PowerShell tool parameter can no longer run as code. Instructions now come in three levels, with Edit Project Instructions on each agent of a project."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-23T13:45:52Z",
+  "publishedAt": "2026-12-24T08:42:01Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "76860d1935cc6e24520e780053a342a9856ea6c53bffe77d80719e797deb421b",
-    "count": 195
+    "sha256": "944dea6b6ac8296e99c2dfde5d645e19a606ac8ee8a905153a5199c99d758475",
+    "count": 196
   },
-  "releaseSequence": 195,
-  "released": "2026-12-23",
+  "releaseSequence": 196,
+  "released": "2026-12-24",
   "schemaVersion": 1,
-  "version": "0.3.211"
+  "version": "0.3.213"
 }

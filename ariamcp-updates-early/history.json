@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.213",
+      "released": "2026-12-24",
+      "notes": [
+        {
+          "title": "Security fix: a PowerShell tool parameter can no longer run as code. Instructions now come in three levels, with Edit Project Instructions on each agent of a project."
+        }
+      ]
+    },
+    {
       "version": "0.3.211",
       "released": "2026-12-23",
       "notes": [
