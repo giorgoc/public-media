@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.216",
+      "released": "2026-12-25",
+      "notes": [
+        {
+          "title": "HTTP Tools reach any public address: no domain list is needed. A header of the server is sent only to the hosts it names."
+        }
+      ]
+    },
+    {
       "version": "0.3.215",
       "released": "2026-12-25",
       "notes": [

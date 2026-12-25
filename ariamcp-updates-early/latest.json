@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.215/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19774458,
-      "sha256": "1796bef4f0f4cf5e61cd511b3b7c8b331acf996308f27b3a1925a4c9912f4759",
+      "file": "releases/0.3.216/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19833894,
+      "sha256": "dc2c8e17c0e2300b2b7da5d105a50111707a7f51de5672b8368250ed0ebdd9c6",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.215/AriaMCP-Setup.exe",
-      "sizeBytes": 15920248,
-      "sha256": "1b57f13cb456db9d65ae1e8d04bba68dd7a43e976576292cf8849e63cce4745b"
+      "file": "releases/0.3.216/AriaMCP-Setup.exe",
+      "sizeBytes": 15928721,
+      "sha256": "52ca0b94b01910736e7c4b4054813409849e8f85da9313b81ee91c424e267319"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.215/AriaMCP-Portable.zip",
-      "sizeBytes": 18718494,
-      "sha256": "9509c47bb99955472b68837018f3c8cb53848a86ae8ddbdd452597f4eeb3f633"
+      "file": "releases/0.3.216/AriaMCP-Portable.zip",
+      "sizeBytes": 18717258,
+      "sha256": "e40cd17f905264f0a8393358581fb6f85462f5e12421f69e778d10c522ee0b7f"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.215",
+      "released": "2026-12-25",
+      "notes": [
+        {
+          "title": "Applications and professions are managed in My Apps: new right-click menus and Submit to Marketplace. The Marketplace installs, updates, opens and uninstalls."
+        }
+      ]
+    },
     {
       "version": "0.3.214",
       "released": "2026-12-24",
@@ -199,31 +208,22 @@
           "title": "Environment dependencies: tools declare the variables they read, packages carry the declarations, the Marketplace shows requirements and Install reviews them"
         }
       ]
-    },
-    {
-      "version": "0.3.191",
-      "released": "2026-12-21",
-      "notes": [
-        {
-          "title": "Marketplace: one blended grid, type badge and version in the card foot"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Applications and professions are managed in My Apps: new right-click menus and Submit to Marketplace. The Marketplace installs, updates, opens and uninstalls."
+      "title": "HTTP Tools reach any public address: no domain list is needed. A header of the server is sent only to the hosts it names."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-25T01:08:40Z",
+  "publishedAt": "2026-12-25T01:38:18Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "dc15c75f9dffb2d85e4bc3e10b97333464d9e11c8b720ab42a15efafcf75eb41",
-    "count": 198
+    "sha256": "11d26ef1cd1927306b83249d53efcded24c51aeb37489408f3aeb7862f2a629b",
+    "count": 199
   },
-  "releaseSequence": 198,
+  "releaseSequence": 199,
   "released": "2026-12-25",
   "schemaVersion": 1,
-  "version": "0.3.215"
+  "version": "0.3.216"
 }
