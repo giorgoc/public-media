@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.217",
+      "released": "2026-12-25",
+      "notes": [
+        {
+          "title": "Menus|New tree menus with Actions, and Copy and Paste in the Academy."
+        }
+      ]
+    },
+    {
       "version": "0.3.216",
       "released": "2026-12-25",
       "notes": [
