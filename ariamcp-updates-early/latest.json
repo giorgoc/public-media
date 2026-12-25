@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.218/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19826833,
-      "sha256": "c850f816770160913b21579cdd6bfb3acfba58177185bed844c32314d0b94284",
+      "file": "releases/0.3.219/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19833241,
+      "sha256": "86d5144d116c8e08c68f2eb5824282aabd6fdb6f72be433287b8bf9480456096",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.218/AriaMCP-Setup.exe",
-      "sizeBytes": 15944907,
-      "sha256": "c5b22847a5507547e0cf7ad66127541eac38132dac7d6443fa7334413b5f9136"
+      "file": "releases/0.3.219/AriaMCP-Setup.exe",
+      "sizeBytes": 15964690,
+      "sha256": "d86fbb846674cd6f35d6eda7b4c011d90876896515db0454d43e0d5b40410af8"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.218/AriaMCP-Portable.zip",
-      "sizeBytes": 18756349,
-      "sha256": "1a9d6ae737f30ad8fe09420e1911d0d991b4f175fd2743394c4209cac8883b30"
+      "file": "releases/0.3.219/AriaMCP-Portable.zip",
+      "sizeBytes": 18772284,
+      "sha256": "6102f16c9057e6df8ede222b7a58a5affaa95057d640d0797bfb4e509a9b2add"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.218",
+      "released": "2026-12-25",
+      "notes": [
+        {
+          "title": "Marketplace|Installed apps and professions are switched on and follow their publisher by themselves. New Publisher Mode under Settings \u003e General."
+        }
+      ]
+    },
     {
       "version": "0.3.217",
       "released": "2026-12-25",
@@ -199,31 +208,22 @@
           "title": "Marketplace cards: light version badge instead of the type badge"
         }
       ]
-    },
-    {
-      "version": "0.3.197",
-      "released": "2026-12-21",
-      "notes": [
-        {
-          "title": "Marketplace sub-tabs Professions and Toolkits"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Marketplace|Installed apps and professions are switched on and follow their publisher by themselves. New Publisher Mode under Settings \u003e General."
+      "title": "Security|Allowed Domains under Settings \u003e Security (off by default). Agents can ask for a domain and may propose any tool."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-25T08:31:18Z",
+  "publishedAt": "2026-12-25T08:48:39Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "a5de6fe21b74404db6b0a238cc78ac71b646b0e7b0ec4f3fd384b6980881113c",
-    "count": 201
+    "sha256": "6410175243d45e7ec3b84a738c44f31b9ff5fba78b568897c7dd5acb02edb9bc",
+    "count": 202
   },
-  "releaseSequence": 201,
+  "releaseSequence": 202,
   "released": "2026-12-25",
   "schemaVersion": 1,
-  "version": "0.3.218"
+  "version": "0.3.219"
 }

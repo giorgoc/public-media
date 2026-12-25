@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.219",
+      "released": "2026-12-25",
+      "notes": [
+        {
+          "title": "Security|Allowed Domains under Settings \u003e Security (off by default). Agents can ask for a domain and may propose any tool."
+        }
+      ]
+    },
+    {
       "version": "0.3.218",
       "released": "2026-12-25",
       "notes": [
