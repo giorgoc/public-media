@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.214/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19801310,
-      "sha256": "3ce4714a6e237d61687154fb6eab3fdb9a2172448156220f2d24dc8c6cf036a8",
+      "file": "releases/0.3.215/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19774458,
+      "sha256": "1796bef4f0f4cf5e61cd511b3b7c8b331acf996308f27b3a1925a4c9912f4759",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.214/AriaMCP-Setup.exe",
-      "sizeBytes": 15919608,
-      "sha256": "ec4700f1bf9fb665837ac950cacc9743bc6ef68542033151206e492e6f7e5590"
+      "file": "releases/0.3.215/AriaMCP-Setup.exe",
+      "sizeBytes": 15920248,
+      "sha256": "1b57f13cb456db9d65ae1e8d04bba68dd7a43e976576292cf8849e63cce4745b"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.214/AriaMCP-Portable.zip",
-      "sizeBytes": 18719028,
-      "sha256": "a8f44a75960fd63e38d30090e31a6798503b658f8236d585e63d6c5b7f736274"
+      "file": "releases/0.3.215/AriaMCP-Portable.zip",
+      "sizeBytes": 18718494,
+      "sha256": "9509c47bb99955472b68837018f3c8cb53848a86ae8ddbdd452597f4eeb3f633"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.214",
+      "released": "2026-12-24",
+      "notes": [
+        {
+          "title": "New Windows icon: the A of the AriaMCP wordmark. MCP Admin in the Marketplace shows the flat A."
+        }
+      ]
+    },
     {
       "version": "0.3.213",
       "released": "2026-12-24",
@@ -199,31 +208,22 @@
           "title": "Marketplace: one blended grid, type badge and version in the card foot"
         }
       ]
-    },
-    {
-      "version": "0.3.190",
-      "released": "2026-12-20",
-      "notes": [
-        {
-          "title": "Marketplace: Type and Status filters in the Search drawer, Clear filters"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "New Windows icon: the A of the AriaMCP wordmark. MCP Admin in the Marketplace shows the flat A."
+      "title": "Applications and professions are managed in My Apps: new right-click menus and Submit to Marketplace. The Marketplace installs, updates, opens and uninstalls."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-24T23:23:37Z",
+  "publishedAt": "2026-12-25T01:08:40Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "35941e65a415e2bd9f63da3952306ca23781acd851e8ad0b84f59f0898d69329",
-    "count": 197
+    "sha256": "dc15c75f9dffb2d85e4bc3e10b97333464d9e11c8b720ab42a15efafcf75eb41",
+    "count": 198
   },
-  "releaseSequence": 197,
-  "released": "2026-12-24",
+  "releaseSequence": 198,
+  "released": "2026-12-25",
   "schemaVersion": 1,
-  "version": "0.3.214"
+  "version": "0.3.215"
 }

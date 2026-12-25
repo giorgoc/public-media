@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.215",
+      "released": "2026-12-25",
+      "notes": [
+        {
+          "title": "Applications and professions are managed in My Apps: new right-click menus and Submit to Marketplace. The Marketplace installs, updates, opens and uninstalls."
+        }
+      ]
+    },
+    {
       "version": "0.3.214",
       "released": "2026-12-24",
       "notes": [
