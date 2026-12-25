@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.223",
+      "released": "2026-12-25",
+      "notes": [
+        {
+          "title": "Consistent layout and help icons on every screen, filters in a right drawer, sortable columns, Markdown Preview inside the field, Claude client type, Allowed Outbound Domains and Allow IP List; Private Destinations removed."
+        }
+      ]
+    },
+    {
       "version": "0.3.222",
       "released": "2026-12-25",
       "notes": [
