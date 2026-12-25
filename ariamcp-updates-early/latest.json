@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.220/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19807139,
-      "sha256": "9433ad3854c05361f774a3e9ca86fa5b8862722007fe93882f6b3319b9999fc2",
+      "file": "releases/0.3.221/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19608256,
+      "sha256": "e7e83a147ee593f1e77d5b76d123eefcd338bcb4eda8541e9b036ac5d782363b",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.220/AriaMCP-Setup.exe",
-      "sizeBytes": 15888940,
-      "sha256": "6db661f89492676520aa0d9cc151fcf1d2effb6f1d371e94c2891807eeeae1f2"
+      "file": "releases/0.3.221/AriaMCP-Setup.exe",
+      "sizeBytes": 15732288,
+      "sha256": "bb0b02248ad218cb4bfc0a385bc3f173ba61515bd305059da20332ac56bbddcc"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.220/AriaMCP-Portable.zip",
-      "sizeBytes": 18746053,
-      "sha256": "7e03604c975b24ea3c5cfb53f79574f46da9c5045743753a4d2f251f409b7d7c"
+      "file": "releases/0.3.221/AriaMCP-Portable.zip",
+      "sizeBytes": 18532862,
+      "sha256": "b48531bd96849cc43504b18ff5349d754180484b0587c8261d4a66a9e8b50cf8"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.220",
+      "released": "2026-12-25",
+      "notes": [
+        {
+          "title": "A sharper application icon"
+        }
+      ]
+    },
     {
       "version": "0.3.219",
       "released": "2026-12-25",
@@ -199,31 +208,22 @@
           "title": "Monitoring is now Audit Trail, with a Customize drawer for filters and columns"
         }
       ]
-    },
-    {
-      "version": "0.3.199",
-      "released": "2026-12-21",
-      "notes": [
-        {
-          "title": "Version badge in the style of the tab count"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "A sharper application icon"
+      "title": "Managed Instances removed"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-25T10:34:27Z",
+  "publishedAt": "2026-12-25T12:04:42Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "ef6495b67872a61d9c299e30d835f96609c52f29a01dfaa253e22a168f3075a9",
-    "count": 203
+    "sha256": "6b56ef74266269da08d61c4d2903f65c78c88f44a458c9d28cbc1441fac04a1b",
+    "count": 204
   },
-  "releaseSequence": 203,
+  "releaseSequence": 204,
   "released": "2026-12-25",
   "schemaVersion": 1,
-  "version": "0.3.220"
+  "version": "0.3.221"
 }
