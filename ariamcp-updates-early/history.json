@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.220",
+      "released": "2026-12-25",
+      "notes": [
+        {
+          "title": "A sharper application icon"
+        }
+      ]
+    },
+    {
       "version": "0.3.219",
       "released": "2026-12-25",
       "notes": [

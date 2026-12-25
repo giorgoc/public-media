@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.219/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19833241,
-      "sha256": "86d5144d116c8e08c68f2eb5824282aabd6fdb6f72be433287b8bf9480456096",
+      "file": "releases/0.3.220/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19807139,
+      "sha256": "9433ad3854c05361f774a3e9ca86fa5b8862722007fe93882f6b3319b9999fc2",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.219/AriaMCP-Setup.exe",
-      "sizeBytes": 15964690,
-      "sha256": "d86fbb846674cd6f35d6eda7b4c011d90876896515db0454d43e0d5b40410af8"
+      "file": "releases/0.3.220/AriaMCP-Setup.exe",
+      "sizeBytes": 15888940,
+      "sha256": "6db661f89492676520aa0d9cc151fcf1d2effb6f1d371e94c2891807eeeae1f2"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.219/AriaMCP-Portable.zip",
-      "sizeBytes": 18772284,
-      "sha256": "6102f16c9057e6df8ede222b7a58a5affaa95057d640d0797bfb4e509a9b2add"
+      "file": "releases/0.3.220/AriaMCP-Portable.zip",
+      "sizeBytes": 18746053,
+      "sha256": "7e03604c975b24ea3c5cfb53f79574f46da9c5045743753a4d2f251f409b7d7c"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.219",
+      "released": "2026-12-25",
+      "notes": [
+        {
+          "title": "Security|Allowed Domains under Settings \u003e Security (off by default). Agents can ask for a domain and may propose any tool."
+        }
+      ]
+    },
     {
       "version": "0.3.218",
       "released": "2026-12-25",
@@ -199,31 +208,22 @@
           "title": "Version badge in the style of the tab count"
         }
       ]
-    },
-    {
-      "version": "0.3.198",
-      "released": "2026-12-21",
-      "notes": [
-        {
-          "title": "Marketplace cards: light version badge instead of the type badge"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Security|Allowed Domains under Settings \u003e Security (off by default). Agents can ask for a domain and may propose any tool."
+      "title": "A sharper application icon"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-25T08:48:39Z",
+  "publishedAt": "2026-12-25T10:34:27Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "6410175243d45e7ec3b84a738c44f31b9ff5fba78b568897c7dd5acb02edb9bc",
-    "count": 202
+    "sha256": "ef6495b67872a61d9c299e30d835f96609c52f29a01dfaa253e22a168f3075a9",
+    "count": 203
   },
-  "releaseSequence": 202,
+  "releaseSequence": 203,
   "released": "2026-12-25",
   "schemaVersion": 1,
-  "version": "0.3.219"
+  "version": "0.3.220"
 }
