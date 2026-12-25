@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.218",
+      "released": "2026-12-25",
+      "notes": [
+        {
+          "title": "Marketplace|Installed apps and professions are switched on and follow their publisher by themselves. New Publisher Mode under Settings \u003e General."
+        }
+      ]
+    },
+    {
       "version": "0.3.217",
       "released": "2026-12-25",
       "notes": [

@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.217/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19784454,
-      "sha256": "511ce77228128e3b1efc8a13b93e7d560326ad2d1afd32d48ee01deafccc5949",
+      "file": "releases/0.3.218/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19826833,
+      "sha256": "c850f816770160913b21579cdd6bfb3acfba58177185bed844c32314d0b94284",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.217/AriaMCP-Setup.exe",
-      "sizeBytes": 15921386,
-      "sha256": "aacd6e9db688fefc20f30b1fe49565db8ef294ef8e55648a8197ae4bff5d2a51"
+      "file": "releases/0.3.218/AriaMCP-Setup.exe",
+      "sizeBytes": 15944907,
+      "sha256": "c5b22847a5507547e0cf7ad66127541eac38132dac7d6443fa7334413b5f9136"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.217/AriaMCP-Portable.zip",
-      "sizeBytes": 18724662,
-      "sha256": "6367b2da3475c4729d0f4c658f610e9be69233670c684b851119e01942356428"
+      "file": "releases/0.3.218/AriaMCP-Portable.zip",
+      "sizeBytes": 18756349,
+      "sha256": "1a9d6ae737f30ad8fe09420e1911d0d991b4f175fd2743394c4209cac8883b30"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.217",
+      "released": "2026-12-25",
+      "notes": [
+        {
+          "title": "Menus|New tree menus with Actions, and Copy and Paste in the Academy."
+        }
+      ]
+    },
     {
       "version": "0.3.216",
       "released": "2026-12-25",
@@ -199,31 +208,22 @@
           "title": "Marketplace sub-tabs Professions and Toolkits"
         }
       ]
-    },
-    {
-      "version": "0.3.196",
-      "released": "2026-12-21",
-      "notes": [
-        {
-          "title": "Environment dependencies: empty declared variables, clear diagnostics, Needs configuration, update preview, MCP Admin requirements"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Menus|New tree menus with Actions, and Copy and Paste in the Academy."
+      "title": "Marketplace|Installed apps and professions are switched on and follow their publisher by themselves. New Publisher Mode under Settings \u003e General."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-25T07:59:51Z",
+  "publishedAt": "2026-12-25T08:31:18Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "ac4b94bf2aadbc8c0597fdb105b1bc3751f6ee58641a4fe2cbffd219311d223f",
-    "count": 200
+    "sha256": "a5de6fe21b74404db6b0a238cc78ac71b646b0e7b0ec4f3fd384b6980881113c",
+    "count": 201
   },
-  "releaseSequence": 200,
+  "releaseSequence": 201,
   "released": "2026-12-25",
   "schemaVersion": 1,
-  "version": "0.3.217"
+  "version": "0.3.218"
 }
