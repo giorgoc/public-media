@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.222",
+      "released": "2026-12-25",
+      "notes": [
+        {
+          "title": "SQL Server|Run Test of select_query works again when the Windows service is installed."
+        }
+      ]
+    },
+    {
       "version": "0.3.221",
       "released": "2026-12-25",
       "notes": [

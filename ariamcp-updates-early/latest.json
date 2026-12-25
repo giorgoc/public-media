@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.221/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19608256,
-      "sha256": "e7e83a147ee593f1e77d5b76d123eefcd338bcb4eda8541e9b036ac5d782363b",
+      "file": "releases/0.3.222/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19631003,
+      "sha256": "f3881536cc83fd52c002dfed01208aed3e48e107a5e65cd340e13fc2fcaf150a",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.221/AriaMCP-Setup.exe",
-      "sizeBytes": 15732288,
-      "sha256": "bb0b02248ad218cb4bfc0a385bc3f173ba61515bd305059da20332ac56bbddcc"
+      "file": "releases/0.3.222/AriaMCP-Setup.exe",
+      "sizeBytes": 15734283,
+      "sha256": "4491ce989be25d369620d601d40875499eeabc2411a2c3cf903d7e58cb32ff06"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.221/AriaMCP-Portable.zip",
-      "sizeBytes": 18532862,
-      "sha256": "b48531bd96849cc43504b18ff5349d754180484b0587c8261d4a66a9e8b50cf8"
+      "file": "releases/0.3.222/AriaMCP-Portable.zip",
+      "sizeBytes": 18534112,
+      "sha256": "c57f2ba5e0cbf869b0c7b26b4d0701bbf058b01e09c87e039213d9520ff248b9"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.221",
+      "released": "2026-12-25",
+      "notes": [
+        {
+          "title": "Managed Instances removed"
+        }
+      ]
+    },
     {
       "version": "0.3.220",
       "released": "2026-12-25",
@@ -199,31 +208,22 @@
           "title": "Marketplace is a cube icon left of the bell."
         }
       ]
-    },
-    {
-      "version": "0.3.200",
-      "released": "2026-12-21",
-      "notes": [
-        {
-          "title": "Monitoring is now Audit Trail, with a Customize drawer for filters and columns"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Managed Instances removed"
+      "title": "SQL Server|Run Test of select_query works again when the Windows service is installed."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-25T12:04:42Z",
+  "publishedAt": "2026-12-25T23:15:49Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "6b56ef74266269da08d61c4d2903f65c78c88f44a458c9d28cbc1441fac04a1b",
-    "count": 204
+    "sha256": "bc436ca896e61c205fcc0cdcef02ef29bc194688f56acf527e992a0769cb9613",
+    "count": 205
   },
-  "releaseSequence": 204,
+  "releaseSequence": 205,
   "released": "2026-12-25",
   "schemaVersion": 1,
-  "version": "0.3.221"
+  "version": "0.3.222"
 }
