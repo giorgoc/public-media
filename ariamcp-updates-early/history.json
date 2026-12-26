@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.225",
+      "released": "2026-12-26",
+      "notes": [
+        {
+          "title": "Permitted Professions and Specialties are visible even when empty."
+        }
+      ]
+    },
+    {
       "version": "0.3.224",
       "released": "2026-12-26",
       "notes": [

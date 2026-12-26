@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.224/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19591373,
-      "sha256": "2ea4dc86fb1d96e11aa7c6e738dd82c15f9942f5ce822d066749dc95c3790a9b",
+      "file": "releases/0.3.225/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19584654,
+      "sha256": "ef956507d78ef7c9668343a1666bb043251fe40e3d06f0fa8acb0c6880c46c94",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.224/AriaMCP-Setup.exe",
-      "sizeBytes": 15719104,
-      "sha256": "417b4ee113e695933c432c1aa89c2ed9fcce6cb72d88f5187b768f9d6471a123"
+      "file": "releases/0.3.225/AriaMCP-Setup.exe",
+      "sizeBytes": 15720614,
+      "sha256": "b4be7820e5f688c4d02b1df547e00c652e4b108a9e58bdb3146bc9974994bba7"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.224/AriaMCP-Portable.zip",
-      "sizeBytes": 18522740,
-      "sha256": "62acceb970176d80d99f75735d8ea1dcbbf2de321d113032f7c7ddf7cdc116f6"
+      "file": "releases/0.3.225/AriaMCP-Portable.zip",
+      "sizeBytes": 18522874,
+      "sha256": "c9d0128717ca37d7f9e67b89f94fa02e55290428ace63e7141033960280b833b"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.224",
+      "released": "2026-12-26",
+      "notes": [
+        {
+          "title": "The Documentation of a tool has vertical subtabs."
+        }
+      ]
+    },
     {
       "version": "0.3.223",
       "released": "2026-12-25",
@@ -199,31 +208,22 @@
           "title": "The buttons at the top of every page have the same size and the same place."
         }
       ]
-    },
-    {
-      "version": "0.3.203",
-      "released": "2026-12-22",
-      "notes": [
-        {
-          "title": "Requests has the layout of the Audit Trail: filters and columns under Customize, a row opens the request, Approve All and Reject All above the table."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "The Documentation of a tool has vertical subtabs."
+      "title": "Permitted Professions and Specialties are visible even when empty."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-26T08:22:06Z",
+  "publishedAt": "2026-12-26T09:49:29Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "c2ab3f3f9b04136d2b4c75e6648f33d6b40901d5be5df7c3e4e9688ccf586b31",
-    "count": 207
+    "sha256": "84a748546dcce56df41cccc28cce8a3315898cfde98887970f49c2ab2a4625ef",
+    "count": 208
   },
-  "releaseSequence": 207,
+  "releaseSequence": 208,
   "released": "2026-12-26",
   "schemaVersion": 1,
-  "version": "0.3.224"
+  "version": "0.3.225"
 }
