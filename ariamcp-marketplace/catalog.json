@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 18,
-  "generatedAt": "2026-12-21T15:52:56Z",
+  "sequence": 19,
+  "generatedAt": "2026-12-26T23:42:20Z",
   "apps": [
     {
       "id": "adobe-coldfusion",
@@ -1213,6 +1213,84 @@
           "name": "get_route_table",
           "title": "Route Table",
           "description": "Read local active IPv4 and IPv6 routes with optional address-family filtering. Bounded to 200 rows; no network changes."
+        }
+      ]
+    },
+    {
+      "id": "stable-diffusion",
+      "name": "Stable Diffusion",
+      "description": "Access the local AUTOMATIC1111 Stable Diffusion WebUI API on LEGION11 port 7861. Inspect models, monitor progress and generate PNG images.",
+      "version": "1.0.0",
+      "publisher": "DW Dynamic Works Ltd",
+      "minAppVersion": "0.3.227",
+      "file": "packages/stable-diffusion/1.0.0/stable-diffusion-1.0.0.zip",
+      "size": 46916,
+      "sha256": "98d2e56df086b23711f152e3ec1d1841fb324971c038d73e23c2b1b7252ac9fc",
+      "hasIcon": true,
+      "tools": 10,
+      "discoveryTools": 1,
+      "types": [
+        "discovery",
+        "powershell"
+      ],
+      "risk": {
+        "changesSystem": true,
+        "needsConnection": false,
+        "needsAccessPaths": false
+      },
+      "toolList": [
+        {
+          "name": "stable_diffusion_interrogate",
+          "title": "Describe Stable Diffusion Image",
+          "description": "Ask WebUI to caption one SD Aria PNG using its interrogator. May load a model into GPU memory. Review with preflight=true to validate without GPU processing."
+        },
+        {
+          "name": "stable_diffusion_img2img",
+          "title": "Edit Stable Diffusion Image",
+          "description": "Transform one existing SD Aria PNG using a text prompt. Saves a new PNG; dry run validates input only. Review with preflight=true to validate without GPU processing.",
+          "writes": true
+        },
+        {
+          "name": "stable_diffusion_txt2img",
+          "title": "Generate Stable Diffusion Image",
+          "description": "Generate one local SD WebUI PNG with optional seed, CFG, sampler and dimensions. Dry run validates without generation. Saves to the SD Aria output folder. Generation is synchronous.",
+          "writes": true
+        },
+        {
+          "name": "stable_diffusion_models",
+          "title": "List Stable Diffusion Models",
+          "description": "List WebUI checkpoint names and hashes."
+        },
+        {
+          "name": "stable_diffusion_samplers",
+          "title": "List Stable Diffusion Samplers",
+          "description": "List installed samplers and their aliases."
+        },
+        {
+          "name": "stable_diffusion_png_info",
+          "title": "Read Stable Diffusion PNG Metadata",
+          "description": "Read generation metadata embedded in one SD Aria PNG."
+        },
+        {
+          "name": "stable_diffusion_memory",
+          "title": "Stable Diffusion Memory",
+          "description": "Read WebUI memory statistics in bytes."
+        },
+        {
+          "name": "stable_diffusion_progress",
+          "title": "Stable Diffusion Progress",
+          "description": "Read current generation progress without returning image previews."
+        },
+        {
+          "name": "stable_diffusion_status",
+          "title": "Stable Diffusion Status",
+          "description": "Check local WebUI API and current checkpoint."
+        },
+        {
+          "name": "stable_diffusion_upscale",
+          "title": "Upscale Stable Diffusion Image",
+          "description": "Upscale one existing SD Aria PNG using an installed WebUI upscaler. Saves a new PNG. Review with preflight=true to validate without GPU processing.",
+          "writes": true
         }
       ]
     },
