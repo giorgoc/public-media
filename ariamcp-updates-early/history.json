@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.226",
+      "released": "2026-12-26",
+      "notes": [
+        {
+          "title": "select_query: the first call no longer fails with 'could not be checked that the login is read-only' on large databases"
+        }
+      ]
+    },
+    {
       "version": "0.3.225",
       "released": "2026-12-26",
       "notes": [
