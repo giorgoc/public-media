@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.227",
+      "released": "2026-12-26",
+      "notes": [
+        {
+          "title": "Test Connection from the list of Connections works; Toolkit opens again when there are no tools; the search drawer stays open when the list refreshes; review badges no longer hide a tool name"
+        }
+      ]
+    },
+    {
       "version": "0.3.226",
       "released": "2026-12-26",
       "notes": [

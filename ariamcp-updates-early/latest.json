@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.226/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19606785,
-      "sha256": "b5f68689829d67980bdf2a09e94e4940737ef916ba404705efe15e639c4547a1",
+      "file": "releases/0.3.227/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19591155,
+      "sha256": "4b3b20776ccb6327aa32b42d0fe59af35c1c9dd2dda218c1800182ece5fae2c9",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.226/AriaMCP-Setup.exe",
-      "sizeBytes": 15716410,
-      "sha256": "da0372097ef63ecc414d951cc882444e0ae2c7cf76c1aed45d233b36a71c5ad1"
+      "file": "releases/0.3.227/AriaMCP-Setup.exe",
+      "sizeBytes": 15717445,
+      "sha256": "c3c7a44e2d0875343fdeb9f170e12501139bad5cfdd558d0d7cf9654684e5b96"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.226/AriaMCP-Portable.zip",
-      "sizeBytes": 18524134,
-      "sha256": "8909f229d0530cce74bdcab8cd3a914dea7fc14cbc45571d364660721b85e1b5"
+      "file": "releases/0.3.227/AriaMCP-Portable.zip",
+      "sizeBytes": 18524059,
+      "sha256": "f0f34dd3e921bf6740721817aaa81875905f129f258346dcc8bfb577b3f85062"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.226",
+      "released": "2026-12-26",
+      "notes": [
+        {
+          "title": "select_query: the first call no longer fails with 'could not be checked that the login is read-only' on large databases"
+        }
+      ]
+    },
     {
       "version": "0.3.225",
       "released": "2026-12-26",
@@ -199,31 +208,22 @@
           "title": "A Security Status gauge on the Dashboard; the chart has the Terminal's background."
         }
       ]
-    },
-    {
-      "version": "0.3.205",
-      "released": "2026-12-23",
-      "notes": [
-        {
-          "title": "The Dashboard has a Terminal card; a click on a line opens it on the Terminal page."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "select_query: the first call no longer fails with 'could not be checked that the login is read-only' on large databases"
+      "title": "Test Connection from the list of Connections works; Toolkit opens again when there are no tools; the search drawer stays open when the list refreshes; review badges no longer hide a tool name"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-26T10:19:21Z",
+  "publishedAt": "2026-12-26T13:24:19Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "68aa842b68a6288aeac2b67ea8e5e7edc4f141594847dfc63a0133fd77ecaf0f",
-    "count": 209
+    "sha256": "cd804ad9cc24794f4985df4508dccd5a9cc8e14bb61160cd2c6613bbdbc7ee73",
+    "count": 210
   },
-  "releaseSequence": 209,
+  "releaseSequence": 210,
   "released": "2026-12-26",
   "schemaVersion": 1,
-  "version": "0.3.226"
+  "version": "0.3.227"
 }
