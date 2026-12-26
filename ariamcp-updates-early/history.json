@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.224",
+      "released": "2026-12-26",
+      "notes": [
+        {
+          "title": "The Documentation of a tool has vertical subtabs."
+        }
+      ]
+    },
+    {
       "version": "0.3.223",
       "released": "2026-12-25",
       "notes": [

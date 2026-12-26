@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.223/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19567494,
-      "sha256": "9812712afe2e9980e8dc65b535a057fca7976a63f8164b05efdcb1bf0a61312f",
+      "file": "releases/0.3.224/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19591373,
+      "sha256": "2ea4dc86fb1d96e11aa7c6e738dd82c15f9942f5ce822d066749dc95c3790a9b",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.223/AriaMCP-Setup.exe",
-      "sizeBytes": 15719976,
-      "sha256": "fc9235f90786e005ee13ceda0c4437c64f8e3be242f8bb7b3604b557b0655578"
+      "file": "releases/0.3.224/AriaMCP-Setup.exe",
+      "sizeBytes": 15719104,
+      "sha256": "417b4ee113e695933c432c1aa89c2ed9fcce6cb72d88f5187b768f9d6471a123"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.223/AriaMCP-Portable.zip",
-      "sizeBytes": 18522297,
-      "sha256": "ab8b2f55ba0338b979861437bdf248ca05d384ec4ab131685cb2c5f175137aeb"
+      "file": "releases/0.3.224/AriaMCP-Portable.zip",
+      "sizeBytes": 18522740,
+      "sha256": "62acceb970176d80d99f75735d8ea1dcbbf2de321d113032f7c7ddf7cdc116f6"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.223",
+      "released": "2026-12-25",
+      "notes": [
+        {
+          "title": "Consistent layout and help icons on every screen, filters in a right drawer, sortable columns, Markdown Preview inside the field, Claude client type, Allowed Outbound Domains and Allow IP List; Private Destinations removed."
+        }
+      ]
+    },
     {
       "version": "0.3.222",
       "released": "2026-12-25",
@@ -199,31 +208,22 @@
           "title": "Requests has the layout of the Audit Trail: filters and columns under Customize, a row opens the request, Approve All and Reject All above the table."
         }
       ]
-    },
-    {
-      "version": "0.3.202",
-      "released": "2026-12-22",
-      "notes": [
-        {
-          "title": "Enable and Disable for this one or the whole branch; no Move To; tool names in the Audit Trail; spacing above captions."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Consistent layout and help icons on every screen, filters in a right drawer, sortable columns, Markdown Preview inside the field, Claude client type, Allowed Outbound Domains and Allow IP List; Private Destinations removed."
+      "title": "The Documentation of a tool has vertical subtabs."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-25T23:53:54Z",
+  "publishedAt": "2026-12-26T08:22:06Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "29ed27d204f5abd19dad516f631007b27088e3b9f629815a49b0cb2fd243ed70",
-    "count": 206
+    "sha256": "c2ab3f3f9b04136d2b4c75e6648f33d6b40901d5be5df7c3e4e9688ccf586b31",
+    "count": 207
   },
-  "releaseSequence": 206,
-  "released": "2026-12-25",
+  "releaseSequence": 207,
+  "released": "2026-12-26",
   "schemaVersion": 1,
-  "version": "0.3.223"
+  "version": "0.3.224"
 }
