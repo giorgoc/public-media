@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.228",
+      "released": "2026-12-27",
+      "notes": [
+        {
+          "title": "Submit to Marketplace shows in the catalog at once, also over MCP Admin"
+        },
+        {
+          "title": "The catalogs are refreshed also in Publisher Mode"
+        }
+      ]
+    },
+    {
       "version": "0.3.227",
       "released": "2026-12-26",
       "notes": [

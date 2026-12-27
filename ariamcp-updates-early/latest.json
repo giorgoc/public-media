@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.227/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19591155,
-      "sha256": "4b3b20776ccb6327aa32b42d0fe59af35c1c9dd2dda218c1800182ece5fae2c9",
+      "file": "releases/0.3.228/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19619816,
+      "sha256": "e5d57b25a3c1cf0c5d02ac03e8c370a98e58f69e5285b972252c87df31bc58fc",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.227/AriaMCP-Setup.exe",
-      "sizeBytes": 15717445,
-      "sha256": "c3c7a44e2d0875343fdeb9f170e12501139bad5cfdd558d0d7cf9654684e5b96"
+      "file": "releases/0.3.228/AriaMCP-Setup.exe",
+      "sizeBytes": 15716821,
+      "sha256": "8c796a9dffbac45265745ffcc17633786a8266b2c38a147b2ec241f426eb276d"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.227/AriaMCP-Portable.zip",
-      "sizeBytes": 18524059,
-      "sha256": "f0f34dd3e921bf6740721817aaa81875905f129f258346dcc8bfb577b3f85062"
+      "file": "releases/0.3.228/AriaMCP-Portable.zip",
+      "sizeBytes": 18906036,
+      "sha256": "078ebe3ac2cb433606eb2e6e3c885f6d0098d9425b554d58497bd554848fdb51"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.227",
+      "released": "2026-12-26",
+      "notes": [
+        {
+          "title": "Test Connection from the list of Connections works; Toolkit opens again when there are no tools; the search drawer stays open when the list refreshes; review badges no longer hide a tool name"
+        }
+      ]
+    },
     {
       "version": "0.3.226",
       "released": "2026-12-26",
@@ -199,31 +208,25 @@
           "title": "My Apps: the right-hand list updates at once after Enable / Disable"
         }
       ]
-    },
-    {
-      "version": "0.3.206",
-      "released": "2026-12-23",
-      "notes": [
-        {
-          "title": "A Security Status gauge on the Dashboard; the chart has the Terminal's background."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Test Connection from the list of Connections works; Toolkit opens again when there are no tools; the search drawer stays open when the list refreshes; review badges no longer hide a tool name"
+      "title": "Submit to Marketplace shows in the catalog at once, also over MCP Admin"
+    },
+    {
+      "title": "The catalogs are refreshed also in Publisher Mode"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-26T13:24:19Z",
+  "publishedAt": "2026-12-27T00:03:31Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "cd804ad9cc24794f4985df4508dccd5a9cc8e14bb61160cd2c6613bbdbc7ee73",
-    "count": 210
+    "sha256": "2d7fbff21578746219a8cd6d06fccbd8a99038f402e6b61678db43b53582db35",
+    "count": 211
   },
-  "releaseSequence": 210,
-  "released": "2026-12-26",
+  "releaseSequence": 211,
+  "released": "2026-12-27",
   "schemaVersion": 1,
-  "version": "0.3.227"
+  "version": "0.3.228"
 }
