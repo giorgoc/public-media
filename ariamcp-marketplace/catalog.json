@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 19,
-  "generatedAt": "2026-12-26T23:42:20Z",
+  "sequence": 20,
+  "generatedAt": "2026-12-28T19:53:52Z",
   "apps": [
     {
       "id": "adobe-coldfusion",
@@ -1120,12 +1120,12 @@
       "id": "server-tools",
       "name": "Network Tools",
       "description": "Discover network diagnostics tools for connectivity, DNS, routing, ports and network configuration",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "publisher": "DW Dynamic Works Ltd",
-      "minAppVersion": "0.3.168",
-      "file": "packages/server-tools/1.0.0/server-tools-1.0.0.zip",
-      "size": 13944,
-      "sha256": "70e85dc92e3a5da06a6b5c337d68d3b7ab6cddf132e5640c0767334053bc4a2c",
+      "minAppVersion": "0.3.229",
+      "file": "packages/server-tools/1.0.1/server-tools-1.0.1.zip",
+      "size": 13577,
+      "sha256": "31bbcfe9dab5c985a3394b0da2bd85af8abcc29e94c01c115fd4955801c59e59",
       "icon": {
         "type": "fontawesome",
         "family": "classic",
@@ -1141,10 +1141,11 @@
       "discoveryTools": 4,
       "types": [
         "discovery",
+        "http",
         "powershell"
       ],
       "risk": {
-        "changesSystem": false,
+        "changesSystem": true,
         "needsConnection": false,
         "needsAccessPaths": false
       },
@@ -1157,7 +1158,8 @@
         {
           "name": "http_request",
           "title": "HTTP Request",
-          "description": "Send GET or POST to a configured HTTPS endpoint. Supports two fixed AllManage routes on port 443. Returns status, selected response headers and body. Redirects are disabled."
+          "description": "Sends one request to a public web address and returns the status and text response. Use it to call a web API or check a URL. POST can change remote data.",
+          "writes": true
         },
         {
           "name": "ping_host",
