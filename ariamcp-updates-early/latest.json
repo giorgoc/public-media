@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.231/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19577402,
-      "sha256": "dad84de200fd7387b553e13cdd05a63e4bc41b5a5855a30c421bae14c3989881",
+      "file": "releases/0.3.232/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19616624,
+      "sha256": "0e9d47650694dac380ce8ec6f447381bd500400654dfd89817493915556e61c3",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.231/AriaMCP-Setup.exe",
-      "sizeBytes": 15721636,
-      "sha256": "5686277bb1eb8324410f9b1445c822e3e47f7bca5e236833aa943c8db974f758"
+      "file": "releases/0.3.232/AriaMCP-Setup.exe",
+      "sizeBytes": 15722527,
+      "sha256": "cf8f8fdd72f4a5984c888f63b02e4c8a0ff138828c18841cadc945f72085e244"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.231/AriaMCP-Portable.zip",
-      "sizeBytes": 18907562,
-      "sha256": "22ebfac1114d2c4ffe8e158efc78091cd0ebb38a4c474f59d8f418a3895ed5de"
+      "file": "releases/0.3.232/AriaMCP-Portable.zip",
+      "sizeBytes": 18909167,
+      "sha256": "e6a47b309b138bfe24561d11be0058dd0a7f0f367ebdf996eb523a8b8828a131"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.231",
+      "released": "2026-12-28",
+      "notes": [
+        {
+          "title": "My Apps: the contents card stays in view beside a long tree"
+        }
+      ]
+    },
     {
       "version": "0.3.230",
       "released": "2026-12-28",
@@ -202,31 +211,22 @@
           "title": "The review test of a proposed select_query runs at its proposed place; Decision fields full width"
         }
       ]
-    },
-    {
-      "version": "0.3.210",
-      "released": "2026-12-23",
-      "notes": [
-        {
-          "title": "New exception: MSSQL Server \u003e Data \u003e select_query accepts one read-only SELECT"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "My Apps: the contents card stays in view beside a long tree"
+      "title": "Test All records successful real runs as the test and sends test data; Update All for output examples; submenus level with their entry."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-28T20:27:06Z",
+  "publishedAt": "2026-12-28T20:55:28Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "c91a70010f6a9da995a8511b1b982045309df06cb3078afadd2cebf9de574854",
-    "count": 214
+    "sha256": "cf39bb52ab34bd19a9fb8d0b5b577aa5f4d63022aae7d725dbd8570eb7ef471c",
+    "count": 215
   },
-  "releaseSequence": 214,
+  "releaseSequence": 215,
   "released": "2026-12-28",
   "schemaVersion": 1,
-  "version": "0.3.231"
+  "version": "0.3.232"
 }

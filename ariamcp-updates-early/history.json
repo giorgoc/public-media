@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.232",
+      "released": "2026-12-28",
+      "notes": [
+        {
+          "title": "Test All records successful real runs as the test and sends test data; Update All for output examples; submenus level with their entry."
+        }
+      ]
+    },
+    {
       "version": "0.3.231",
       "released": "2026-12-28",
       "notes": [
