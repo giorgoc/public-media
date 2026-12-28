@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 20,
-  "generatedAt": "2026-12-28T19:53:52Z",
+  "sequence": 21,
+  "generatedAt": "2026-12-28T20:39:07Z",
   "apps": [
     {
       "id": "adobe-coldfusion",
@@ -484,6 +484,146 @@
           "name": "list_repositories",
           "title": "List Repositories",
           "description": "List names of approved local Git working trees in the active project. Requires the project ALLOWED_GIT_REPOS parameter. No caller path, system fallback, Git execution or remote access. Standard .git directories only."
+        }
+      ]
+    },
+    {
+      "id": "hardware-insight",
+      "name": "Hardware Insight",
+      "description": "Read-only Windows hardware inventory and device information, organized by component. Use System Health for overall CPU and memory utilization and Storage Management for disks. Sensor and firmware data depend on available Windows providers.",
+      "version": "1.0.0",
+      "publisher": "DW Dynamic Works Ltd",
+      "minAppVersion": "0.3.229",
+      "file": "packages/hardware-insight/1.0.0/hardware-insight-1.0.0.zip",
+      "size": 14224,
+      "sha256": "48f419021c461ca9fd627f0a70dbe3e84bd94ff32e402512a3055e38ce5e76f3",
+      "icon": {
+        "type": "fontawesome",
+        "family": "classic",
+        "style": "solid",
+        "name": "microchip"
+      },
+      "tools": 22,
+      "discoveryTools": 11,
+      "types": [
+        "discovery",
+        "powershell"
+      ],
+      "risk": {
+        "changesSystem": false,
+        "needsConnection": false,
+        "needsAccessPaths": false
+      },
+      "toolList": [
+        {
+          "name": "list_audio_devices",
+          "title": "Audio Devices",
+          "description": "List Windows audio controllers and audio endpoints."
+        },
+        {
+          "name": "list_device_drivers",
+          "title": "Device Drivers",
+          "description": "List signed-driver records with device, provider and driver version. Results are limited to 250."
+        },
+        {
+          "name": "list_pcie_devices",
+          "title": "PCI Devices",
+          "description": "List PCI-enumerated devices including PCIe components."
+        },
+        {
+          "name": "list_problem_devices",
+          "title": "Problem Devices",
+          "description": "List devices with a nonzero Windows Configuration Manager error code."
+        },
+        {
+          "name": "get_display_configuration",
+          "title": "Display Configuration",
+          "description": "Read current display modes reported by Windows video controllers and monitor connection types. Mode values may be incomplete."
+        },
+        {
+          "name": "list_monitors",
+          "title": "Monitor Inventory",
+          "description": "Read monitor identities from Windows EDID providers when available."
+        },
+        {
+          "name": "get_gpu_information",
+          "title": "GPU Information",
+          "description": "Read Windows display adapters and driver versions. Windows adapter RAM is not used as a VRAM measurement."
+        },
+        {
+          "name": "get_gpu_metrics",
+          "title": "GPU Performance Counters",
+          "description": "Read Windows GPU engine utilization and dedicated/shared memory usage when WDDM counters are available."
+        },
+        {
+          "name": "get_memory_modules",
+          "title": "Memory Modules",
+          "description": "Read installed RAM modules, part numbers, speeds and firmware-reported slot and capacity data."
+        },
+        {
+          "name": "get_chassis_info",
+          "title": "Chassis Information",
+          "description": "Read chassis types and manufacturer from firmware."
+        },
+        {
+          "name": "get_firmware_info",
+          "title": "Firmware Information",
+          "description": "Read BIOS manufacturer, version and release date."
+        },
+        {
+          "name": "get_motherboard_info",
+          "title": "Motherboard Information",
+          "description": "Read motherboard manufacturer, product and revision."
+        },
+        {
+          "name": "list_bluetooth_devices",
+          "title": "Bluetooth Devices",
+          "description": "List Bluetooth adapters and devices enumerated by Windows."
+        },
+        {
+          "name": "list_imaging_devices",
+          "title": "Imaging Devices",
+          "description": "List cameras and imaging devices."
+        },
+        {
+          "name": "list_input_devices",
+          "title": "Input Devices",
+          "description": "List keyboards, mice and human interface devices."
+        },
+        {
+          "name": "list_printers",
+          "title": "Printers",
+          "description": "List Windows printers and their reported status."
+        },
+        {
+          "name": "get_battery_health",
+          "title": "Battery Information",
+          "description": "Read battery presence, charge and firmware battery capacity data when available."
+        },
+        {
+          "name": "get_cooling_sensors",
+          "title": "Cooling Sensors",
+          "description": "Read fan and temperature probe records exposed by Windows firmware. Many systems do not expose sensors."
+        },
+        {
+          "name": "get_power_plans",
+          "title": "Power Plans",
+          "description": "Read installed Windows power plans and the active plan using powercfg /list."
+        },
+        {
+          "name": "list_usb_controllers",
+          "title": "USB Controllers and Hubs",
+          "description": "Read USB controller and hub identities and status."
+        },
+        {
+          "name": "list_usb_devices",
+          "title": "USB Devices",
+          "description": "List USB-enumerated Plug and Play devices and their status."
+        },
+        {
+          "name": "get_virtualization_capabilities",
+          "title": "Virtualization Capabilities",
+          "description": "Read processor virtualization support and Windows hypervisor presence as reported by firmware."
         }
       ]
     },
