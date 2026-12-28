@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.230",
+      "released": "2026-12-28",
+      "notes": [
+        {
+          "title": "Marketplace cards show only the local version; cards of what is not installed are no longer dimmed"
+        }
+      ]
+    },
+    {
       "version": "0.3.229",
       "released": "2026-12-28",
       "notes": [
