@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.229",
+      "released": "2026-12-28",
+      "notes": [
+        {
+          "title": "Marketplace: menu beside Install or Open with Uninstall and Submit to Marketplace, also when not installed; no version on unsubmitted cards"
+        }
+      ]
+    },
+    {
       "version": "0.3.228",
       "released": "2026-12-27",
       "notes": [

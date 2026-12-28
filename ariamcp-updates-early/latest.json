@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.228/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19619816,
-      "sha256": "e5d57b25a3c1cf0c5d02ac03e8c370a98e58f69e5285b972252c87df31bc58fc",
+      "file": "releases/0.3.229/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19592857,
+      "sha256": "cd878a8180836a0422f52f0285a03a946e442cf5c118cce98884a1079704c906",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,33 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.228/AriaMCP-Setup.exe",
-      "sizeBytes": 15716821,
-      "sha256": "8c796a9dffbac45265745ffcc17633786a8266b2c38a147b2ec241f426eb276d"
+      "file": "releases/0.3.229/AriaMCP-Setup.exe",
+      "sizeBytes": 15723378,
+      "sha256": "fa493463930bf20eb9a50a48f0c77f2b9a7cd5c8b9ad312c9a19c10683db5916"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.228/AriaMCP-Portable.zip",
-      "sizeBytes": 18906036,
-      "sha256": "078ebe3ac2cb433606eb2e6e3c885f6d0098d9425b554d58497bd554848fdb51"
+      "file": "releases/0.3.229/AriaMCP-Portable.zip",
+      "sizeBytes": 18907168,
+      "sha256": "e15700420959045074ddda88eacc5279fdf06582670062f9ec09c4e22c280f6b"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.228",
+      "released": "2026-12-27",
+      "notes": [
+        {
+          "title": "Submit to Marketplace shows in the catalog at once, also over MCP Admin"
+        },
+        {
+          "title": "The catalogs are refreshed also in Publisher Mode"
+        }
+      ]
+    },
     {
       "version": "0.3.227",
       "released": "2026-12-26",
@@ -199,34 +211,22 @@
           "title": "PowerShell tools can use the mapped Data Sources: $server, $project, $app, $agent .datasource1"
         }
       ]
-    },
-    {
-      "version": "0.3.207",
-      "released": "2026-12-23",
-      "notes": [
-        {
-          "title": "My Apps: the right-hand list updates at once after Enable / Disable"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Submit to Marketplace shows in the catalog at once, also over MCP Admin"
-    },
-    {
-      "title": "The catalogs are refreshed also in Publisher Mode"
+      "title": "Marketplace: menu beside Install or Open with Uninstall and Submit to Marketplace, also when not installed; no version on unsubmitted cards"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-27T00:03:31Z",
+  "publishedAt": "2026-12-28T19:47:16Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "2d7fbff21578746219a8cd6d06fccbd8a99038f402e6b61678db43b53582db35",
-    "count": 211
+    "sha256": "e192c333f79e4697cf67fe9a669333b93ddc766ff549b650213ae3526c2b5062",
+    "count": 212
   },
-  "releaseSequence": 211,
-  "released": "2026-12-27",
+  "releaseSequence": 212,
+  "released": "2026-12-28",
   "schemaVersion": 1,
-  "version": "0.3.228"
+  "version": "0.3.229"
 }
