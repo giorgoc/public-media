@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.231",
+      "released": "2026-12-28",
+      "notes": [
+        {
+          "title": "My Apps: the contents card stays in view beside a long tree"
+        }
+      ]
+    },
+    {
       "version": "0.3.230",
       "released": "2026-12-28",
       "notes": [

@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.230/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 19583580,
-      "sha256": "19286ec724f29a780e0675d138d34a1224e3ededa22fb88824577221b1e7efa7",
+      "file": "releases/0.3.231/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 19577402,
+      "sha256": "dad84de200fd7387b553e13cdd05a63e4bc41b5a5855a30c421bae14c3989881",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.230/AriaMCP-Setup.exe",
-      "sizeBytes": 15719017,
-      "sha256": "48612d218bf42c008d35ff83f177f15dd9371d4a69597bc6fb47726d069e9afc"
+      "file": "releases/0.3.231/AriaMCP-Setup.exe",
+      "sizeBytes": 15721636,
+      "sha256": "5686277bb1eb8324410f9b1445c822e3e47f7bca5e236833aa943c8db974f758"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.230/AriaMCP-Portable.zip",
-      "sizeBytes": 18907127,
-      "sha256": "284d586181a1a1de82bc9194461e18e3cf586a9c9a870ad28bf210a5a77b8b88"
+      "file": "releases/0.3.231/AriaMCP-Portable.zip",
+      "sizeBytes": 18907562,
+      "sha256": "22ebfac1114d2c4ffe8e158efc78091cd0ebb38a4c474f59d8f418a3895ed5de"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.230",
+      "released": "2026-12-28",
+      "notes": [
+        {
+          "title": "Marketplace cards show only the local version; cards of what is not installed are no longer dimmed"
+        }
+      ]
+    },
     {
       "version": "0.3.229",
       "released": "2026-12-28",
@@ -202,31 +211,22 @@
           "title": "New exception: MSSQL Server \u003e Data \u003e select_query accepts one read-only SELECT"
         }
       ]
-    },
-    {
-      "version": "0.3.209",
-      "released": "2026-12-23",
-      "notes": [
-        {
-          "title": "Dashboard: Activity Heat gauge; the Security Status card is removed for now"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Marketplace cards show only the local version; cards of what is not installed are no longer dimmed"
+      "title": "My Apps: the contents card stays in view beside a long tree"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-28T20:04:54Z",
+  "publishedAt": "2026-12-28T20:27:06Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "edddf026bcc04b5a56b7c4e0baf1fcaa7808c651a65ff35b7af0b619a2cb3f91",
-    "count": 213
+    "sha256": "c91a70010f6a9da995a8511b1b982045309df06cb3078afadd2cebf9de574854",
+    "count": 214
   },
-  "releaseSequence": 213,
+  "releaseSequence": 214,
   "released": "2026-12-28",
   "schemaVersion": 1,
-  "version": "0.3.230"
+  "version": "0.3.231"
 }
