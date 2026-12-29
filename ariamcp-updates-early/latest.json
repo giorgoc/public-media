@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.237/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21768147,
-      "sha256": "ae5aa4013ee82e902c526035cbf8c4801a20ab8b758b35448458ab3c4322dd51",
+      "file": "releases/0.3.238/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21753845,
+      "sha256": "59f04606f6c063907ac845867f7ace3ad34db50ab23dd4dd9352765c506c61f7",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.237/AriaMCP-Setup.exe",
-      "sizeBytes": 16511886,
-      "sha256": "793e0f08f6e96006910d3a08cce889d0616e4adae30f719a8c593daee70dd01a"
+      "file": "releases/0.3.238/AriaMCP-Setup.exe",
+      "sizeBytes": 16502184,
+      "sha256": "779299306d17585939dbabcf977d85a4c3e359b41c9a7a457de8b22e358d7fa1"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.237/AriaMCP-Portable.zip",
-      "sizeBytes": 20590355,
-      "sha256": "53dd33422fcfeac843928619f0f7803967c723cff8dd4c39e9f9b147fabc9504"
+      "file": "releases/0.3.238/AriaMCP-Portable.zip",
+      "sizeBytes": 20583209,
+      "sha256": "2bb465d0fb95280e3371493030644fb96f270caef2b72aa8a25f5f0ea304af1e"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.237",
+      "released": "2026-12-29",
+      "notes": [
+        {
+          "title": "Admin Runner service, two runner cards in Settings \u003e Service, Review suggests the runner and the decision."
+        }
+      ]
+    },
     {
       "version": "0.3.236",
       "released": "2026-12-29",
@@ -217,31 +226,22 @@
           "title": "Marketplace|Installed apps and professions are switched on and follow their publisher by themselves. New Publisher Mode under Settings \u003e General."
         }
       ]
-    },
-    {
-      "version": "0.3.217",
-      "released": "2026-12-25",
-      "notes": [
-        {
-          "title": "Menus|New tree menus with Actions, and Copy and Paste in the Academy."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Admin Runner service, two runner cards in Settings \u003e Service, Review suggests the runner and the decision."
+      "title": "No second approval for Admin Runner tools, two runner cards in Settings \u003e Service, Execution column and filter in My Apps."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-29T20:13:48Z",
+  "publishedAt": "2026-12-29T21:09:02Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "38e267e3acfbd2dd1dd54bcf8bea1768242633ece051b248214144016df3c8ce",
-    "count": 220
+    "sha256": "5696d74ba390f292ed45efde2f5313d80dc180bdc341d3972defb9c030444626",
+    "count": 221
   },
-  "releaseSequence": 220,
+  "releaseSequence": 221,
   "released": "2026-12-29",
   "schemaVersion": 1,
-  "version": "0.3.237"
+  "version": "0.3.238"
 }
