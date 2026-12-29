@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.236/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21752889,
-      "sha256": "6582dd238bc98a15d6054b9014c430cd374bab6a6a6d1e0070dd287533fdabee",
+      "file": "releases/0.3.237/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21768147,
+      "sha256": "ae5aa4013ee82e902c526035cbf8c4801a20ab8b758b35448458ab3c4322dd51",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.236/AriaMCP-Setup.exe",
-      "sizeBytes": 16487913,
-      "sha256": "25d0921b2744a8f8edf2052a6a9ebe83f6d8be96806a0c46e1c1783ccfc6209e"
+      "file": "releases/0.3.237/AriaMCP-Setup.exe",
+      "sizeBytes": 16511886,
+      "sha256": "793e0f08f6e96006910d3a08cce889d0616e4adae30f719a8c593daee70dd01a"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.236/AriaMCP-Portable.zip",
-      "sizeBytes": 20550914,
-      "sha256": "a35899bb18282de814b59a876e2db06acafbfd4115eeb659950b3d0900c655f8"
+      "file": "releases/0.3.237/AriaMCP-Portable.zip",
+      "sizeBytes": 20590355,
+      "sha256": "53dd33422fcfeac843928619f0f7803967c723cff8dd4c39e9f9b147fabc9504"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.236",
+      "released": "2026-12-29",
+      "notes": [
+        {
+          "title": "PowerShell tools: new Execution tab (Limited or Admin Runner). The separate Admin Runner service is not built yet."
+        }
+      ]
+    },
     {
       "version": "0.3.235",
       "released": "2026-12-29",
@@ -217,31 +226,22 @@
           "title": "Menus|New tree menus with Actions, and Copy and Paste in the Academy."
         }
       ]
-    },
-    {
-      "version": "0.3.216",
-      "released": "2026-12-25",
-      "notes": [
-        {
-          "title": "HTTP Tools reach any public address: no domain list is needed. A header of the server is sent only to the hosts it names."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "PowerShell tools: new Execution tab (Limited or Admin Runner). The separate Admin Runner service is not built yet."
+      "title": "Admin Runner service, two runner cards in Settings \u003e Service, Review suggests the runner and the decision."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-29T17:15:15Z",
+  "publishedAt": "2026-12-29T20:13:48Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "5b7bea313c0fac3afcb666b72d2c897f34fc66229a51990dc1fecb30b8da31a4",
-    "count": 219
+    "sha256": "38e267e3acfbd2dd1dd54bcf8bea1768242633ece051b248214144016df3c8ce",
+    "count": 220
   },
-  "releaseSequence": 219,
+  "releaseSequence": 220,
   "released": "2026-12-29",
   "schemaVersion": 1,
-  "version": "0.3.236"
+  "version": "0.3.237"
 }

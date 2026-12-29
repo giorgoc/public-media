@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.237",
+      "released": "2026-12-29",
+      "notes": [
+        {
+          "title": "Admin Runner service, two runner cards in Settings \u003e Service, Review suggests the runner and the decision."
+        }
+      ]
+    },
+    {
       "version": "0.3.236",
       "released": "2026-12-29",
       "notes": [
