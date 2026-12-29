@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.233/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21711069,
-      "sha256": "6dd6ce4ffb48ce824523fafc5b66218a4d398b6e3f469e262b2bb3e91c1a3468",
+      "file": "releases/0.3.234/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21712122,
+      "sha256": "ee8483f3b10916c58f7829dce43c5b7dcee3e95aaca9b8d15ac3c11b278ee027",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,45 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.233/AriaMCP-Setup.exe",
-      "sizeBytes": 16436066,
-      "sha256": "d5e11298090d7116e729b75170fc5226d66fab8277318ce078f1bcbc2c53e5ff"
+      "file": "releases/0.3.234/AriaMCP-Setup.exe",
+      "sizeBytes": 16439469,
+      "sha256": "7c644f83eb8391c831257156b5f3c6c837b3ba97e85d4007c49f26939445d19b"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.233/AriaMCP-Portable.zip",
-      "sizeBytes": 20892932,
-      "sha256": "13b1b94871c02f37cc3cb969d5023f40d3187ffbf39f5e632158f459a7b4e59e"
+      "file": "releases/0.3.234/AriaMCP-Portable.zip",
+      "sizeBytes": 20892669,
+      "sha256": "97917bf6252fe90c70ee6aabb3d40f99485a2303dd64e491625454a5098ac94d"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.233",
+      "released": "2026-12-29",
+      "notes": [
+        {
+          "title": "Security fixes: select_query, PowerShell tools, File System tools, HTTP Tools, logs, Change Requests, network and updates"
+        },
+        {
+          "title": "Every MCP Admin account now sees the whole tool catalog, and with the log permissions the logs of all projects"
+        },
+        {
+          "title": "HTTP Tool: a header host without a scheme means https on port 443; write http://host:80 for plain http"
+        },
+        {
+          "title": "The server listens on 127.0.0.1 only (Cloudflare Tunnel); the Update Folder is removed"
+        },
+        {
+          "title": "Disabling an account ends its tokens: connect the client again after you enable it"
+        },
+        {
+          "title": "PowerShell tools can have their own time limit"
+        }
+      ]
+    },
     {
       "version": "0.3.232",
       "released": "2026-12-28",
@@ -202,46 +226,22 @@
           "title": "New Windows icon: the A of the AriaMCP wordmark. MCP Admin in the Marketplace shows the flat A."
         }
       ]
-    },
-    {
-      "version": "0.3.213",
-      "released": "2026-12-24",
-      "notes": [
-        {
-          "title": "Security fix: a PowerShell tool parameter can no longer run as code. Instructions now come in three levels, with Edit Project Instructions on each agent of a project."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Security fixes: select_query, PowerShell tools, File System tools, HTTP Tools, logs, Change Requests, network and updates"
-    },
-    {
-      "title": "Every MCP Admin account now sees the whole tool catalog, and with the log permissions the logs of all projects"
-    },
-    {
-      "title": "HTTP Tool: a header host without a scheme means https on port 443; write http://host:80 for plain http"
-    },
-    {
-      "title": "The server listens on 127.0.0.1 only (Cloudflare Tunnel); the Update Folder is removed"
-    },
-    {
-      "title": "Disabling an account ends its tokens: connect the client again after you enable it"
-    },
-    {
-      "title": "PowerShell tools can have their own time limit"
+      "title": "The Time Limit field of a tool is a narrow number field"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-29T11:03:48Z",
+  "publishedAt": "2026-12-29T11:32:35Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "97024565ed4da3eed6535f30f2bb1da06b4fb0300610d1fc598602fd35b4d071",
-    "count": 216
+    "sha256": "5a69b2f48fb8c6f0bc269b349ce4d3b1e3249c4e744ffd3c55447342023e756a",
+    "count": 217
   },
-  "releaseSequence": 216,
+  "releaseSequence": 217,
   "released": "2026-12-29",
   "schemaVersion": 1,
-  "version": "0.3.233"
+  "version": "0.3.234"
 }

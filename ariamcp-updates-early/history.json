@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.234",
+      "released": "2026-12-29",
+      "notes": [
+        {
+          "title": "The Time Limit field of a tool is a narrow number field"
+        }
+      ]
+    },
+    {
       "version": "0.3.233",
       "released": "2026-12-29",
       "notes": [
