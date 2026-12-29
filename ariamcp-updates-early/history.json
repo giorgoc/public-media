@@ -2,6 +2,30 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.233",
+      "released": "2026-12-29",
+      "notes": [
+        {
+          "title": "Security fixes: select_query, PowerShell tools, File System tools, HTTP Tools, logs, Change Requests, network and updates"
+        },
+        {
+          "title": "Every MCP Admin account now sees the whole tool catalog, and with the log permissions the logs of all projects"
+        },
+        {
+          "title": "HTTP Tool: a header host without a scheme means https on port 443; write http://host:80 for plain http"
+        },
+        {
+          "title": "The server listens on 127.0.0.1 only (Cloudflare Tunnel); the Update Folder is removed"
+        },
+        {
+          "title": "Disabling an account ends its tokens: connect the client again after you enable it"
+        },
+        {
+          "title": "PowerShell tools can have their own time limit"
+        }
+      ]
+    },
+    {
       "version": "0.3.232",
       "released": "2026-12-28",
       "notes": [
