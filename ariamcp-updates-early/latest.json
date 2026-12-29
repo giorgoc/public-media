@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.235/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21720394,
-      "sha256": "cbd972cdb69d0f7bc77ed34e785f9a926b9972af25fabb3305013c0fea9bd4cf",
+      "file": "releases/0.3.236/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21752889,
+      "sha256": "6582dd238bc98a15d6054b9014c430cd374bab6a6a6d1e0070dd287533fdabee",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.235/AriaMCP-Setup.exe",
-      "sizeBytes": 16478372,
-      "sha256": "7a7d3c56a9dfc9bb101f9a40e9fddbec3ac0da7acefedbc8220dc3f2c1c6b19f"
+      "file": "releases/0.3.236/AriaMCP-Setup.exe",
+      "sizeBytes": 16487913,
+      "sha256": "25d0921b2744a8f8edf2052a6a9ebe83f6d8be96806a0c46e1c1783ccfc6209e"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.235/AriaMCP-Portable.zip",
-      "sizeBytes": 20952230,
-      "sha256": "cee41b5126449d08b09babc5508174c327991f29a3861b1c4ec2fefd0681a265"
+      "file": "releases/0.3.236/AriaMCP-Portable.zip",
+      "sizeBytes": 20550914,
+      "sha256": "a35899bb18282de814b59a876e2db06acafbfd4115eeb659950b3d0900c655f8"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.235",
+      "released": "2026-12-29",
+      "notes": [
+        {
+          "title": "Groundwork for locking the data folder (not switched on)"
+        }
+      ]
+    },
     {
       "version": "0.3.234",
       "released": "2026-12-29",
@@ -217,31 +226,22 @@
           "title": "HTTP Tools reach any public address: no domain list is needed. A header of the server is sent only to the hosts it names."
         }
       ]
-    },
-    {
-      "version": "0.3.215",
-      "released": "2026-12-25",
-      "notes": [
-        {
-          "title": "Applications and professions are managed in My Apps: new right-click menus and Submit to Marketplace. The Marketplace installs, updates, opens and uninstalls."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Groundwork for locking the data folder (not switched on)"
+      "title": "PowerShell tools: new Execution tab (Limited or Admin Runner). The separate Admin Runner service is not built yet."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-29T12:47:15Z",
+  "publishedAt": "2026-12-29T17:15:15Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "e4b5ea61a9bcb53f8010bf7919ce56a6b9995ce7beda6900191bc7fde7c2d06e",
-    "count": 218
+    "sha256": "5b7bea313c0fac3afcb666b72d2c897f34fc66229a51990dc1fecb30b8da31a4",
+    "count": 219
   },
-  "releaseSequence": 218,
+  "releaseSequence": 219,
   "released": "2026-12-29",
   "schemaVersion": 1,
-  "version": "0.3.235"
+  "version": "0.3.236"
 }

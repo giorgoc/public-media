@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.236",
+      "released": "2026-12-29",
+      "notes": [
+        {
+          "title": "PowerShell tools: new Execution tab (Limited or Admin Runner). The separate Admin Runner service is not built yet."
+        }
+      ]
+    },
+    {
       "version": "0.3.235",
       "released": "2026-12-29",
       "notes": [
