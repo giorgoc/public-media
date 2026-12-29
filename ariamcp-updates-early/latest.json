@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.234/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21712122,
-      "sha256": "ee8483f3b10916c58f7829dce43c5b7dcee3e95aaca9b8d15ac3c11b278ee027",
+      "file": "releases/0.3.235/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21720394,
+      "sha256": "cbd972cdb69d0f7bc77ed34e785f9a926b9972af25fabb3305013c0fea9bd4cf",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.234/AriaMCP-Setup.exe",
-      "sizeBytes": 16439469,
-      "sha256": "7c644f83eb8391c831257156b5f3c6c837b3ba97e85d4007c49f26939445d19b"
+      "file": "releases/0.3.235/AriaMCP-Setup.exe",
+      "sizeBytes": 16478372,
+      "sha256": "7a7d3c56a9dfc9bb101f9a40e9fddbec3ac0da7acefedbc8220dc3f2c1c6b19f"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.234/AriaMCP-Portable.zip",
-      "sizeBytes": 20892669,
-      "sha256": "97917bf6252fe90c70ee6aabb3d40f99485a2303dd64e491625454a5098ac94d"
+      "file": "releases/0.3.235/AriaMCP-Portable.zip",
+      "sizeBytes": 20952230,
+      "sha256": "cee41b5126449d08b09babc5508174c327991f29a3861b1c4ec2fefd0681a265"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.234",
+      "released": "2026-12-29",
+      "notes": [
+        {
+          "title": "The Time Limit field of a tool is a narrow number field"
+        }
+      ]
+    },
     {
       "version": "0.3.233",
       "released": "2026-12-29",
@@ -217,31 +226,22 @@
           "title": "Applications and professions are managed in My Apps: new right-click menus and Submit to Marketplace. The Marketplace installs, updates, opens and uninstalls."
         }
       ]
-    },
-    {
-      "version": "0.3.214",
-      "released": "2026-12-24",
-      "notes": [
-        {
-          "title": "New Windows icon: the A of the AriaMCP wordmark. MCP Admin in the Marketplace shows the flat A."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "The Time Limit field of a tool is a narrow number field"
+      "title": "Groundwork for locking the data folder (not switched on)"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-29T11:32:35Z",
+  "publishedAt": "2026-12-29T12:47:15Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "5a69b2f48fb8c6f0bc269b349ce4d3b1e3249c4e744ffd3c55447342023e756a",
-    "count": 217
+    "sha256": "e4b5ea61a9bcb53f8010bf7919ce56a6b9995ce7beda6900191bc7fde7c2d06e",
+    "count": 218
   },
-  "releaseSequence": 217,
+  "releaseSequence": 218,
   "released": "2026-12-29",
   "schemaVersion": 1,
-  "version": "0.3.234"
+  "version": "0.3.235"
 }

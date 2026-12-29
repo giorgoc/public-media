@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.235",
+      "released": "2026-12-29",
+      "notes": [
+        {
+          "title": "Groundwork for locking the data folder (not switched on)"
+        }
+      ]
+    },
+    {
       "version": "0.3.234",
       "released": "2026-12-29",
       "notes": [
