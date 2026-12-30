@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.241/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21813753,
-      "sha256": "8925860589cc2e81d1aa05497d28494e888e8c0089bc5bf8bd0e96966df764fe",
+      "file": "releases/0.3.242/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21775060,
+      "sha256": "70bd81339c69c7f9fc97304b6e6bb592b378259c80b9e89de2b62366cb9da990",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.241/AriaMCP-Setup.exe",
-      "sizeBytes": 16527729,
-      "sha256": "56160d5abbaab90a127dd22800437c0ef08c63675606f772045ab842991626ff"
+      "file": "releases/0.3.242/AriaMCP-Setup.exe",
+      "sizeBytes": 16522570,
+      "sha256": "268c01cac4c71f9989771302264d067ea0c47951ec809050b1aae7fe4e430460"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.241/AriaMCP-Portable.zip",
-      "sizeBytes": 20617734,
-      "sha256": "d37b7221e27af58aa662a2383d9df1214d8c3a31f05afc13c2dab3e3874c399a"
+      "file": "releases/0.3.242/AriaMCP-Portable.zip",
+      "sizeBytes": 20604174,
+      "sha256": "81bf4bd3b6e072ceb55b7d4b124c60448a0b22097599368d88f5e5aef8df1f99"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.241",
+      "released": "2026-12-30",
+      "notes": [
+        {
+          "title": "Requests per Agent: the busiest bar is never full (stepped scale, bars animate)."
+        }
+      ]
+    },
     {
       "version": "0.3.240",
       "released": "2026-12-30",
@@ -217,31 +226,22 @@
           "title": "SQL Server|Run Test of select_query works again when the Windows service is installed."
         }
       ]
-    },
-    {
-      "version": "0.3.221",
-      "released": "2026-12-25",
-      "notes": [
-        {
-          "title": "Managed Instances removed"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Requests per Agent: the busiest bar is never full (stepped scale, bars animate)."
+      "title": "Categories removed (a backup is kept in the data folder); tags can be created inside the tool and Academy editors; Settings \u003e Tags shows ten per page."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-30T20:13:20Z",
+  "publishedAt": "2026-12-30T21:16:24Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "efde2718a6b948fcdfe47375a2b6b4798eb1837efa22e45e3fa4a6f7934c38e8",
-    "count": 224
+    "sha256": "dee09de6f3f187d07ba22c7c5e7ef63ceae56dc3eaf2a2eebb87caeb03a7e6b8",
+    "count": 225
   },
-  "releaseSequence": 224,
+  "releaseSequence": 225,
   "released": "2026-12-30",
   "schemaVersion": 1,
-  "version": "0.3.241"
+  "version": "0.3.242"
 }

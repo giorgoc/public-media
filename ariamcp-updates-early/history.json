@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.242",
+      "released": "2026-12-30",
+      "notes": [
+        {
+          "title": "Categories removed (a backup is kept in the data folder); tags can be created inside the tool and Academy editors; Settings \u003e Tags shows ten per page."
+        }
+      ]
+    },
+    {
       "version": "0.3.241",
       "released": "2026-12-30",
       "notes": [
