@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.240/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21791927,
-      "sha256": "8e16bb4aaf374110768f380d9e9e44796dfd17499ba5a30431601f76ef1d2a7d",
+      "file": "releases/0.3.241/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21813753,
+      "sha256": "8925860589cc2e81d1aa05497d28494e888e8c0089bc5bf8bd0e96966df764fe",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.240/AriaMCP-Setup.exe",
-      "sizeBytes": 16527337,
-      "sha256": "28bac4d94e295740e88e3ecc2248a671135f45bf73c50e442b7caa9a770ef870"
+      "file": "releases/0.3.241/AriaMCP-Setup.exe",
+      "sizeBytes": 16527729,
+      "sha256": "56160d5abbaab90a127dd22800437c0ef08c63675606f772045ab842991626ff"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.240/AriaMCP-Portable.zip",
-      "sizeBytes": 20617914,
-      "sha256": "916e26a25985d0a293b5f116263ed553d92cbcbb8ae7cf6d759593b67a875552"
+      "file": "releases/0.3.241/AriaMCP-Portable.zip",
+      "sizeBytes": 20617734,
+      "sha256": "d37b7221e27af58aa662a2383d9df1214d8c3a31f05afc13c2dab3e3874c399a"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.240",
+      "released": "2026-12-30",
+      "notes": [
+        {
+          "title": "Dashboard: wider terminal and Requests per Agent. Academy calls follow the Tool Call Limit."
+        }
+      ]
+    },
     {
       "version": "0.3.239",
       "released": "2026-12-30",
@@ -217,31 +226,22 @@
           "title": "Managed Instances removed"
         }
       ]
-    },
-    {
-      "version": "0.3.220",
-      "released": "2026-12-25",
-      "notes": [
-        {
-          "title": "A sharper application icon"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Dashboard: wider terminal and Requests per Agent. Academy calls follow the Tool Call Limit."
+      "title": "Requests per Agent: the busiest bar is never full (stepped scale, bars animate)."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-30T16:52:19Z",
+  "publishedAt": "2026-12-30T20:13:20Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "4be6e069116cab8e913946e3109c85a34ec1463e5484f4e8e8d0f5deb80699f9",
-    "count": 223
+    "sha256": "efde2718a6b948fcdfe47375a2b6b4798eb1837efa22e45e3fa4a6f7934c38e8",
+    "count": 224
   },
-  "releaseSequence": 223,
+  "releaseSequence": 224,
   "released": "2026-12-30",
   "schemaVersion": 1,
-  "version": "0.3.240"
+  "version": "0.3.241"
 }

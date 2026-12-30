@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.241",
+      "released": "2026-12-30",
+      "notes": [
+        {
+          "title": "Requests per Agent: the busiest bar is never full (stepped scale, bars animate)."
+        }
+      ]
+    },
+    {
       "version": "0.3.240",
       "released": "2026-12-30",
       "notes": [
