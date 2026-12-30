@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.239",
+      "released": "2026-12-30",
+      "notes": [
+        {
+          "title": "UI batch: variables dialog, automatic environment dependencies, narrower dialogs, untested status, and more."
+        }
+      ]
+    },
+    {
       "version": "0.3.238",
       "released": "2026-12-29",
       "notes": [

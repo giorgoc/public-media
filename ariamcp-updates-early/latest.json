@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.238/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21753845,
-      "sha256": "59f04606f6c063907ac845867f7ace3ad34db50ab23dd4dd9352765c506c61f7",
+      "file": "releases/0.3.239/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21809332,
+      "sha256": "51b0fb1a8bbfcb07e6a802fd7b2eb1bf737add58a4d8a04d07c98345bbd80222",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.238/AriaMCP-Setup.exe",
-      "sizeBytes": 16502184,
-      "sha256": "779299306d17585939dbabcf977d85a4c3e359b41c9a7a457de8b22e358d7fa1"
+      "file": "releases/0.3.239/AriaMCP-Setup.exe",
+      "sizeBytes": 16527209,
+      "sha256": "bd887e40260157c9e38c62d2ca7dffe3527356c84e4f690bc67db9b170dd5a71"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.238/AriaMCP-Portable.zip",
-      "sizeBytes": 20583209,
-      "sha256": "2bb465d0fb95280e3371493030644fb96f270caef2b72aa8a25f5f0ea304af1e"
+      "file": "releases/0.3.239/AriaMCP-Portable.zip",
+      "sizeBytes": 20616201,
+      "sha256": "111f14d43a3289e3803160a64c36acb173debd357b7b898e92911dc7ccff0721"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.238",
+      "released": "2026-12-29",
+      "notes": [
+        {
+          "title": "No second approval for Admin Runner tools, two runner cards in Settings \u003e Service, Execution column and filter in My Apps."
+        }
+      ]
+    },
     {
       "version": "0.3.237",
       "released": "2026-12-29",
@@ -217,31 +226,22 @@
           "title": "Security|Allowed Domains under Settings \u003e Security (off by default). Agents can ask for a domain and may propose any tool."
         }
       ]
-    },
-    {
-      "version": "0.3.218",
-      "released": "2026-12-25",
-      "notes": [
-        {
-          "title": "Marketplace|Installed apps and professions are switched on and follow their publisher by themselves. New Publisher Mode under Settings \u003e General."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "No second approval for Admin Runner tools, two runner cards in Settings \u003e Service, Execution column and filter in My Apps."
+      "title": "UI batch: variables dialog, automatic environment dependencies, narrower dialogs, untested status, and more."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-29T21:09:02Z",
+  "publishedAt": "2026-12-30T15:45:10Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "5696d74ba390f292ed45efde2f5313d80dc180bdc341d3972defb9c030444626",
-    "count": 221
+    "sha256": "5098256a351e45244ff9553a4f5ecfb4986245faf5306f562075a36635cb429c",
+    "count": 222
   },
-  "releaseSequence": 221,
-  "released": "2026-12-29",
+  "releaseSequence": 222,
+  "released": "2026-12-30",
   "schemaVersion": 1,
-  "version": "0.3.238"
+  "version": "0.3.239"
 }
