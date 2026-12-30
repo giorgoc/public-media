@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.240",
+      "released": "2026-12-30",
+      "notes": [
+        {
+          "title": "Dashboard: wider terminal and Requests per Agent. Academy calls follow the Tool Call Limit."
+        }
+      ]
+    },
+    {
       "version": "0.3.239",
       "released": "2026-12-30",
       "notes": [

@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.239/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21809332,
-      "sha256": "51b0fb1a8bbfcb07e6a802fd7b2eb1bf737add58a4d8a04d07c98345bbd80222",
+      "file": "releases/0.3.240/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21791927,
+      "sha256": "8e16bb4aaf374110768f380d9e9e44796dfd17499ba5a30431601f76ef1d2a7d",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.239/AriaMCP-Setup.exe",
-      "sizeBytes": 16527209,
-      "sha256": "bd887e40260157c9e38c62d2ca7dffe3527356c84e4f690bc67db9b170dd5a71"
+      "file": "releases/0.3.240/AriaMCP-Setup.exe",
+      "sizeBytes": 16527337,
+      "sha256": "28bac4d94e295740e88e3ecc2248a671135f45bf73c50e442b7caa9a770ef870"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.239/AriaMCP-Portable.zip",
-      "sizeBytes": 20616201,
-      "sha256": "111f14d43a3289e3803160a64c36acb173debd357b7b898e92911dc7ccff0721"
+      "file": "releases/0.3.240/AriaMCP-Portable.zip",
+      "sizeBytes": 20617914,
+      "sha256": "916e26a25985d0a293b5f116263ed553d92cbcbb8ae7cf6d759593b67a875552"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.239",
+      "released": "2026-12-30",
+      "notes": [
+        {
+          "title": "UI batch: variables dialog, automatic environment dependencies, narrower dialogs, untested status, and more."
+        }
+      ]
+    },
     {
       "version": "0.3.238",
       "released": "2026-12-29",
@@ -217,31 +226,22 @@
           "title": "A sharper application icon"
         }
       ]
-    },
-    {
-      "version": "0.3.219",
-      "released": "2026-12-25",
-      "notes": [
-        {
-          "title": "Security|Allowed Domains under Settings \u003e Security (off by default). Agents can ask for a domain and may propose any tool."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "UI batch: variables dialog, automatic environment dependencies, narrower dialogs, untested status, and more."
+      "title": "Dashboard: wider terminal and Requests per Agent. Academy calls follow the Tool Call Limit."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-30T15:45:10Z",
+  "publishedAt": "2026-12-30T16:52:19Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "5098256a351e45244ff9553a4f5ecfb4986245faf5306f562075a36635cb429c",
-    "count": 222
+    "sha256": "4be6e069116cab8e913946e3109c85a34ec1463e5484f4e8e8d0f5deb80699f9",
+    "count": 223
   },
-  "releaseSequence": 222,
+  "releaseSequence": 223,
   "released": "2026-12-30",
   "schemaVersion": 1,
-  "version": "0.3.239"
+  "version": "0.3.240"
 }
