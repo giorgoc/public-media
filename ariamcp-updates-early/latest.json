@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.242/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21775060,
-      "sha256": "70bd81339c69c7f9fc97304b6e6bb592b378259c80b9e89de2b62366cb9da990",
+      "file": "releases/0.3.243/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21788127,
+      "sha256": "65178915e6e92bceba6225815b948c06e9ed8e355470dca46647ac2a56346663",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.242/AriaMCP-Setup.exe",
-      "sizeBytes": 16522570,
-      "sha256": "268c01cac4c71f9989771302264d067ea0c47951ec809050b1aae7fe4e430460"
+      "file": "releases/0.3.243/AriaMCP-Setup.exe",
+      "sizeBytes": 16523829,
+      "sha256": "06290a8e79b1e12b3f6275712c99c9a5577aebe1b6ae4973e9e669d523d303ca"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.242/AriaMCP-Portable.zip",
-      "sizeBytes": 20604174,
-      "sha256": "81bf4bd3b6e072ceb55b7d4b124c60448a0b22097599368d88f5e5aef8df1f99"
+      "file": "releases/0.3.243/AriaMCP-Portable.zip",
+      "sizeBytes": 20613423,
+      "sha256": "ed8771b86f12dc32caeff9ae67b14aed153a831a2cc906e6a5790b21e2e8ffb4"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.242",
+      "released": "2026-12-30",
+      "notes": [
+        {
+          "title": "Categories removed (a backup is kept in the data folder); tags can be created inside the tool and Academy editors; Settings \u003e Tags shows ten per page."
+        }
+      ]
+    },
     {
       "version": "0.3.241",
       "released": "2026-12-30",
@@ -217,31 +226,22 @@
           "title": "Consistent layout and help icons on every screen, filters in a right drawer, sortable columns, Markdown Preview inside the field, Claude client type, Allowed Outbound Domains and Allow IP List; Private Destinations removed."
         }
       ]
-    },
-    {
-      "version": "0.3.222",
-      "released": "2026-12-25",
-      "notes": [
-        {
-          "title": "SQL Server|Run Test of select_query works again when the Windows service is installed."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Categories removed (a backup is kept in the data folder); tags can be created inside the tool and Academy editors; Settings \u003e Tags shows ten per page."
+      "title": "Installed toolkits show right after start; agent colours; all agents on the Dashboard; read-only login help in Add Connection; lowercase tags; wider Marketplace cards; Show Tree View removed."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-30T21:16:24Z",
+  "publishedAt": "2026-12-31T08:56:13Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "dee09de6f3f187d07ba22c7c5e7ef63ceae56dc3eaf2a2eebb87caeb03a7e6b8",
-    "count": 225
+    "sha256": "c0871e78d1b732880f6d01403e0d46382d98a0d081e23c632662528f7f3d2c47",
+    "count": 226
   },
-  "releaseSequence": 225,
-  "released": "2026-12-30",
+  "releaseSequence": 226,
+  "released": "2026-12-31",
   "schemaVersion": 1,
-  "version": "0.3.242"
+  "version": "0.3.243"
 }

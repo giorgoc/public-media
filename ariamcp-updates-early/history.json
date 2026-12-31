@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.243",
+      "released": "2026-12-31",
+      "notes": [
+        {
+          "title": "Installed toolkits show right after start; agent colours; all agents on the Dashboard; read-only login help in Add Connection; lowercase tags; wider Marketplace cards; Show Tree View removed."
+        }
+      ]
+    },
+    {
       "version": "0.3.242",
       "released": "2026-12-30",
       "notes": [
