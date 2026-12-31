@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.243/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21788127,
-      "sha256": "65178915e6e92bceba6225815b948c06e9ed8e355470dca46647ac2a56346663",
+      "file": "releases/0.3.244/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21824112,
+      "sha256": "9553b9b80a311a4cba17aeea198ba25bd7b9e2c03064ae295229ca5e6d20bd9d",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.243/AriaMCP-Setup.exe",
-      "sizeBytes": 16523829,
-      "sha256": "06290a8e79b1e12b3f6275712c99c9a5577aebe1b6ae4973e9e669d523d303ca"
+      "file": "releases/0.3.244/AriaMCP-Setup.exe",
+      "sizeBytes": 16526283,
+      "sha256": "73ea05d2a1b37924a3011134c6508f9a39fb0fca77a7a683837ef0f9766c5961"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.243/AriaMCP-Portable.zip",
-      "sizeBytes": 20613423,
-      "sha256": "ed8771b86f12dc32caeff9ae67b14aed153a831a2cc906e6a5790b21e2e8ffb4"
+      "file": "releases/0.3.244/AriaMCP-Portable.zip",
+      "sizeBytes": 20614665,
+      "sha256": "3963efbebf67a604929fb68618ebee4736bd095dea67d0e564d4244a36c28d41"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.243",
+      "released": "2026-12-31",
+      "notes": [
+        {
+          "title": "Installed toolkits show right after start; agent colours; all agents on the Dashboard; read-only login help in Add Connection; lowercase tags; wider Marketplace cards; Show Tree View removed."
+        }
+      ]
+    },
     {
       "version": "0.3.242",
       "released": "2026-12-30",
@@ -217,31 +226,22 @@
           "title": "The Documentation of a tool has vertical subtabs."
         }
       ]
-    },
-    {
-      "version": "0.3.223",
-      "released": "2026-12-25",
-      "notes": [
-        {
-          "title": "Consistent layout and help icons on every screen, filters in a right drawer, sortable columns, Markdown Preview inside the field, Claude client type, Allowed Outbound Domains and Allow IP List; Private Destinations removed."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Installed toolkits show right after start; agent colours; all agents on the Dashboard; read-only login help in Add Connection; lowercase tags; wider Marketplace cards; Show Tree View removed."
+      "title": "Agent colour dropdown with 39 colours; initials on the Agents page; the Dashboard keeps the colour of offline agents; revisions as cards; roomier Tool Library."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-31T08:56:13Z",
+  "publishedAt": "2026-12-31T09:44:54Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "c0871e78d1b732880f6d01403e0d46382d98a0d081e23c632662528f7f3d2c47",
-    "count": 226
+    "sha256": "d2266e28d5bcec3e91ef6c483de7e7f022c1a70008c82b37a45d9e35c2cdd88f",
+    "count": 227
   },
-  "releaseSequence": 226,
+  "releaseSequence": 227,
   "released": "2026-12-31",
   "schemaVersion": 1,
-  "version": "0.3.243"
+  "version": "0.3.244"
 }

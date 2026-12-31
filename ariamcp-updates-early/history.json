@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.244",
+      "released": "2026-12-31",
+      "notes": [
+        {
+          "title": "Agent colour dropdown with 39 colours; initials on the Agents page; the Dashboard keeps the colour of offline agents; revisions as cards; roomier Tool Library."
+        }
+      ]
+    },
+    {
       "version": "0.3.243",
       "released": "2026-12-31",
       "notes": [
