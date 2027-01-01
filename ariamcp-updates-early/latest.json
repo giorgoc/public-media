@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.244/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21824112,
-      "sha256": "9553b9b80a311a4cba17aeea198ba25bd7b9e2c03064ae295229ca5e6d20bd9d",
+      "file": "releases/0.3.245/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21893814,
+      "sha256": "12e4c85b3fc9d54784e8241e5a06e654c0b389f09a51dc720f63e35d6a4aa7f0",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.244/AriaMCP-Setup.exe",
-      "sizeBytes": 16526283,
-      "sha256": "73ea05d2a1b37924a3011134c6508f9a39fb0fca77a7a683837ef0f9766c5961"
+      "file": "releases/0.3.245/AriaMCP-Setup.exe",
+      "sizeBytes": 16569681,
+      "sha256": "949e5a4e50a69c1a8657854cf25e1be9d2f92e8140dc9bf84a03a859e83a3001"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.244/AriaMCP-Portable.zip",
-      "sizeBytes": 20614665,
-      "sha256": "3963efbebf67a604929fb68618ebee4736bd095dea67d0e564d4244a36c28d41"
+      "file": "releases/0.3.245/AriaMCP-Portable.zip",
+      "sizeBytes": 21081164,
+      "sha256": "df6ce982753c77e88c5ddfc04a088168258d8314ae018f64bc7a5a2ef52e8672"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.244",
+      "released": "2026-12-31",
+      "notes": [
+        {
+          "title": "Agent colour dropdown with 39 colours; initials on the Agents page; the Dashboard keeps the colour of offline agents; revisions as cards; roomier Tool Library."
+        }
+      ]
+    },
     {
       "version": "0.3.243",
       "released": "2026-12-31",
@@ -217,31 +226,22 @@
           "title": "Permitted Professions and Specialties are visible even when empty."
         }
       ]
-    },
-    {
-      "version": "0.3.224",
-      "released": "2026-12-26",
-      "notes": [
-        {
-          "title": "The Documentation of a tool has vertical subtabs."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Agent colour dropdown with 39 colours; initials on the Agents page; the Dashboard keeps the colour of offline agents; revisions as cards; roomier Tool Library."
+      "title": "Nuke Control: temporary full PowerShell access for one agent, opened with a token signed on your phone, with a Kill Switch (Settings \u003e Nuke Control)"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2026-12-31T09:44:54Z",
+  "publishedAt": "2027-01-01T00:20:11Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "d2266e28d5bcec3e91ef6c483de7e7f022c1a70008c82b37a45d9e35c2cdd88f",
-    "count": 227
+    "sha256": "ba6e5d50d296d4500060372e47120d460cb2f15e075b6f991198399d36d136af",
+    "count": 228
   },
-  "releaseSequence": 227,
-  "released": "2026-12-31",
+  "releaseSequence": 228,
+  "released": "2027-01-01",
   "schemaVersion": 1,
-  "version": "0.3.244"
+  "version": "0.3.245"
 }

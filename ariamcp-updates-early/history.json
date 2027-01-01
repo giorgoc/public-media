@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.245",
+      "released": "2027-01-01",
+      "notes": [
+        {
+          "title": "Nuke Control: temporary full PowerShell access for one agent, opened with a token signed on your phone, with a Kill Switch (Settings \u003e Nuke Control)"
+        }
+      ]
+    },
+    {
       "version": "0.3.244",
       "released": "2026-12-31",
       "notes": [
