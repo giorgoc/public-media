@@ -37,12 +37,17 @@
 
   <section id="view-settings" class="view" hidden>
     <header><span></span><h1>Settings</h1></header>
+    <h2>General</h2>
     <div class="group">
       <label class="row"><span>Your name</span><input id="phone-name" maxlength="40" placeholder="Name" autocomplete="name"></label>
     </div>
-    <p class="note">The name that the server shows when this phone is added.</p>
-    <div id="key" class="group" hidden>
-      <button id="forget" type="button" class="row destructive">Forget Key</button>
+    <h2>Keys</h2>
+    <div class="group">
+      <div class="row"><span>Phone Key</span><button id="forget" type="button" class="do red" hidden>Forget</button><span id="no-key" class="none">Not created</span></div>
+    </div>
+    <h2>Share</h2>
+    <div class="group">
+      <div class="row"><span>Register Key to Server</span><button id="register-key" type="button" class="do">Scan</button></div>
     </div>
   </section>
 

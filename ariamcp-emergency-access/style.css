@@ -24,7 +24,9 @@ button:active { opacity: .55; }
 .row span { white-space: nowrap; }
 .row.chevron::after { content: "\203A"; color: var(--muted); font-size: 22px; }
 .row.action { color: var(--tint); }
-.row.destructive { color: var(--red); justify-content: center; }
+.row .do { color: var(--tint); font-weight: 600; padding: 6px 0 6px 12px; }
+.row .do.red { color: var(--red); }
+.row .none { color: var(--muted); }
 .row .name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 .sign { color: #fff; background: var(--tint); border-radius: 16px; padding: 5px 14px; font-size: 15px; font-weight: 600; white-space: nowrap; }
 /* a row that slides left to show Delete */
