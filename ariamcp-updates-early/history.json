@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.249",
+      "released": "2027-01-01",
+      "notes": [
+        {
+          "title": "Nuke Access is now Emergency Access. Add a server to the phone with its camera; the phone button is Authorize. Needs phone page 1.6 at the new address."
+        }
+      ]
+    },
+    {
       "version": "0.3.247",
       "released": "2027-01-01",
       "notes": [

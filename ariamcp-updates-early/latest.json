@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.247/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21899618,
-      "sha256": "80589b706b5a78f5ba9fba0ba27937492efa1322e666023fb3cc948c1b331a5d",
+      "file": "releases/0.3.249/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21892047,
+      "sha256": "3a8e526553f38c0e120fb8d52a960dff76d3b9c0d99e490bcfe1ecd5be529839",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.247/AriaMCP-Setup.exe",
-      "sizeBytes": 16574851,
-      "sha256": "64cd3111d11c96615e4811fb670dda3523523543a8542a822822cac375641455"
+      "file": "releases/0.3.249/AriaMCP-Setup.exe",
+      "sizeBytes": 16578157,
+      "sha256": "177114dfaf5d28f749f1d546dcf16377beab23b2af8addd3f02eb5f3e9579659"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.247/AriaMCP-Portable.zip",
-      "sizeBytes": 21084295,
-      "sha256": "1dfc2a187238d223abca3e6487729bfd41f8c9c8cc6516054e03b4f2ac56e7b3"
+      "file": "releases/0.3.249/AriaMCP-Portable.zip",
+      "sizeBytes": 21087998,
+      "sha256": "0424c79e3a416b7dd9f9bae9647e34ea00bf739212b8aa3d9af70e01c58970d4"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.247",
+      "released": "2027-01-01",
+      "notes": [
+        {
+          "title": "Nuke Access is approved on the phone: no token to paste into the chat"
+        }
+      ]
+    },
     {
       "version": "0.3.246",
       "released": "2027-01-01",
@@ -217,31 +226,22 @@
           "title": "The catalogs are refreshed also in Publisher Mode"
         }
       ]
-    },
-    {
-      "version": "0.3.227",
-      "released": "2026-12-26",
-      "notes": [
-        {
-          "title": "Test Connection from the list of Connections works; Toolkit opens again when there are no tools; the search drawer stays open when the list refreshes; review badges no longer hide a tool name"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Nuke Access is approved on the phone: no token to paste into the chat"
+      "title": "Nuke Access is now Emergency Access. Add a server to the phone with its camera; the phone button is Authorize. Needs phone page 1.6 at the new address."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2027-01-01T09:15:49Z",
+  "publishedAt": "2027-01-01T17:43:27Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "0d18a611ad3a42f3766dcdade13787a5fc30893fa7cba70d7e78d77a732c6a7b",
-    "count": 230
+    "sha256": "9b716fdb1d691fa992474278a3f570d134ac486750d7cdc33aa416b7ee87b9d5",
+    "count": 231
   },
-  "releaseSequence": 230,
+  "releaseSequence": 231,
   "released": "2027-01-01",
   "schemaVersion": 1,
-  "version": "0.3.247"
+  "version": "0.3.249"
 }
