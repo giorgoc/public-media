@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.253/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21930941,
-      "sha256": "4aca6c435d08e1caf3d2a3f648194cf3afeec22a78c3afed754481cc2e2866a7",
+      "file": "releases/0.3.254/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21932320,
+      "sha256": "5d158ee34dca3ea7a44e0f745c965039ad07f26f88569fdf791830e8c4452987",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.253/AriaMCP-Setup.exe",
-      "sizeBytes": 16604675,
-      "sha256": "b8bce1492acb1c34b97e88a4b62571abe6bfaa8404b2554dc8beea413c7b9572"
+      "file": "releases/0.3.254/AriaMCP-Setup.exe",
+      "sizeBytes": 16600710,
+      "sha256": "d0ea3c83f28e1696358bbad2fce7cefcd58a8a98384b7e12b9ce727d0ad21545"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.253/AriaMCP-Portable.zip",
-      "sizeBytes": 21128357,
-      "sha256": "1bbea1599565a4cc836fff06557c6ff9500edf928d81a69950aeac7861289c95"
+      "file": "releases/0.3.254/AriaMCP-Portable.zip",
+      "sizeBytes": 21133686,
+      "sha256": "dd816ff918c2d46e15ae5c0aca656deb27c139f72852981b9a3b6080af9f24ee"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.253",
+      "released": "2027-01-01",
+      "notes": [
+        {
+          "title": "Emergency Access: push notification on the phone when an agent asks, Authorize only while it asks, My Agents on the phone. A click on its notification opens its own settings."
+        }
+      ]
+    },
     {
       "version": "0.3.252",
       "released": "2027-01-01",
@@ -214,31 +223,22 @@
           "title": "PowerShell tools can have their own time limit"
         }
       ]
-    },
-    {
-      "version": "0.3.232",
-      "released": "2026-12-28",
-      "notes": [
-        {
-          "title": "Test All records successful real runs as the test and sends test data; Update All for output examples; submenus level with their entry."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Emergency Access: push notification on the phone when an agent asks, Authorize only while it asks, My Agents on the phone. A click on its notification opens its own settings."
+      "title": "Audit Trail: search over all columns, Saved Filters tab, searchable Tool list, Emergency Access events. Emergency Access: App Keys and Agents as cards with search and Add."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2027-01-01T21:46:25Z",
+  "publishedAt": "2027-01-01T22:22:38Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "151403db9c7a3dc9b488b8d207170a7f78a108ef00091ed6c2388702ab1fb2b3",
-    "count": 235
+    "sha256": "7782023b6c4f069c79493a117eea6f3a74bf5c943621eb8fac7d1b1dd2731a65",
+    "count": 236
   },
-  "releaseSequence": 235,
+  "releaseSequence": 236,
   "released": "2027-01-01",
   "schemaVersion": 1,
-  "version": "0.3.253"
+  "version": "0.3.254"
 }

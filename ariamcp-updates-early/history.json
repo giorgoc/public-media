@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.254",
+      "released": "2027-01-01",
+      "notes": [
+        {
+          "title": "Audit Trail: search over all columns, Saved Filters tab, searchable Tool list, Emergency Access events. Emergency Access: App Keys and Agents as cards with search and Add."
+        }
+      ]
+    },
+    {
       "version": "0.3.253",
       "released": "2027-01-01",
       "notes": [
