@@ -111,3 +111,20 @@ html.oneui { --bg: #000; --card: #17171a; --text: #fafafa; --muted: #99999e; --l
 .oneui button.primary:not(:disabled) { background: var(--tint); }
 .oneui .alert { border-radius: 26px; }
 .oneui nav { border-top: 0; }
+/* a screen that opens over the Settings slides in from the right */
+@keyframes slide-in { from { transform: translateX(100%); } to { transform: none; } }
+.page:not([hidden]) { animation: slide-in .22s ease-out; }
+main { overflow-x: clip; }
+button.row { min-height: 48px; }
+.row .value { color: var(--muted); min-width: 0; overflow: hidden; text-overflow: ellipsis; margin-left: auto; }
+.row.chevron .value + * { margin: 0; }
+.row.centred { justify-content: center; }
+.row.centred::after { content: none; }
+.row.agent .name { display: flex; flex-direction: column; }
+.row.agent .agent-name, .row.agent .server-name { overflow: hidden; text-overflow: ellipsis; }
+.row.agent .server-name { font-size: 13px; color: var(--muted); }
+.row.agent { min-height: 64px; }
+.fingerprint { font-family: ui-monospace, Consolas, monospace; margin: 0 auto; letter-spacing: 1px; }
+#view-name .row input { text-align: left; color: var(--text); }
+.oneui .row.agent { min-height: 68px; }
+.oneui .row.centred { color: var(--tint); }

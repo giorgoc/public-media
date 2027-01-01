@@ -20,36 +20,64 @@
 <body>
 <div id="splash" aria-hidden="true"><img src="logo.svg" alt=""></div>
 <main>
-  <section id="view-servers" class="view">
-    <header><span></span><h1>My Servers</h1><button id="add-server" type="button" class="nav" aria-label="Add server">+</button></header>
-    <input id="search" type="search" placeholder="Search" aria-label="Search servers" autocomplete="off" autocapitalize="off">
-    <ul id="server-list" class="group"></ul>
-    <p id="no-servers" class="empty">No servers yet. Tap + to add one.</p>
-  </section>
-
-  <section id="view-server" class="view" hidden>
-    <header><button id="back" type="button" class="nav back" aria-label="Back to My Servers">&#8249; Back</button><h1 id="server-title"></h1><button id="add-agent" type="button" class="nav" aria-label="Add agent">+</button></header>
+  <section id="view-agents" class="view">
+    <header><span></span><h1>My Agents</h1><button id="add-agent" type="button" class="nav" aria-label="Add agent">+</button></header>
+    <input id="search" type="search" placeholder="Search" aria-label="Search agents" autocomplete="off" autocapitalize="off">
     <ul id="agent-list" class="group"></ul>
-    <p id="no-agents" class="empty">No agents yet. Tap + to add one.</p>
-    <p id="agent-note" class="note">Authorize only when you have asked the agent for Emergency Access.</p>
+    <p id="no-agents" class="empty">No agents yet. Tap + and scan the code of an agent.</p>
+    <p id="agent-note" class="note"></p>
     <p id="result" class="result" role="status" hidden></p>
   </section>
 
   <section id="view-settings" class="view" hidden>
     <header><span></span><h1>Settings</h1></header>
     <div class="group">
-      <label class="row"><span>Your name</span><input id="phone-name" maxlength="40" placeholder="Name" autocomplete="name"></label>
+      <button type="button" class="row chevron" data-page="name"><span>Your name</span><span id="name-value" class="value"></span></button>
     </div>
-    <p class="note">Shown on the server when this phone is added.</p>
-    <h2>Key</h2>
     <div class="group">
-      <div class="row"><span>Phone Key</span><span id="key-state" class="none"></span></div>
+      <button type="button" class="row chevron" data-page="key"><span>Device Key</span><span id="key-state" class="value"></span></button>
       <button id="register-key" type="button" class="row link">Register Key to Server</button>
     </div>
-    <p class="note">On the server press + Add Key, then scan its code.</p>
-    <div id="forget-group" class="group" hidden>
-      <button id="forget" type="button" class="row destructive">Forget Key</button>
+    <div class="group">
+      <button type="button" class="row chevron" data-page="servers"><span>Servers</span><span id="server-count" class="value"></span></button>
     </div>
+  </section>
+
+  <section id="view-name" class="view page" hidden>
+    <header><button type="button" class="nav back" aria-label="Back to Settings">&#8249; Back</button><h1>Your name</h1></header>
+    <div class="group">
+      <label class="row"><input id="phone-name" maxlength="40" placeholder="Name" autocomplete="name" aria-label="Your name"></label>
+    </div>
+    <p class="note">Shown on the server when this phone is added.</p>
+  </section>
+
+  <section id="view-key" class="view page" hidden>
+    <header><button type="button" class="nav back" aria-label="Back to Settings">&#8249; Back</button><h1>Device Key</h1></header>
+    <div id="key-none">
+      <p class="note">The key of this device authorizes Emergency Access. It never leaves the device.</p>
+      <div class="group"><button id="create-key" type="button" class="row link centred">Create Key</button></div>
+    </div>
+    <div id="key-made">
+      <div class="group"><div class="row"><span id="fingerprint" class="fingerprint"></span></div></div>
+      <p class="note">The server writes the same code when it adds this key.</p>
+      <div class="group"><button id="forget" type="button" class="row destructive">Forget Key</button></div>
+    </div>
+  </section>
+
+  <section id="view-servers" class="view page" hidden>
+    <header><button type="button" class="nav back" aria-label="Back to Settings">&#8249; Back</button><h1>Servers</h1></header>
+    <ul id="server-list" class="group"></ul>
+    <p id="no-servers" class="empty">No servers yet. A server is added when you scan one of its agents.</p>
+  </section>
+
+  <section id="view-server" class="view page" hidden>
+    <header><button type="button" class="nav back" aria-label="Back to Servers">&#8249; Back</button><h1 id="server-title"></h1></header>
+    <div class="group">
+      <div class="row"><span>Notifications</span><span id="notify-state" class="value"></span></div>
+      <button id="notify-on" type="button" class="row link">Turn on Notifications</button>
+    </div>
+    <p id="notify-note" class="note" role="status">You are told when an agent asks, and Authorize is shown only then.</p>
+    <div class="group"><button id="remove-server" type="button" class="row destructive">Remove Server</button></div>
   </section>
 
   <section id="view-about" class="view" hidden>
@@ -66,7 +94,7 @@
   <p id="message" role="alert"></p>
 </main>
 <div id="scanner" role="dialog" aria-labelledby="scan-title" hidden>
-  <header><button id="scan-cancel" type="button" class="nav back">Cancel</button><h1 id="scan-title">Add Server</h1></header>
+  <header><button id="scan-cancel" type="button" class="nav back">Cancel</button><h1 id="scan-title">Add Agent</h1></header>
   <p class="note">Point the camera at the code on the server.</p>
   <div class="camera"><video id="scan-video" playsinline muted></video></div>
   <p id="scan-note" class="note" role="alert"></p>
@@ -88,7 +116,7 @@
   </div>
 </div>
 <nav>
-  <button type="button" data-tab="servers"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg><span>My Servers</span></button>
+  <button type="button" data-tab="agents"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg><span>My Agents</span></button>
   <button type="button" data-tab="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><span>Settings</span></button>
   <button type="button" data-tab="about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/></svg><span>About</span></button>
 </nav>
