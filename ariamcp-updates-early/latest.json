@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.250/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21875305,
-      "sha256": "72f5d461d383a58b68ac0afb1f8d676e8f20d8369c5fb40ce8c9741fd228b800",
+      "file": "releases/0.3.251/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21901193,
+      "sha256": "15d7325faa3f5d603b76012c14404a639e668b301bc2bd98e49c35530fb3442f",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.250/AriaMCP-Setup.exe",
-      "sizeBytes": 16591022,
-      "sha256": "fc44849b5426eac1cd0d84bdd25b35537e6722d52f9e269e48aa5730c3bafcb9"
+      "file": "releases/0.3.251/AriaMCP-Setup.exe",
+      "sizeBytes": 16591853,
+      "sha256": "fb7f3eb1db4fa920dc4369f6bab06cdca351fc7557ac7c95e8aa7658175d8b8a"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.250/AriaMCP-Portable.zip",
-      "sizeBytes": 21110582,
-      "sha256": "51bb18b71abd3780318e2c3db4cb2a56210abef8e3345434d6d3c29bf2f18718"
+      "file": "releases/0.3.251/AriaMCP-Portable.zip",
+      "sizeBytes": 21110806,
+      "sha256": "e6ea2531604b9397ec1eda4a9e024632e233243fca1264b368ef674448d6e618"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.250",
+      "released": "2027-01-01",
+      "notes": [
+        {
+          "title": "Emergency Access: everything is set up by QR code; phones are accepted at the desktop and tied to agents; Settings and Logs; new phone app flow. Phones must be added again."
+        }
+      ]
+    },
     {
       "version": "0.3.249",
       "released": "2027-01-01",
@@ -214,31 +223,22 @@
           "title": "Marketplace cards show only the local version; cards of what is not installed are no longer dimmed"
         }
       ]
-    },
-    {
-      "version": "0.3.229",
-      "released": "2026-12-28",
-      "notes": [
-        {
-          "title": "Marketplace: menu beside Install or Open with Uninstall and Submit to Marketplace, also when not installed; no version on unsubmitted cards"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Emergency Access: everything is set up by QR code; phones are accepted at the desktop and tied to agents; Settings and Logs; new phone app flow. Phones must be added again."
+      "title": "The phone registers its key from its own Settings (Share, Register Key to Server); the Add Key dialog says so."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2027-01-01T19:13:12Z",
+  "publishedAt": "2027-01-01T19:54:33Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "ba5efdaeeae9db87bd91a587d75181081a21e5712470d54e438e2ebff263cf10",
-    "count": 232
+    "sha256": "1fbc1849be798226de0df6f633c4ddf6ac8660990a25c992036572fb4227de1d",
+    "count": 233
   },
-  "releaseSequence": 232,
+  "releaseSequence": 233,
   "released": "2027-01-01",
   "schemaVersion": 1,
-  "version": "0.3.250"
+  "version": "0.3.251"
 }

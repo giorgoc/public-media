@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.251",
+      "released": "2027-01-01",
+      "notes": [
+        {
+          "title": "The phone registers its key from its own Settings (Share, Register Key to Server); the Add Key dialog says so."
+        }
+      ]
+    },
+    {
       "version": "0.3.250",
       "released": "2027-01-01",
       "notes": [
