@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.251/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21901193,
-      "sha256": "15d7325faa3f5d603b76012c14404a639e668b301bc2bd98e49c35530fb3442f",
+      "file": "releases/0.3.252/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21901402,
+      "sha256": "5590c545224ad4deff2309e31c156e236e0487e09469db99cdf79c8802b27e28",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.251/AriaMCP-Setup.exe",
-      "sizeBytes": 16591853,
-      "sha256": "fb7f3eb1db4fa920dc4369f6bab06cdca351fc7557ac7c95e8aa7658175d8b8a"
+      "file": "releases/0.3.252/AriaMCP-Setup.exe",
+      "sizeBytes": 16589713,
+      "sha256": "bb051bf122a51e922c330d8df7febcd78d04420d39ee09f54ac1a9f9de2e00f3"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.251/AriaMCP-Portable.zip",
-      "sizeBytes": 21110806,
-      "sha256": "e6ea2531604b9397ec1eda4a9e024632e233243fca1264b368ef674448d6e618"
+      "file": "releases/0.3.252/AriaMCP-Portable.zip",
+      "sizeBytes": 21110914,
+      "sha256": "6b8289c4f1cd7edf09219898fe42b17582fd3d35b4162419e69ee9d2c0cb74ab"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.251",
+      "released": "2027-01-01",
+      "notes": [
+        {
+          "title": "The phone registers its key from its own Settings (Share, Register Key to Server); the Add Key dialog says so."
+        }
+      ]
+    },
     {
       "version": "0.3.250",
       "released": "2027-01-01",
@@ -214,31 +223,22 @@
           "title": "My Apps: the contents card stays in view beside a long tree"
         }
       ]
-    },
-    {
-      "version": "0.3.230",
-      "released": "2026-12-28",
-      "notes": [
-        {
-          "title": "Marketplace cards show only the local version; cards of what is not installed are no longer dimmed"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "The phone registers its key from its own Settings (Share, Register Key to Server); the Add Key dialog says so."
+      "title": "The Add Key dialog names the new place on the phone: Settings, Register Key to Server."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2027-01-01T19:54:33Z",
+  "publishedAt": "2027-01-01T19:59:33Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "1fbc1849be798226de0df6f633c4ddf6ac8660990a25c992036572fb4227de1d",
-    "count": 233
+    "sha256": "bb9cda8083139a79bb69e793e3dd6678a540b47c8c34954a7e4742f44f6c27f7",
+    "count": 234
   },
-  "releaseSequence": 233,
+  "releaseSequence": 234,
   "released": "2027-01-01",
   "schemaVersion": 1,
-  "version": "0.3.251"
+  "version": "0.3.252"
 }

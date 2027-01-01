@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.252",
+      "released": "2027-01-01",
+      "notes": [
+        {
+          "title": "The Add Key dialog names the new place on the phone: Settings, Register Key to Server."
+        }
+      ]
+    },
+    {
       "version": "0.3.251",
       "released": "2027-01-01",
       "notes": [
