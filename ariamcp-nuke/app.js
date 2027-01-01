@@ -11,7 +11,7 @@
   const unb64 = (text) => Uint8Array.from(atob(text.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
   const random = (n) => crypto.getRandomValues(new Uint8Array(n));
   const STORE = 'ariamcp-nuke';
-  const APP_VERSION = '1.1'; // version.json holds the same number: raise both, and the cache name in sw.js, with every change
+  const APP_VERSION = '1.2'; // version.json holds the same number: raise both, and the cache name in sw.js, with every change
   const RELEASES = 'https://raw.githubusercontent.com/giorgoc/public-media/main/';
   const load = () => { try { return JSON.parse(localStorage.getItem(STORE)) || {}; } catch { return {}; } };
   const save = (value) => localStorage.setItem(STORE, JSON.stringify(value));
@@ -194,7 +194,13 @@
   });
   $('phone-name').addEventListener('change', rename);
   $('update-app').addEventListener('click', update);
+  // A page cannot read the owner's name or the name given to the phone: only the kind of phone, and on Android its model.
+  async function deviceName() {
+    const model = (await navigator.userAgentData?.getHighEntropyValues(['model']).catch(() => null))?.model;
+    return model || /iPhone|iPad|Android|Windows|Mac/.exec(navigator.userAgent)?.[0] || '';
+  }
   $('phone-name').value = load().name || '';
+  if (!$('phone-name').value) deviceName().then((name) => { if (!$('phone-name').value) $('phone-name').value = name.slice(0, 40); });
   if (!load().credential) tab = 'settings'; // the first opening: the key is made there
   history.replaceState(null, '');
   if (!window.PublicKeyCredential) say('This browser cannot make a key. Open the page in Safari or Chrome.');
