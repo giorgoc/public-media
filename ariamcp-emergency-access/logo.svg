@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+<filter id="wide" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="26"/></filter>
+<filter id="near" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9"/></filter>
+<linearGradient id="cy" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0fb9e9"/><stop offset="1" stop-color="#0ee7ee"/></linearGradient>
+<path id="a" d="M497 245H530L924 749H817L512 368L206 749H100Z M512 567L658 749H368Z"/>
+</defs>
+<rect width="1024" height="1024" rx="190" fill="#10111a"/>
+<use href="#a" fill="#1238e0" stroke="#1238e0" stroke-width="18" filter="url(#wide)" opacity=".75"/>
+<use href="#a" fill="#1240f0" stroke="#1240f0" stroke-width="8" filter="url(#near)" opacity=".85"/>
+<path d="M497 245H530L924 749H817L512 368L206 749H100Z" fill="#ebebee"/>
+<path d="M512 567L658 749H368Z" fill="url(#cy)"/>
+</svg>

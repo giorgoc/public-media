@@ -18,34 +18,21 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div id="splash" aria-hidden="true"><img src="splash.webp" alt=""></div>
+<div id="splash" aria-hidden="true"><img src="logo.svg" alt=""></div>
 <main>
   <section id="view-servers" class="view">
     <header><span></span><h1>My Servers</h1><button id="add-server" type="button" class="nav" aria-label="Add server">+</button></header>
     <input id="search" type="search" placeholder="Search" aria-label="Search servers" autocomplete="off" autocapitalize="off">
     <ul id="server-list" class="group"></ul>
     <p id="no-servers" class="empty">No servers yet. Tap + to add one.</p>
-    <form id="add-form" class="group form" hidden>
-      <label class="row"><span>Server</span><input id="new-server" maxlength="100" placeholder="Server name" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
-      <label class="row"><span>Address</span><input id="new-address" type="url" maxlength="200" placeholder="https://..." autocomplete="off" autocapitalize="off" spellcheck="false"></label>
-      <button class="row action" type="submit">Add Server</button>
-    </form>
   </section>
 
   <section id="view-server" class="view" hidden>
     <header><button id="back" type="button" class="nav back" aria-label="Back to My Servers">&#8249; Back</button><h1 id="server-title"></h1><button id="add-agent" type="button" class="nav" aria-label="Add agent">+</button></header>
     <ul id="agent-list" class="group"></ul>
     <p id="no-agents" class="empty">No agents yet. Tap + to add one.</p>
-    <form id="agent-form" class="group form" hidden>
-      <label class="row"><span>Agent</span><input id="new-agent" maxlength="100" placeholder="Agent name" autocomplete="off" spellcheck="false"></label>
-      <button class="row action" type="submit">Add Agent</button>
-    </form>
     <p id="agent-note" class="note">Authorize only when you have asked the agent for Emergency Access.</p>
     <p id="result" class="result" role="status" hidden></p>
-    <h2>Server address</h2>
-    <div class="group">
-      <label class="row"><span>Address</span><input id="server-address" type="url" maxlength="200" placeholder="https://..." autocomplete="off" autocapitalize="off" spellcheck="false"></label>
-    </div>
   </section>
 
   <section id="view-settings" class="view" hidden>
@@ -53,18 +40,9 @@
     <div class="group">
       <label class="row"><span>Your name</span><input id="phone-name" maxlength="40" placeholder="Name" autocomplete="name"></label>
     </div>
-    <div id="create" hidden>
-      <p class="note">This phone does not have a key yet. It is made here, protected by Face ID, fingerprint or your phone code, and it never leaves the phone or its password manager.</p>
-      <button id="do-create" class="primary" type="button">Create Key</button>
-    </div>
-    <div id="key" hidden>
-      <h2>Public key</h2>
-      <textarea id="public-key" rows="4" readonly aria-label="Public key"></textarea>
-      <p class="note">Add it on each server: AriaMCP, Settings, Emergency Access, Add Key. It is not a secret.</p>
-      <div class="group">
-        <button id="copy-key" type="button" class="row action">Copy Public Key</button>
-        <button id="forget" type="button" class="row destructive">Forget Key</button>
-      </div>
+    <p class="note">The name that the server shows when this phone is added.</p>
+    <div id="key" class="group" hidden>
+      <button id="forget" type="button" class="row destructive">Forget Key</button>
     </div>
   </section>
 
@@ -81,14 +59,18 @@
 
   <p id="message" role="alert"></p>
 </main>
-<div id="scanner" role="dialog" aria-label="Add server" hidden>
-  <header><button id="scan-cancel" type="button" class="nav back">Cancel</button><h1>Add Server</h1></header>
-  <p class="note">On the server: AriaMCP, Settings, Emergency Access, Add Server to Phone. Point the camera at the code.</p>
+<div id="scanner" role="dialog" aria-labelledby="scan-title" hidden>
+  <header><button id="scan-cancel" type="button" class="nav back">Cancel</button><h1 id="scan-title">Add Server</h1></header>
+  <p class="note">Point the camera at the code on the server.</p>
   <div class="camera"><video id="scan-video" playsinline muted></video></div>
   <p id="scan-note" class="note" role="alert"></p>
-  <div class="group">
-    <label class="row"><span>Code</span><input id="scan-code" placeholder="or paste it here" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
-    <button id="scan-manual" type="button" class="row action">Enter by Hand</button>
+</div>
+<div id="dialog" class="alert-back" hidden>
+  <div class="alert" role="alertdialog" aria-modal="true" aria-labelledby="dialog-title" aria-describedby="dialog-text">
+    <span class="mark" aria-hidden="true"></span>
+    <strong id="dialog-title"></strong>
+    <p id="dialog-text"></p>
+    <div id="dialog-actions" class="actions"><button id="dialog-cancel" type="button">Cancel</button><button id="dialog-ok" type="button">OK</button></div>
   </div>
 </div>
 <div id="update-alert" class="alert-back" hidden>

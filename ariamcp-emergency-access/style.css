@@ -50,7 +50,7 @@ nav svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-wi
 [hidden] { display: none !important; }
 /* the splash: only when opened from the home screen; it goes away by itself, without script */
 #splash { display: none; position: fixed; inset: 0; z-index: 10; background: #000005; place-items: center; pointer-events: none; }
-#splash img { width: 100%; height: auto; max-height: 100%; object-fit: contain; }
+#splash img { width: min(42vw, 200px); height: auto; }
 @media (display-mode: standalone) { #splash { display: grid; animation: splash-out .35s ease 1.2s forwards; } }
 @keyframes splash-out { to { opacity: 0; visibility: hidden; } }
 /* the camera that reads the code of a server */
@@ -67,3 +67,16 @@ button.primary:disabled { background: var(--card); color: var(--muted); opacity:
 .alert .actions { display: grid; grid-template-columns: 1fr 1fr; border-top: .5px solid var(--line); }
 .alert button { min-height: 46px; border-radius: 0; color: var(--tint); }
 .alert button + button { border-left: .5px solid var(--line); font-weight: 600; }
+/* the message of a step: a tick when it worked, a mark when it did not */
+#dialog strong { margin-top: 22px; }
+#dialog p { margin-bottom: 20px; }
+#dialog p:empty { margin-bottom: 20px; }
+.actions.one { grid-template-columns: 1fr !important; }
+.actions.one button:last-child { border-left: 0; }
+.mark { display: none; width: 56px; height: 56px; margin: 22px auto 0; border-radius: 50%; color: #fff; font: 700 30px/56px -apple-system, system-ui, sans-serif; }
+.alert.good .mark, .alert.bad .mark { display: block; }
+.alert.good .mark { background: #30b158; }
+.alert.good .mark::before { content: "\2713"; }
+.alert.bad .mark { background: var(--red); }
+.alert.bad .mark::before { content: "!"; }
+#dialog .alert.good strong, #dialog .alert.bad strong { margin-top: 14px; }
