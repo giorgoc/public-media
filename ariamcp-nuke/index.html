@@ -2,91 +2,15 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; connect-src 'self' https:; worker-src 'self'; base-uri 'none'; form-action 'none'">
-<meta name="referrer" content="no-referrer">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="AriaMCP">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'">
 <title>AriaMCP</title>
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="icon.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css">
+<style>body{font:17px/1.5 system-ui,sans-serif;padding:48px 24px;text-align:center}a{display:inline-block;margin-top:16px;font-weight:600}</style>
 </head>
 <body>
-<div id="splash" aria-hidden="true"><img src="splash.webp" alt=""></div>
-<main>
-  <section id="view-servers" class="view">
-    <header><h1>My Servers</h1><button id="add-server" type="button" class="nav" aria-label="Add server">+</button></header>
-    <input id="search" type="search" placeholder="Search" aria-label="Search servers" autocomplete="off" autocapitalize="off">
-    <ul id="server-list" class="group"></ul>
-    <p id="no-servers" class="empty">No servers yet. Tap + to add one.</p>
-    <form id="add-form" class="group form" hidden>
-      <label class="row"><span>Server</span><input id="new-server" maxlength="100" placeholder="Server name" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
-      <label class="row"><span>Address</span><input id="new-address" type="url" maxlength="200" placeholder="https://..." autocomplete="off" autocapitalize="off" spellcheck="false"></label>
-      <button class="row action" type="submit">Add Server</button>
-    </form>
-  </section>
-
-  <section id="view-server" class="view" hidden>
-    <header><button id="back" type="button" class="nav back">&#8249; My Servers</button><button id="add-agent" type="button" class="nav" aria-label="Add agent">+</button></header>
-    <h1 id="server-title"></h1>
-    <ul id="agent-list" class="group"></ul>
-    <p id="no-agents" class="empty">No agents yet. Tap + to add one.</p>
-    <form id="agent-form" class="group form" hidden>
-      <label class="row"><span>Agent</span><input id="new-agent" maxlength="100" placeholder="Agent name" autocomplete="off" spellcheck="false"></label>
-      <button class="row action" type="submit">Add Agent</button>
-    </form>
-    <p id="agent-note" class="note">Sign a token only when you have asked the agent for Nuke Access.</p>
-    <p id="result" class="result" role="status" hidden></p>
-    <h2>Server address</h2>
-    <div class="group">
-      <label class="row"><span>Address</span><input id="server-address" type="url" maxlength="200" placeholder="https://..." autocomplete="off" autocapitalize="off" spellcheck="false"></label>
-    </div>
-  </section>
-
-  <section id="view-settings" class="view" hidden>
-    <header><h1>Settings</h1></header>
-    <div class="group">
-      <label class="row"><span>Your name</span><input id="phone-name" maxlength="40" placeholder="Name" autocomplete="name"></label>
-    </div>
-    <div id="create" hidden>
-      <p class="note">This phone does not have a key yet. It is made here, protected by Face ID, fingerprint or your phone code, and it never leaves the phone or its password manager.</p>
-      <button id="do-create" class="primary" type="button">Create Key</button>
-    </div>
-    <div id="key" hidden>
-      <h2>Public key</h2>
-      <textarea id="public-key" rows="4" readonly aria-label="Public key"></textarea>
-      <p class="note">Add it on each server: AriaMCP, Settings, Nuke Control, Add Key. It is not a secret.</p>
-      <div class="group">
-        <button id="copy-key" type="button" class="row action">Copy Public Key</button>
-        <button id="forget" type="button" class="row destructive">Forget Key</button>
-      </div>
-    </div>
-  </section>
-
-  <section id="view-about" class="view" hidden>
-    <header><h1>About</h1></header>
-    <dl class="group">
-      <div class="row"><dt>App version</dt><dd id="app-version"></dd></div>
-      <div class="row"><dt>Latest AriaMCP</dt><dd id="latest-stable">&ndash;</dd></div>
-      <div class="row"><dt>Early Release</dt><dd id="latest-early">&ndash;</dd></div>
-    </dl>
-    <button id="update-app" class="primary" type="button">Update App</button>
-    <p id="update-note" class="note" role="status"></p>
-  </section>
-
-  <p id="message" role="alert"></p>
-</main>
-<nav>
-  <button type="button" data-tab="servers"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg><span>My Servers</span></button>
-  <button type="button" data-tab="settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg><span>Settings</span></button>
-  <button type="button" data-tab="about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/></svg><span>About</span></button>
-</nav>
-<script src="app.js"></script>
+<p>This app has a new address.</p>
+<a href="../ariamcp-emergency-access/">Open AriaMCP Emergency Access</a>
+<p>Then add it to your home screen again.</p>
 </body>
 </html>
