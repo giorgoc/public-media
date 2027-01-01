@@ -1,5 +1,5 @@
-// The phone page of Nuke Control (docs/nuke-control.md). It holds no secret and sends nothing (the About tab only reads the published
-// version numbers): it makes a WebAuthn key in the phone, and signs with it what an AriaMCP server
+// The phone page of Nuke Control (docs/nuke-control.md). It holds no secret. The only thing it sends is an approval that the person just signed, to the address of the
+// server it is for (and the About tab reads the published version numbers): it makes a WebAuthn key in the phone, and signs with it what an AriaMCP server
 // will accept once, for two minutes: "this agent, on this server, now". The server checks the signature with the public key that was added to it (nuke.go).
 (() => {
   'use strict';
@@ -11,14 +11,27 @@
   const unb64 = (text) => Uint8Array.from(atob(text.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
   const random = (n) => crypto.getRandomValues(new Uint8Array(n));
   const STORE = 'ariamcp-nuke';
-  const APP_VERSION = '1.2'; // version.json holds the same number: raise both, and the cache name in sw.js, with every change
+  const APP_VERSION = '1.4'; // version.json holds the same number: raise both, and the cache name in sw.js, with every change
   const RELEASES = 'https://raw.githubusercontent.com/giorgoc/public-media/main/';
   const load = () => { try { return JSON.parse(localStorage.getItem(STORE)) || {}; } catch { return {}; } };
   const save = (value) => localStorage.setItem(STORE, JSON.stringify(value));
+  // The agents of each server. Until 1.2 there was one list for all of them: each server starts with it.
+  const agentsOf = (data, server) => data.byServer ? data.byServer[server.toLowerCase()] || [] : data.agents || [];
+  const withAgents = (data, server, list) => ({ ...data, byServer: { ...(data.byServer || Object.fromEntries((data.servers || []).map((s) => [s.toLowerCase(), data.agents || []]))), [server.toLowerCase()]: list } });
   const say = (text) => { $('message').textContent = text || ''; };
 
   let tab = 'servers', opened = ''; // opened: the server whose page is shown
   const sameText = (a, b) => a.toLowerCase() === b.toLowerCase();
+
+  // Where a server is reached. Only https, and only the address itself: the path is the page's own.
+  function cleanAddress(text) {
+    const value = text.trim();
+    if (!value) return '';
+    try { const url = new URL(value.includes('://') ? value : 'https://' + value); return url.protocol === 'https:' && !url.username ? url.origin : null; }
+    catch { return null; }
+  }
+  const addressOf = (data, server) => (data.addresses || {})[server.toLowerCase()] || '';
+  const withAddress = (data, server, address) => ({ ...data, addresses: { ...(data.addresses || {}), [server.toLowerCase()]: address } });
 
   function paint() {
     const data = load();
@@ -28,35 +41,106 @@
     const all = [...(data.servers || [])].sort((a, b) => a.localeCompare(b));
     const q = $('search').value.trim().toLowerCase();
     $('server-list').replaceChildren(...all.filter((name) => name.toLowerCase().includes(q)).map((name) => {
-      const li = document.createElement('li'), b = document.createElement('button');
+      const b = document.createElement('button');
       b.type = 'button'; b.className = 'row chevron'; b.textContent = name;
       b.addEventListener('click', () => open(name));
-      li.append(b);
-      return li;
+      return swipeRow(b, () => removeServer(name));
     }));
     $('search').hidden = !all.length;
     $('no-servers').hidden = !!all.length;
-    $('agents').replaceChildren(...(data.agents || []).map((v) => { const o = document.createElement('option'); o.value = v; return o; }));
+    const agents = opened ? agentsOf(data, opened) : [];
+    $('agent-list').replaceChildren(...agents.map((agent) => {
+      const row = document.createElement('div'), name = document.createElement('span'), b = document.createElement('button');
+      row.className = 'row'; name.className = 'name'; name.textContent = agent;
+      b.type = 'button'; b.className = 'sign'; b.textContent = 'Sign Token';
+      b.addEventListener('click', run(() => sign(agent)));
+      row.append(name, b);
+      return swipeRow(row, () => removeAgent(agent));
+    }));
+    $('no-agents').hidden = !!agents.length;
+    $('agent-note').hidden = !agents.length;
     $('create').hidden = !!data.credential;
     $('key').hidden = !data.credential;
     $('public-key').value = data.publicKey || '';
     $('app-version').textContent = APP_VERSION;
   }
 
-  function clearToken() { clearInterval(timer); $('token').value = ''; $('result').hidden = true; }
+  // A row that slides left and shows Delete: the row gets narrower, so that the name stays in sight. Delete always asks first.
+  const SLIDE = 88;
+  const narrow = (front, by) => { front.style.width = by ? `calc(100% - ${by}px)` : ''; };
+  function slide(front, open) { narrow(front, open ? SLIDE : 0); front.parentNode?.classList.toggle('open', open); }
+  function swipeRow(front, remove) {
+    const li = document.createElement('li'), del = document.createElement('button');
+    li.className = 'swipe'; del.type = 'button'; del.className = 'delete'; del.textContent = 'Delete';
+    del.addEventListener('click', () => { slide(front, false); remove(); });
+    front.classList.add('front');
+    let from = null, dragging = false, moved = false;
+    front.addEventListener('pointerdown', (e) => { from = { x: e.clientX, y: e.clientY, base: li.classList.contains('open') ? -SLIDE : 0 }; dragging = moved = false; });
+    front.addEventListener('pointermove', (e) => {
+      if (!from) return;
+      const dx = e.clientX - from.x, dy = e.clientY - from.y;
+      if (!dragging && Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy)) {
+        dragging = moved = true; front.setPointerCapture(e.pointerId); li.classList.add('dragging');
+        for (const other of document.querySelectorAll('.swipe.open')) if (other !== li) slide(other.querySelector('.front'), false);
+      }
+      if (dragging) { li.classList.add('open'); narrow(front, -Math.min(0, Math.max(-SLIDE, from.base + dx))); }
+    });
+    const end = (e) => {
+      if (dragging) slide(front, from.base + (e.clientX - from.x) < -SLIDE / 2);
+      from = null; dragging = false; li.classList.remove('dragging');
+    };
+    front.addEventListener('pointerup', end);
+    front.addEventListener('pointercancel', end);
+    // the click that ends a slide is not a tap; a tap on an open row only closes it
+    front.addEventListener('click', (e) => {
+      if (!moved && !li.classList.contains('open')) return;
+      e.stopPropagation(); e.preventDefault();
+      if (!moved) slide(front, false);
+      moved = false;
+    }, true);
+    li.append(del, front);
+    return li;
+  }
+
+  function removeServer(name) {
+    if (!confirm(`Remove the server ${name} from this phone?`)) return;
+    const data = load();
+    if (data.byServer) delete data.byServer[name.toLowerCase()];
+    if (data.addresses) delete data.addresses[name.toLowerCase()];
+    save({ ...data, servers: (data.servers || []).filter((x) => !sameText(x, name)) });
+    paint();
+  }
+  function removeAgent(agent) {
+    if (!confirm(`Remove the agent ${agent} from ${opened}?`)) return;
+    const data = load();
+    clearResult();
+    save(withAgents(data, opened, agentsOf(data, opened).filter((x) => !sameText(x, agent))));
+    paint();
+  }
+  function addAgent() {
+    const name = $('new-agent').value.trim();
+    if (!name) return;
+    const data = load(), list = agentsOf(data, opened);
+    if (!list.some((x) => sameText(x, name))) save(withAgents(data, opened, [...list, name]));
+    $('new-agent').value = ''; $('agent-form').hidden = true;
+    paint();
+  }
+
+  function clearResult() { $('result').hidden = true; $('result').textContent = ''; }
   function open(name) {
-    say(''); clearToken();
+    say(''); clearResult();
     opened = name;
-    $('server').value = name; $('server-title').textContent = name;
-    if (!$('agent').value) $('agent').value = load().agents?.[0] || '';
+    $('server-title').textContent = name;
+    $('server-address').value = addressOf(load(), name);
+    $('agent-form').hidden = true;
     history.pushState({ server: name }, ''); // so that the phone's Back closes this page
     paint();
     scrollTo(0, 0);
   }
-  function close() { say(''); clearToken(); opened = ''; paint(); }
+  function close() { say(''); clearResult(); opened = ''; paint(); }
   function show(name) {
     say('');
-    if (opened) { clearToken(); opened = ''; history.back(); }
+    if (opened) { clearResult(); opened = ''; history.back(); }
     tab = name; paint(); scrollTo(0, 0);
     if (name === 'about') versions();
   }
@@ -64,9 +148,12 @@
   function addServer() {
     const name = $('new-server').value.trim();
     if (!name) return;
+    const address = cleanAddress($('new-address').value);
+    if (address === null) { say('The address must start with https://'); return; }
+    say('');
     const data = load();
-    if (!(data.servers || []).some((x) => sameText(x, name))) save({ ...data, servers: remember(data.servers, name) });
-    $('new-server').value = ''; $('add-form').hidden = true; $('search').value = '';
+    if (!(data.servers || []).some((x) => sameText(x, name))) save({ ...withAddress(withAgents(data, name, []), name, address), servers: remember(data.servers, name) });
+    $('new-server').value = ''; $('new-address').value = ''; $('add-form').hidden = true; $('search').value = '';
     paint();
   }
 
@@ -129,39 +216,43 @@
   }
 
   const remember = (list, value) => [value, ...(list || []).filter((x) => x.toLowerCase() !== value.toLowerCase())].slice(0, 300);
-  let timer = 0;
 
-  async function sign() {
+  function show_(text, good) { const p = $('result'); p.textContent = text; p.classList.toggle('good', good); p.hidden = false; p.scrollIntoView({ block: 'nearest' }); }
+
+  // Sign the approval on this phone and send it to the server itself: it never passes through the chat.
+  let signing = false;
+  async function sign(agent) {
     say('');
-    $('result').hidden = true;
+    clearResult();
     const data = load();
-    const server = $('server').value.trim();
-    const agent = $('agent').value.trim();
+    const server = opened;
     if (!data.credential) { say('Make the key first, in Settings.'); return; }
-    if (!server || !agent) { say('Write the agent name.'); return; }
-    const claim = enc.encode(JSON.stringify({ v: 1, s: server, a: agent, t: Math.floor(Date.now() / 1000), n: b64(random(18)) }));
-    const assertion = await navigator.credentials.get({ publicKey: {
-      rpId: location.hostname,
-      challenge: claim,
-      allowCredentials: [{ type: 'public-key', id: unb64(data.credential) }],
-      userVerification: 'required',
-      timeout: 60000,
-    } });
-    if (opened !== server) return; // the page was left while the phone was asking
-    const r = assertion.response;
-    $('token').value = 'NUKE1.' + [r.authenticatorData, r.clientDataJSON, r.signature].map(b64).join('.');
-    save({ ...data, servers: remember(data.servers, server), agents: remember(data.agents, agent) });
-    paint();
-    $('result').hidden = false;
-    const until = Date.now() + 120000;
-    clearInterval(timer);
-    const tick = () => {
-      const left = Math.max(0, Math.round((until - Date.now()) / 1000));
-      $('what').textContent = left ? `For ${agent} on ${server}. Paste it in the chat within ${left} s.` : 'This token is too old. Sign a new one.';
-      if (!left) { $('token').value = ''; clearInterval(timer); }
-    };
-    timer = setInterval(tick, 1000);
-    tick();
+    const address = cleanAddress(addressOf(data, server));
+    if (!address) { say('Write the address of this server below first.'); $('server-address').focus(); return; }
+    if (signing) return;
+    signing = true;
+    try {
+      const claim = enc.encode(JSON.stringify({ v: 1, s: server, a: agent, t: Math.floor(Date.now() / 1000), n: b64(random(18)) }));
+      const assertion = await navigator.credentials.get({ publicKey: {
+        rpId: location.hostname,
+        challenge: claim,
+        allowCredentials: [{ type: 'public-key', id: unb64(data.credential) }],
+        userVerification: 'required',
+        timeout: 60000,
+      } });
+      if (opened !== server) return; // the page was left while the phone was asking
+      const r = assertion.response;
+      const token = 'NUKE1.' + [r.authenticatorData, r.clientDataJSON, r.signature].map(b64).join('.');
+      show_('Sending\u2026', true);
+      let response, answer;
+      try {
+        response = await fetch(address + '/nuke/approve', { method: 'POST', cache: 'no-store', credentials: 'omit', redirect: 'error', referrerPolicy: 'no-referrer', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ token }), signal: AbortSignal.timeout(20000) });
+        answer = await response.json();
+      } catch { if (opened === server) show_(`${server} could not be reached at ${address}. Check the address and the connection.`, false); return; }
+      if (opened !== server) return;
+      if (response.ok && answer.ok === true) show_(`Approved. ${agent} can use Nuke Access on ${server} for ${Number(answer.minutes)} minutes. Tell the agent.`, true);
+      else show_(`Not approved: ${String(answer.error || response.status)}.`, false);
+    } finally { signing = false; }
   }
 
   async function copy(id, button) {
@@ -171,8 +262,6 @@
 
   const run = (work) => () => work().catch((error) => say(error?.name === 'NotAllowedError' ? 'Cancelled, or the phone did not confirm that it was you.' : String(error?.message || error)));
   $('do-create').addEventListener('click', run(createKey));
-  $('do-sign').addEventListener('click', run(sign));
-  $('copy-token').addEventListener('click', (e) => copy('token', e.target));
   $('copy-key').addEventListener('click', (e) => copy('public-key', e.target));
   $('forget').addEventListener('click', () => {
     if (!confirm('Forget this key? Every server will need the new public key before this phone can open it.')) return;
@@ -186,12 +275,14 @@
   $('search').addEventListener('input', paint);
   $('back').addEventListener('click', () => history.back());
   addEventListener('popstate', () => { if (opened) close(); });
-  $('remove-server').addEventListener('click', () => {
-    if (!confirm(`Remove ${opened} from this phone?`)) return;
-    const data = load();
-    save({ ...data, servers: (data.servers || []).filter((x) => !sameText(x, opened)) });
-    history.back();
+  $('server-address').addEventListener('change', () => {
+    const address = cleanAddress($('server-address').value);
+    if (address === null) { say('The address must start with https://'); return; }
+    say(''); $('server-address').value = address;
+    save(withAddress(load(), opened, address));
   });
+  $('add-agent').addEventListener('click', () => { $('agent-form').hidden = !$('agent-form').hidden; if (!$('agent-form').hidden) $('new-agent').focus(); });
+  $('agent-form').addEventListener('submit', (e) => { e.preventDefault(); addAgent(); });
   $('phone-name').addEventListener('change', rename);
   $('update-app').addEventListener('click', update);
   // A page cannot read the owner's name or the name given to the phone: only the kind of phone, and on Android its model.

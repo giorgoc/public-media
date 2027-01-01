@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; connect-src 'self' https://raw.githubusercontent.com; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; connect-src 'self' https:; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark light">
@@ -27,26 +27,26 @@
     <p id="no-servers" class="empty">No servers yet. Tap + to add one.</p>
     <form id="add-form" class="group form" hidden>
       <label class="row"><span>Server</span><input id="new-server" maxlength="100" placeholder="Server name" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
+      <label class="row"><span>Address</span><input id="new-address" type="url" maxlength="200" placeholder="https://..." autocomplete="off" autocapitalize="off" spellcheck="false"></label>
       <button class="row action" type="submit">Add Server</button>
     </form>
   </section>
 
   <section id="view-server" class="view" hidden>
-    <header><button id="back" type="button" class="nav back">&#8249; My Servers</button></header>
+    <header><button id="back" type="button" class="nav back">&#8249; My Servers</button><button id="add-agent" type="button" class="nav" aria-label="Add agent">+</button></header>
     <h1 id="server-title"></h1>
-    <input id="server" type="hidden">
+    <ul id="agent-list" class="group"></ul>
+    <p id="no-agents" class="empty">No agents yet. Tap + to add one.</p>
+    <form id="agent-form" class="group form" hidden>
+      <label class="row"><span>Agent</span><input id="new-agent" maxlength="100" placeholder="Agent name" autocomplete="off" spellcheck="false"></label>
+      <button class="row action" type="submit">Add Agent</button>
+    </form>
+    <p id="agent-note" class="note">Sign a token only when you have asked the agent for Nuke Access.</p>
+    <p id="result" class="result" role="status" hidden></p>
+    <h2>Server address</h2>
     <div class="group">
-      <label class="row"><span>Agent</span><input id="agent" maxlength="100" list="agents" placeholder="Agent name" autocomplete="off" spellcheck="false"></label>
-      <datalist id="agents"></datalist>
+      <label class="row"><span>Address</span><input id="server-address" type="url" maxlength="200" placeholder="https://..." autocomplete="off" autocapitalize="off" spellcheck="false"></label>
     </div>
-    <p class="note">Sign a token only when you have asked an agent for Nuke Access.</p>
-    <button id="do-sign" class="danger" type="button">Sign Token</button>
-    <div id="result" hidden>
-      <p id="what" class="note"></p>
-      <textarea id="token" rows="5" readonly aria-label="Token"></textarea>
-      <button id="copy-token" class="primary" type="button">Copy Token</button>
-    </div>
-    <div class="group"><button id="remove-server" type="button" class="row destructive">Remove Server</button></div>
   </section>
 
   <section id="view-settings" class="view" hidden>
