@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.255",
+      "released": "2027-01-01",
+      "notes": [
+        {
+          "title": "Emergency Access: the phone Servers screen has a + that adds a server; Register Key to Server is now Add Key to Server."
+        }
+      ]
+    },
+    {
       "version": "0.3.254",
       "released": "2027-01-01",
       "notes": [

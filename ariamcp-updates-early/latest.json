@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.254/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21932320,
-      "sha256": "5d158ee34dca3ea7a44e0f745c965039ad07f26f88569fdf791830e8c4452987",
+      "file": "releases/0.3.255/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21932714,
+      "sha256": "9da552944ff00191e45c79fca388856a178f6282cdda3db8ce13e8684bc55460",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.254/AriaMCP-Setup.exe",
-      "sizeBytes": 16600710,
-      "sha256": "d0ea3c83f28e1696358bbad2fce7cefcd58a8a98384b7e12b9ce727d0ad21545"
+      "file": "releases/0.3.255/AriaMCP-Setup.exe",
+      "sizeBytes": 16604785,
+      "sha256": "17ad1c5e9bbeeaef19ae02b597dab77776b925cb2aa2c9185f636a9f1ae768f0"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.254/AriaMCP-Portable.zip",
-      "sizeBytes": 21133686,
-      "sha256": "dd816ff918c2d46e15ae5c0aca656deb27c139f72852981b9a3b6080af9f24ee"
+      "file": "releases/0.3.255/AriaMCP-Portable.zip",
+      "sizeBytes": 21133710,
+      "sha256": "cd5be36c710369cec281323ff252b51a2866414cdcdf2c912abdce58682f7b46"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.254",
+      "released": "2027-01-01",
+      "notes": [
+        {
+          "title": "Audit Trail: search over all columns, Saved Filters tab, searchable Tool list, Emergency Access events. Emergency Access: App Keys and Agents as cards with search and Add."
+        }
+      ]
+    },
     {
       "version": "0.3.253",
       "released": "2027-01-01",
@@ -199,46 +208,22 @@
           "title": "The Time Limit field of a tool is a narrow number field"
         }
       ]
-    },
-    {
-      "version": "0.3.233",
-      "released": "2026-12-29",
-      "notes": [
-        {
-          "title": "Security fixes: select_query, PowerShell tools, File System tools, HTTP Tools, logs, Change Requests, network and updates"
-        },
-        {
-          "title": "Every MCP Admin account now sees the whole tool catalog, and with the log permissions the logs of all projects"
-        },
-        {
-          "title": "HTTP Tool: a header host without a scheme means https on port 443; write http://host:80 for plain http"
-        },
-        {
-          "title": "The server listens on 127.0.0.1 only (Cloudflare Tunnel); the Update Folder is removed"
-        },
-        {
-          "title": "Disabling an account ends its tokens: connect the client again after you enable it"
-        },
-        {
-          "title": "PowerShell tools can have their own time limit"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Audit Trail: search over all columns, Saved Filters tab, searchable Tool list, Emergency Access events. Emergency Access: App Keys and Agents as cards with search and Add."
+      "title": "Emergency Access: the phone Servers screen has a + that adds a server; Register Key to Server is now Add Key to Server."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2027-01-01T22:22:38Z",
+  "publishedAt": "2027-01-01T22:39:47Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "7782023b6c4f069c79493a117eea6f3a74bf5c943621eb8fac7d1b1dd2731a65",
-    "count": 236
+    "sha256": "0349c3880636d77ff151b99a193b87132397eed77ccd58d699f306f2cdd573e9",
+    "count": 237
   },
-  "releaseSequence": 236,
+  "releaseSequence": 237,
   "released": "2027-01-01",
   "schemaVersion": 1,
-  "version": "0.3.254"
+  "version": "0.3.255"
 }
