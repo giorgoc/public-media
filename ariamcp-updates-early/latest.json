@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.252/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21901402,
-      "sha256": "5590c545224ad4deff2309e31c156e236e0487e09469db99cdf79c8802b27e28",
+      "file": "releases/0.3.253/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21930941,
+      "sha256": "4aca6c435d08e1caf3d2a3f648194cf3afeec22a78c3afed754481cc2e2866a7",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.252/AriaMCP-Setup.exe",
-      "sizeBytes": 16589713,
-      "sha256": "bb051bf122a51e922c330d8df7febcd78d04420d39ee09f54ac1a9f9de2e00f3"
+      "file": "releases/0.3.253/AriaMCP-Setup.exe",
+      "sizeBytes": 16604675,
+      "sha256": "b8bce1492acb1c34b97e88a4b62571abe6bfaa8404b2554dc8beea413c7b9572"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.252/AriaMCP-Portable.zip",
-      "sizeBytes": 21110914,
-      "sha256": "6b8289c4f1cd7edf09219898fe42b17582fd3d35b4162419e69ee9d2c0cb74ab"
+      "file": "releases/0.3.253/AriaMCP-Portable.zip",
+      "sizeBytes": 21128357,
+      "sha256": "1bbea1599565a4cc836fff06557c6ff9500edf928d81a69950aeac7861289c95"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.252",
+      "released": "2027-01-01",
+      "notes": [
+        {
+          "title": "The Add Key dialog names the new place on the phone: Settings, Register Key to Server."
+        }
+      ]
+    },
     {
       "version": "0.3.251",
       "released": "2027-01-01",
@@ -214,31 +223,22 @@
           "title": "Test All records successful real runs as the test and sends test data; Update All for output examples; submenus level with their entry."
         }
       ]
-    },
-    {
-      "version": "0.3.231",
-      "released": "2026-12-28",
-      "notes": [
-        {
-          "title": "My Apps: the contents card stays in view beside a long tree"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "The Add Key dialog names the new place on the phone: Settings, Register Key to Server."
+      "title": "Emergency Access: push notification on the phone when an agent asks, Authorize only while it asks, My Agents on the phone. A click on its notification opens its own settings."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2027-01-01T19:59:33Z",
+  "publishedAt": "2027-01-01T21:46:25Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "bb9cda8083139a79bb69e793e3dd6678a540b47c8c34954a7e4742f44f6c27f7",
-    "count": 234
+    "sha256": "151403db9c7a3dc9b488b8d207170a7f78a108ef00091ed6c2388702ab1fb2b3",
+    "count": 235
   },
-  "releaseSequence": 234,
+  "releaseSequence": 235,
   "released": "2027-01-01",
   "schemaVersion": 1,
-  "version": "0.3.252"
+  "version": "0.3.253"
 }
