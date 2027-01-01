@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.246/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21855959,
-      "sha256": "89a59c095dcc2546d1c9f8d9574cff9b5be83ab6c3df91429c0cfd127c73d443",
+      "file": "releases/0.3.247/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21899618,
+      "sha256": "80589b706b5a78f5ba9fba0ba27937492efa1322e666023fb3cc948c1b331a5d",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.246/AriaMCP-Setup.exe",
-      "sizeBytes": 16570850,
-      "sha256": "2a63649d596ff206cca41b3a29edac65d9e649df60ca7937ca5aee6da4af5560"
+      "file": "releases/0.3.247/AriaMCP-Setup.exe",
+      "sizeBytes": 16574851,
+      "sha256": "64cd3111d11c96615e4811fb670dda3523523543a8542a822822cac375641455"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.246/AriaMCP-Portable.zip",
-      "sizeBytes": 21081124,
-      "sha256": "3bdded1ab7f299da861f63f63995c6ba2f7338da17b30e05908b650335cc4ad3"
+      "file": "releases/0.3.247/AriaMCP-Portable.zip",
+      "sizeBytes": 21084295,
+      "sha256": "1dfc2a187238d223abca3e6487729bfd41f8c9c8cc6516054e03b4f2ac56e7b3"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.246",
+      "released": "2027-01-01",
+      "notes": [
+        {
+          "title": "Add Phone Key: a larger field, and it checks that the whole key was pasted."
+        }
+      ]
+    },
     {
       "version": "0.3.245",
       "released": "2027-01-01",
@@ -217,31 +226,22 @@
           "title": "Test Connection from the list of Connections works; Toolkit opens again when there are no tools; the search drawer stays open when the list refreshes; review badges no longer hide a tool name"
         }
       ]
-    },
-    {
-      "version": "0.3.226",
-      "released": "2026-12-26",
-      "notes": [
-        {
-          "title": "select_query: the first call no longer fails with 'could not be checked that the login is read-only' on large databases"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Add Phone Key: a larger field, and it checks that the whole key was pasted."
+      "title": "Nuke Access is approved on the phone: no token to paste into the chat"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2027-01-01T08:00:04Z",
+  "publishedAt": "2027-01-01T09:15:49Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "7d57eaafa93089f980b3044af844defd2347cd16ee720a81991f3b27b9ffe772",
-    "count": 229
+    "sha256": "0d18a611ad3a42f3766dcdade13787a5fc30893fa7cba70d7e78d77a732c6a7b",
+    "count": 230
   },
-  "releaseSequence": 229,
+  "releaseSequence": 230,
   "released": "2027-01-01",
   "schemaVersion": 1,
-  "version": "0.3.246"
+  "version": "0.3.247"
 }

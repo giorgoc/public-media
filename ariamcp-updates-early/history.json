@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.247",
+      "released": "2027-01-01",
+      "notes": [
+        {
+          "title": "Nuke Access is approved on the phone: no token to paste into the chat"
+        }
+      ]
+    },
+    {
       "version": "0.3.246",
       "released": "2027-01-01",
       "notes": [
