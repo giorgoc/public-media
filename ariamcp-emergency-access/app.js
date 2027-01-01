@@ -11,7 +11,7 @@
   const unb64 = (text) => Uint8Array.from(atob(text.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
   const random = (n) => crypto.getRandomValues(new Uint8Array(n));
   const STORE = 'ariamcp-nuke'; // the name before the rename: kept, so that the phone keeps its key and its servers
-  const APP_VERSION = '1.8'; // version.json holds the same number: raise both, and the cache name in sw.js, with every change
+  const APP_VERSION = '1.9'; // version.json holds the same number: raise both, and the cache name in sw.js, with every change
   const RELEASES = 'https://raw.githubusercontent.com/giorgoc/public-media/main/';
   const load = () => { try { return JSON.parse(localStorage.getItem(STORE)) || {}; } catch { return {}; } };
   const save = (value) => localStorage.setItem(STORE, JSON.stringify(value));
@@ -324,8 +324,8 @@
       for (const key of (await caches.keys()).filter((k) => k.startsWith('emergency-'))) {
         const cache = await caches.open(key);
         const fresh = await Promise.all((await cache.keys()).map(async (request) => [request, await fetch(request.url, { cache: 'reload' })]));
-        if (fresh.some(([, response]) => !response.ok)) throw new Error('incomplete');
-        for (const [request, response] of fresh) await cache.put(request, response);
+        if (fresh.some(([, response]) => !response.ok && response.status !== 404)) throw new Error('incomplete');
+        for (const [request, response] of fresh) await (response.status === 404 ? cache.delete(request) : cache.put(request, response)); // a file that a newer page no longer has
       }
       await (await navigator.serviceWorker?.getRegistration())?.update();
       location.reload();
