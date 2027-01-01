@@ -11,7 +11,7 @@
   const unb64 = (text) => Uint8Array.from(atob(text.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
   const random = (n) => crypto.getRandomValues(new Uint8Array(n));
   const STORE = 'ariamcp-nuke'; // the name before the rename: kept, so that the phone keeps its key and its servers
-  const APP_VERSION = '1.6'; // version.json holds the same number: raise both, and the cache name in sw.js, with every change
+  const APP_VERSION = '1.7'; // version.json holds the same number: raise both, and the cache name in sw.js, with every change
   const RELEASES = 'https://raw.githubusercontent.com/giorgoc/public-media/main/';
   const load = () => { try { return JSON.parse(localStorage.getItem(STORE)) || {}; } catch { return {}; } };
   const save = (value) => localStorage.setItem(STORE, JSON.stringify(value));
@@ -245,13 +245,32 @@
     }
   }
 
-  // Update App: fetch every file of the page again and reload. Nothing is thrown away unless all of them arrived, and the key and the servers are not touched.
-  async function update() {
-    const note = $('update-note');
-    note.textContent = 'Checking\u2026';
+  // Is there a newer page? Asked when the app is opened or comes back to the front; version.json is never taken from the cache.
+  const newer = (a, b) => a.localeCompare(b, undefined, { numeric: true }) > 0;
+  let put_off = ''; // the version that "Later" was pressed for, until the app is opened again
+  async function lookForUpdate() {
+    const button = $('update-app'), note = $('update-note');
     try {
       const latest = (await (await fetch('version.json', { cache: 'no-store' })).json()).version;
-      if (latest === APP_VERSION) { note.textContent = 'You have the latest app.'; return; }
+      const found = /^\d+(\.\d+)+$/.test(latest) && newer(latest, APP_VERSION);
+      button.disabled = !found;
+      note.textContent = found ? `Version ${latest} is ready.` : 'You have the latest app.';
+      if (found && latest !== put_off) {
+        $('alert-text').textContent = `Version ${latest}. Your key and servers stay as they are.`;
+        $('update-alert').dataset.version = latest;
+        $('update-alert').hidden = false;
+      }
+    } catch { button.disabled = true; note.textContent = 'Could not check for updates.'; }
+  }
+
+  // Update App: fetch every file of the page again and reload. Nothing is thrown away unless all of them arrived, and the key and the servers are not touched.
+  async function update() {
+    const button = $('update-app'), note = $('update-note');
+    $('update-alert').hidden = true;
+    show('about');
+    button.disabled = true;
+    note.textContent = 'Updating\u2026';
+    try {
       for (const key of (await caches.keys()).filter((k) => k.startsWith('emergency-'))) {
         const cache = await caches.open(key);
         const fresh = await Promise.all((await cache.keys()).map(async (request) => [request, await fetch(request.url, { cache: 'reload' })]));
@@ -260,7 +279,7 @@
       }
       await (await navigator.serviceWorker?.getRegistration())?.update();
       location.reload();
-    } catch { note.textContent = 'Could not update. Check the connection and try again.'; }
+    } catch { button.disabled = false; note.textContent = 'Could not update. Check the connection and try again.'; }
   }
 
   async function createKey() {
@@ -359,6 +378,9 @@
   $('agent-form').addEventListener('submit', (e) => { e.preventDefault(); addAgent(); });
   $('phone-name').addEventListener('change', rename);
   $('update-app').addEventListener('click', update);
+  $('update-now').addEventListener('click', update);
+  $('update-later').addEventListener('click', () => { put_off = $('update-alert').dataset.version; $('update-alert').hidden = true; });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) lookForUpdate(); });
   // A page cannot read the owner's name or the name given to the phone: only the kind of phone, and on Android its model.
   async function deviceName() {
     const model = (await navigator.userAgentData?.getHighEntropyValues(['model']).catch(() => null))?.model;
@@ -372,4 +394,5 @@
   navigator.serviceWorker?.register('sw.js').catch(() => {});
   navigator.storage?.persist?.().catch(() => {});
   paint();
+  lookForUpdate();
 })();

@@ -75,7 +75,7 @@
       <div class="row"><dt>Latest AriaMCP</dt><dd id="latest-stable">&ndash;</dd></div>
       <div class="row"><dt>Early Release</dt><dd id="latest-early">&ndash;</dd></div>
     </dl>
-    <button id="update-app" class="primary" type="button">Update App</button>
+    <button id="update-app" class="primary" type="button" disabled>Update App</button>
     <p id="update-note" class="note" role="status"></p>
   </section>
 
@@ -89,6 +89,14 @@
   <div class="group">
     <label class="row"><span>Code</span><input id="scan-code" placeholder="or paste it here" autocomplete="off" autocapitalize="off" spellcheck="false"></label>
     <button id="scan-manual" type="button" class="row action">Enter by Hand</button>
+  </div>
+</div>
+<div id="update-alert" class="alert-back" hidden>
+  <div class="alert" role="alertdialog" aria-modal="true" aria-labelledby="alert-title" aria-describedby="alert-text">
+    <img src="icon.png" alt="">
+    <strong id="alert-title">A new update has been found</strong>
+    <p id="alert-text"></p>
+    <div class="actions"><button id="update-later" type="button">Later</button><button id="update-now" type="button">Update</button></div>
   </div>
 </div>
 <nav>
