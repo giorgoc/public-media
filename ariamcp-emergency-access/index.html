@@ -36,7 +36,7 @@
     </div>
     <div class="group">
       <button type="button" class="row chevron" data-page="key"><span>Device Key</span><span id="key-state" class="value"></span></button>
-      <button id="register-key" type="button" class="row link">Register Key to Server</button>
+      <button id="register-key" type="button" class="row link">Add Key to Server</button>
     </div>
     <div class="group">
       <button type="button" class="row chevron" data-page="servers"><span>Servers</span><span id="server-count" class="value"></span></button>
@@ -65,9 +65,9 @@
   </section>
 
   <section id="view-servers" class="view page" hidden>
-    <header><button type="button" class="nav back" aria-label="Back to Settings">&#8249; Back</button><h1>Servers</h1></header>
+    <header><button type="button" class="nav back" aria-label="Back to Settings">&#8249; Back</button><h1>Servers</h1><button id="add-server" type="button" class="nav" aria-label="Add server">+</button></header>
     <ul id="server-list" class="group"></ul>
-    <p id="no-servers" class="empty">No servers yet. A server is added when you scan one of its agents.</p>
+    <p id="no-servers" class="empty">No servers yet. On the server press Register Server to Phone, then tap + and scan its code.</p>
   </section>
 
   <section id="view-server" class="view page" hidden>

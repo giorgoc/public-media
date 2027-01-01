@@ -12,7 +12,7 @@
   const unb64 = (text) => Uint8Array.from(atob(text.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
   const random = (n) => crypto.getRandomValues(new Uint8Array(n));
   const STORE = 'ariamcp-nuke'; // the name before the rename: kept, so that the phone keeps its key and its servers
-  const APP_VERSION = '1.13'; // version.json holds the same number: raise both, and the cache name in sw.js, with every change
+  const APP_VERSION = '1.14'; // version.json holds the same number: raise both, and the cache name in sw.js, with every change
   const RELEASES = 'https://raw.githubusercontent.com/giorgoc/public-media/main/';
   const load = () => { try { return JSON.parse(localStorage.getItem(STORE)) || {}; } catch { return {}; } };
   const save = (value) => localStorage.setItem(STORE, JSON.stringify(value));
@@ -296,7 +296,7 @@
     }
     if (code.kind === 'key' && !registering) {
       // the key of this phone is registered from Settings, not from the + of a list
-      await ask('This code registers your key', 'Open Settings and tap Register Key to Server.');
+      await ask('This code registers your key', 'Open Settings and tap Add Key to Server.');
       return;
     }
     if (code.kind === 'key') {
@@ -309,7 +309,7 @@
       await ask(sent.answer.known ? `This phone is already on ${code.name}` : 'Sent', sent.answer.known ? '' : `Press Accept on ${code.name}.`, { tone: 'good' });
       return;
     }
-    const first = `This phone is not added to ${code.name} yet. On the server press + Add Key, then scan that code from Settings, Register Key to Server.`;
+    const first = `This phone is not added to ${code.name} yet. On the server press + Add Key, then scan that code from Settings, Add Key to Server.`;
     if (!load().credential) { await failed('Create your Device Key first', 'Settings, Device Key, Create Key.'); return; }
     if (!(await ask(`Add ${code.agent} from ${code.name}`, '', { ok: 'Continue', cancel: true }))) return;
     const allowed = await allowNotifications();
@@ -332,10 +332,10 @@
 
   // The camera: a picture of it is read a few times a second, on this phone; nothing of it is kept or sent.
   let camera = null, looking = 0;
-  let registering = false; // the camera was opened from Settings, Register Key to Server
+  let registering = false; // the camera was opened from Settings, Add Key to Server
   async function scan(title) {
     say('');
-    registering = title === 'Register Key to Server';
+    registering = title === 'Add Key to Server';
     $('scan-title').textContent = title;
     $('scan-note').textContent = '';
     $('scanner').hidden = false;
@@ -499,8 +499,9 @@
 
   for (const b of document.querySelectorAll('nav button')) b.addEventListener('click', () => show(b.dataset.tab));
   $('add-agent').addEventListener('click', run(() => scan('Add Agent')));
+  $('add-server').addEventListener('click', run(() => scan('Add Server')));
   $('register-key').addEventListener('click', run(async () => {
-    if (load().credential) { await scan('Register Key to Server'); return; }
+    if (load().credential) { await scan('Add Key to Server'); return; }
     await ask('Create your Device Key first', '');
     push('key');
   }));
