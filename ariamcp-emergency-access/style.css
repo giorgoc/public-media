@@ -83,3 +83,31 @@ button.primary:disabled { background: var(--card); color: var(--muted); opacity:
 .alert.bad .mark { background: var(--red); }
 .alert.bad .mark::before { content: "!"; }
 #dialog .alert.good strong, #dialog .alert.bad strong { margin-top: 14px; }
+/* Android: as the phone's own screens look (Samsung One UI; George, 1 Jan 2027). Sizes are read from a screenshot of the Settings of the phone. An iPhone keeps the look above. */
+html.oneui { --bg: #000; --card: #17171a; --text: #fafafa; --muted: #99999e; --line: #39393d; --tint: #3e82f7; --bar: #000; }
+@media (prefers-color-scheme: light) { html.oneui { --bg: #f2f2f4; --card: #fcfcfc; --text: #010101; --muted: #6e6e73; --line: #e5e5e7; --tint: #0a6ff0; --bar: #f2f2f4; } }
+.oneui body { font-family: "SamsungOne", "One UI Sans", Roboto, system-ui, sans-serif; font-size: 17px; }
+.oneui main { padding-left: 10px; padding-right: 10px; }
+.oneui header { display: flex; min-height: 56px; margin: 0 -10px 6px; padding: 0 18px; gap: 4px; }
+.oneui header > span:empty { display: none; }
+.oneui header > span:first-child:empty + h1 { padding-left: 10px; }
+.oneui h1 { flex: 1; max-width: none; text-align: left; font-size: 20px; font-weight: 700; }
+.oneui .nav.back { font-size: 0; min-width: 36px; padding-left: 8px; }
+.oneui .nav.back::before { content: ""; display: block; width: 11px; height: 11px; border: solid var(--text); border-width: 0 0 2px 2px; transform: rotate(45deg); }
+.oneui h2 { font-size: 14px; font-weight: 600; text-transform: none; margin: 18px 18px 8px; }
+.oneui .group { border-radius: 26px; margin: 0 0 20px; }
+.oneui h2 + .group { margin-top: 0; }
+.oneui .group > * + * { border-top: 0; position: relative; }
+.oneui .group > * + *::before { content: ""; position: absolute; z-index: 2; top: 0; left: 18px; right: 18px; border-top: 1px solid var(--line); }
+.oneui .row { min-height: 52px; padding: 4px 18px; }
+.oneui .row.link { color: var(--text); }
+.oneui .row.link::after, .oneui .row.chevron::after { content: none; }
+.oneui .row input, .oneui .row dd { color: var(--muted); }
+.oneui .row input:focus { color: var(--text); }
+.oneui .note { font-size: 14px; margin: 8px 18px 20px; }
+.oneui .group + .note { margin-top: -10px; }
+.oneui #search { border-radius: 26px; min-height: 52px; padding: 0 18px; margin: 0 0 20px; }
+.oneui button.primary, .oneui button.danger { border-radius: 26px; min-height: 52px; }
+.oneui button.primary:not(:disabled) { background: var(--tint); }
+.oneui .alert { border-radius: 26px; }
+.oneui nav { border-top: 0; }
