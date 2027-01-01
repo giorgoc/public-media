@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.245/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21893814,
-      "sha256": "12e4c85b3fc9d54784e8241e5a06e654c0b389f09a51dc720f63e35d6a4aa7f0",
+      "file": "releases/0.3.246/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21855959,
+      "sha256": "89a59c095dcc2546d1c9f8d9574cff9b5be83ab6c3df91429c0cfd127c73d443",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.245/AriaMCP-Setup.exe",
-      "sizeBytes": 16569681,
-      "sha256": "949e5a4e50a69c1a8657854cf25e1be9d2f92e8140dc9bf84a03a859e83a3001"
+      "file": "releases/0.3.246/AriaMCP-Setup.exe",
+      "sizeBytes": 16570850,
+      "sha256": "2a63649d596ff206cca41b3a29edac65d9e649df60ca7937ca5aee6da4af5560"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.245/AriaMCP-Portable.zip",
-      "sizeBytes": 21081164,
-      "sha256": "df6ce982753c77e88c5ddfc04a088168258d8314ae018f64bc7a5a2ef52e8672"
+      "file": "releases/0.3.246/AriaMCP-Portable.zip",
+      "sizeBytes": 21081124,
+      "sha256": "3bdded1ab7f299da861f63f63995c6ba2f7338da17b30e05908b650335cc4ad3"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.245",
+      "released": "2027-01-01",
+      "notes": [
+        {
+          "title": "Nuke Control: temporary full PowerShell access for one agent, opened with a token signed on your phone, with a Kill Switch (Settings \u003e Nuke Control)"
+        }
+      ]
+    },
     {
       "version": "0.3.244",
       "released": "2026-12-31",
@@ -217,31 +226,22 @@
           "title": "select_query: the first call no longer fails with 'could not be checked that the login is read-only' on large databases"
         }
       ]
-    },
-    {
-      "version": "0.3.225",
-      "released": "2026-12-26",
-      "notes": [
-        {
-          "title": "Permitted Professions and Specialties are visible even when empty."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Nuke Control: temporary full PowerShell access for one agent, opened with a token signed on your phone, with a Kill Switch (Settings \u003e Nuke Control)"
+      "title": "Add Phone Key: a larger field, and it checks that the whole key was pasted."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2027-01-01T00:20:11Z",
+  "publishedAt": "2027-01-01T08:00:04Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "ba6e5d50d296d4500060372e47120d460cb2f15e075b6f991198399d36d136af",
-    "count": 228
+    "sha256": "7d57eaafa93089f980b3044af844defd2347cd16ee720a81991f3b27b9ffe772",
+    "count": 229
   },
-  "releaseSequence": 228,
+  "releaseSequence": 229,
   "released": "2027-01-01",
   "schemaVersion": 1,
-  "version": "0.3.245"
+  "version": "0.3.246"
 }
