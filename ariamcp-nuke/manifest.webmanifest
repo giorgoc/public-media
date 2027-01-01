@@ -1,2 +1,3 @@
-{ "name": "AriaMCP Nuke Key", "short_name": "Nuke Key", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#12141c", "theme_color": "#12141c",
-  "icons": [ { "src": "icon.png", "sizes": "1024x1024", "type": "image/png" } ] }
+{ "name": "AriaMCP", "short_name": "AriaMCP", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#000005", "theme_color": "#12141c",
+  "icons": [ { "src": "icon.png", "sizes": "1024x1024", "type": "image/png" },
+    { "src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" } ] }
