@@ -2,6 +2,15 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.250",
+      "released": "2027-01-01",
+      "notes": [
+        {
+          "title": "Emergency Access: everything is set up by QR code; phones are accepted at the desktop and tied to agents; Settings and Logs; new phone app flow. Phones must be added again."
+        }
+      ]
+    },
+    {
       "version": "0.3.249",
       "released": "2027-01-01",
       "notes": [

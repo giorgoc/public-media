@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.249/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21892047,
-      "sha256": "3a8e526553f38c0e120fb8d52a960dff76d3b9c0d99e490bcfe1ecd5be529839",
+      "file": "releases/0.3.250/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21875305,
+      "sha256": "72f5d461d383a58b68ac0afb1f8d676e8f20d8369c5fb40ce8c9741fd228b800",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.249/AriaMCP-Setup.exe",
-      "sizeBytes": 16578157,
-      "sha256": "177114dfaf5d28f749f1d546dcf16377beab23b2af8addd3f02eb5f3e9579659"
+      "file": "releases/0.3.250/AriaMCP-Setup.exe",
+      "sizeBytes": 16591022,
+      "sha256": "fc44849b5426eac1cd0d84bdd25b35537e6722d52f9e269e48aa5730c3bafcb9"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.249/AriaMCP-Portable.zip",
-      "sizeBytes": 21087998,
-      "sha256": "0424c79e3a416b7dd9f9bae9647e34ea00bf739212b8aa3d9af70e01c58970d4"
+      "file": "releases/0.3.250/AriaMCP-Portable.zip",
+      "sizeBytes": 21110582,
+      "sha256": "51bb18b71abd3780318e2c3db4cb2a56210abef8e3345434d6d3c29bf2f18718"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.249",
+      "released": "2027-01-01",
+      "notes": [
+        {
+          "title": "Nuke Access is now Emergency Access. Add a server to the phone with its camera; the phone button is Authorize. Needs phone page 1.6 at the new address."
+        }
+      ]
+    },
     {
       "version": "0.3.247",
       "released": "2027-01-01",
@@ -214,34 +223,22 @@
           "title": "Marketplace: menu beside Install or Open with Uninstall and Submit to Marketplace, also when not installed; no version on unsubmitted cards"
         }
       ]
-    },
-    {
-      "version": "0.3.228",
-      "released": "2026-12-27",
-      "notes": [
-        {
-          "title": "Submit to Marketplace shows in the catalog at once, also over MCP Admin"
-        },
-        {
-          "title": "The catalogs are refreshed also in Publisher Mode"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Nuke Access is now Emergency Access. Add a server to the phone with its camera; the phone button is Authorize. Needs phone page 1.6 at the new address."
+      "title": "Emergency Access: everything is set up by QR code; phones are accepted at the desktop and tied to agents; Settings and Logs; new phone app flow. Phones must be added again."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2027-01-01T17:43:27Z",
+  "publishedAt": "2027-01-01T19:13:12Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "9b716fdb1d691fa992474278a3f570d134ac486750d7cdc33aa416b7ee87b9d5",
-    "count": 231
+    "sha256": "ba5efdaeeae9db87bd91a587d75181081a21e5712470d54e438e2ebff263cf10",
+    "count": 232
   },
-  "releaseSequence": 231,
+  "releaseSequence": 232,
   "released": "2027-01-01",
   "schemaVersion": 1,
-  "version": "0.3.249"
+  "version": "0.3.250"
 }
