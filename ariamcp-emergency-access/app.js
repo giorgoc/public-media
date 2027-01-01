@@ -11,7 +11,7 @@
   const unb64 = (text) => Uint8Array.from(atob(text.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
   const random = (n) => crypto.getRandomValues(new Uint8Array(n));
   const STORE = 'ariamcp-nuke'; // the name before the rename: kept, so that the phone keeps its key and its servers
-  const APP_VERSION = '1.10'; // version.json holds the same number: raise both, and the cache name in sw.js, with every change
+  const APP_VERSION = '1.11'; // version.json holds the same number: raise both, and the cache name in sw.js, with every change
   const RELEASES = 'https://raw.githubusercontent.com/giorgoc/public-media/main/';
   const load = () => { try { return JSON.parse(localStorage.getItem(STORE)) || {}; } catch { return {}; } };
   const save = (value) => localStorage.setItem(STORE, JSON.stringify(value));
@@ -57,8 +57,8 @@
     }));
     $('no-agents').hidden = !!agents.length;
     $('agent-note').hidden = !agents.length;
-    $('forget').hidden = !data.credential;
-    $('no-key').hidden = !!data.credential;
+    $('forget-group').hidden = !data.credential;
+    $('key-state').textContent = data.credential ? 'Created' : 'Not created';
     $('app-version').textContent = APP_VERSION;
   }
 
@@ -211,7 +211,7 @@
     }
     if (code.kind === 'key' && !registering) {
       // the key of this phone is registered from Settings, not from the + of a list
-      await ask('This code registers your key', 'Open Settings and tap Scan next to Register Key to Server.');
+      await ask('This code registers your key', 'Open Settings and tap Register Key to Server.');
       return;
     }
     if (code.kind === 'key') {
