@@ -1,0 +1,2 @@
+{ "name": "AriaMCP Nuke Key", "short_name": "Nuke Key", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#12141c", "theme_color": "#12141c",
+  "icons": [ { "src": "icon.png", "sizes": "1024x1024", "type": "image/png" } ] }

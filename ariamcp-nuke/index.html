@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; connect-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#12141c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Nuke Key">
+<title>AriaMCP Nuke Key</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1><img src="icon.png" alt="" width="28" height="28"> Nuke Key</h1>
+
+  <section id="create" hidden>
+    <p>This phone does not have a key yet. It is made here, protected by Face ID, fingerprint or your phone code, and it never leaves the phone or its password manager.</p>
+    <label for="phone-name">Name of this phone</label>
+    <input id="phone-name" maxlength="40" value="My phone" autocomplete="off">
+    <button id="do-create" class="primary" type="button">Create Key</button>
+  </section>
+
+  <section id="sign" hidden>
+    <p>Sign a token only when you have asked an agent for Nuke Access.</p>
+    <label for="server">Server name</label>
+    <input id="server" maxlength="100" list="servers" autocomplete="off" autocapitalize="characters" spellcheck="false">
+    <datalist id="servers"></datalist>
+    <label for="agent">Agent name</label>
+    <input id="agent" maxlength="100" list="agents" autocomplete="off" spellcheck="false">
+    <datalist id="agents"></datalist>
+    <button id="do-sign" class="danger" type="button">Sign Token</button>
+    <div id="result" hidden>
+      <p id="what"></p>
+      <textarea id="token" rows="5" readonly aria-label="Token"></textarea>
+      <button id="copy-token" class="primary" type="button">Copy Token</button>
+    </div>
+  </section>
+
+  <section id="key" hidden>
+    <h2>Public key</h2>
+    <p>Add it on each server: AriaMCP, Settings, Nuke Control, Add Key. It is not a secret.</p>
+    <textarea id="public-key" rows="4" readonly aria-label="Public key"></textarea>
+    <button id="copy-key" type="button">Copy Public Key</button>
+    <button id="forget" type="button" class="link">Forget this key and make a new one</button>
+  </section>
+
+  <p id="message" role="alert"></p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
