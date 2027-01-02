@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.257/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21923167,
-      "sha256": "109ec2ca89954b90463e74fdced709ca137ab8ec91c47c5e45e8a539da4c9204",
+      "file": "releases/0.3.258/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21972009,
+      "sha256": "d1c4091c6187fde88107ce492a302ae61792dd3322fa585cdf9e087667e42f14",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,33 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.257/AriaMCP-Setup.exe",
-      "sizeBytes": 16611655,
-      "sha256": "5359450fb5e74b668d1797338b857d50d91b1d1413003a5f23e86994cc1dffb7"
+      "file": "releases/0.3.258/AriaMCP-Setup.exe",
+      "sizeBytes": 16621536,
+      "sha256": "94ba7183439fa425b9f5656ec37484e75db13f1a6cac4145244f97bc7b747591"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.257/AriaMCP-Portable.zip",
-      "sizeBytes": 20739331,
-      "sha256": "bab3e1f35a08e6b747936ceeba95ae399dd2f0b42994b7803048fab8991dec58"
+      "file": "releases/0.3.258/AriaMCP-Portable.zip",
+      "sizeBytes": 21156177,
+      "sha256": "39807dbe5f3ad80936ad570cf8d6836d0d5a4c578e178e4fe515e5c5a205b511"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.257",
+      "released": "2027-01-02",
+      "notes": [
+        {
+          "title": "Emergency Access: Extend Access and a notification on the phone while a session is active (phone app 1.16); the bell says when access is extended or closed."
+        },
+        {
+          "title": "Add Agent lists disabled agents; clearer QR code texts; Requests shows that it is loading."
+        }
+      ]
+    },
     {
       "version": "0.3.256",
       "released": "2027-01-02",
@@ -202,34 +214,31 @@
           "title": "Admin Runner service, two runner cards in Settings \u003e Service, Review suggests the runner and the decision."
         }
       ]
-    },
-    {
-      "version": "0.3.236",
-      "released": "2026-12-29",
-      "notes": [
-        {
-          "title": "PowerShell tools: new Execution tab (Limited or Admin Runner). The separate Admin Runner service is not built yet."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Emergency Access: Extend Access and a notification on the phone while a session is active (phone app 1.16); the bell says when access is extended or closed."
+      "title": "Agents can read the Emergency Access time left and ask for more; you allow it on the phone"
     },
     {
-      "title": "Add Agent lists disabled agents; clearer QR code texts; Requests shows that it is loading."
+      "title": "The phone shows whether each server is on, off or unreachable"
+    },
+    {
+      "title": "Dates are dd/mm/yyyy hh:mm; smaller Emergency Access controls with a countdown ring; QR codes renew themselves"
+    },
+    {
+      "title": "Audit Trail: search is in Customize; new tooltips on the top bar"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2027-01-02T08:03:18Z",
+  "publishedAt": "2027-01-02T10:53:57Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "9b58128798807395e818a9eeeb57354491c31d0d3f138e287b65556f24495072",
-    "count": 239
+    "sha256": "d70c81bffb1e9b9c5e7b3c01243250b18fc20742da147c66d069403c470f1a74",
+    "count": 240
   },
-  "releaseSequence": 239,
+  "releaseSequence": 240,
   "released": "2027-01-02",
   "schemaVersion": 1,
-  "version": "0.3.257"
+  "version": "0.3.258"
 }

@@ -2,6 +2,24 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.258",
+      "released": "2027-01-02",
+      "notes": [
+        {
+          "title": "Agents can read the Emergency Access time left and ask for more; you allow it on the phone"
+        },
+        {
+          "title": "The phone shows whether each server is on, off or unreachable"
+        },
+        {
+          "title": "Dates are dd/mm/yyyy hh:mm; smaller Emergency Access controls with a countdown ring; QR codes renew themselves"
+        },
+        {
+          "title": "Audit Trail: search is in Customize; new tooltips on the top bar"
+        }
+      ]
+    },
+    {
       "version": "0.3.257",
       "released": "2027-01-02",
       "notes": [
