@@ -12,7 +12,7 @@
   const unb64 = (text) => Uint8Array.from(atob(text.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
   const random = (n) => crypto.getRandomValues(new Uint8Array(n));
   const STORE = 'ariamcp-nuke'; // the name before the rename: kept, so that the phone keeps its key and its servers
-  const APP_VERSION = '1.14'; // version.json holds the same number: raise both, and the cache name in sw.js, with every change
+  const APP_VERSION = '1.15'; // version.json holds the same number: raise both, and the cache name in sw.js, with every change
   const RELEASES = 'https://raw.githubusercontent.com/giorgoc/public-media/main/';
   const load = () => { try { return JSON.parse(localStorage.getItem(STORE)) || {}; } catch { return {}; } };
   const save = (value) => localStorage.setItem(STORE, JSON.stringify(value));
@@ -23,6 +23,9 @@
   // stack: the screens opened on top of the tab (Settings: name, key, servers, then a server); opened: the id of that server
   let tab = 'agents', stack = [], opened = '';
   const waiting = {}; // by server id: the agents that wait for an approval, as the server last said
+  const active = {}; // by server id: the open sessions of the agents of this phone: { agent, until (ms), total (s) }
+  let session = null, closing = false; // the session whose screen is open: { id, agent }
+  const sessionOf = (id, agent) => (active[id] || []).find((x) => sameText(x.agent, agent) && x.until > Date.now());
   const sameText = (a, b) => a.toLowerCase() === b.toLowerCase();
   const serverOf = (id) => serversOf(load()).find((s) => s.id === id);
 
@@ -37,7 +40,7 @@
     const data = load();
     const page = stack[stack.length - 1] || '';
     for (const name of ['agents', 'settings', 'about']) $('view-' + name).hidden = !!page || tab !== name;
-    for (const name of ['name', 'key', 'servers', 'server']) $('view-' + name).hidden = page !== name;
+    for (const name of ['name', 'key', 'servers', 'server', 'session']) $('view-' + name).hidden = page !== name;
     for (const b of document.querySelectorAll('nav button')) b.toggleAttribute('aria-current', false), b.dataset.tab === tab && b.setAttribute('aria-current', 'page');
     const all = serversOf(data).sort((a, b) => a.name.localeCompare(b.name));
 
@@ -47,8 +50,16 @@
       const row = textNode('div', 'row agent', ''), name = textNode('span', 'name', '');
       name.append(textNode('span', 'agent-name', agent), textNode('span', 'server-name', server.name));
       row.append(name);
-      // with notifications on, Authorize is there only while the agent asks; a server that cannot say (none yet) keeps it
-      if (!server.watch || (waiting[server.id] || []).some((x) => sameText(x, agent))) {
+      // an open session: Connected, and a tap on the row opens its screen
+      if (sessionOf(server.id, agent)) {
+        row.append(textNode('span', 'badge', 'Connected'));
+        row.setAttribute('role', 'button');
+        row.tabIndex = 0;
+        const open = () => { session = { id: server.id, agent }; closing = false; $('session-message').hidden = true; push('session'); tick(); };
+        row.addEventListener('click', open);
+        row.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
+      } else if (!server.watch || server.off || (waiting[server.id] || []).some((x) => sameText(x, agent))) {
+        // with notifications on, Authorize is there only while the agent asks; a server that cannot say (none yet) keeps it
         const b = textNode('button', 'sign', 'Authorize');
         b.type = 'button';
         b.addEventListener('click', run(() => authorize(server.id, agent)));
@@ -58,14 +69,14 @@
     }));
     $('search').hidden = !rows.length;
     $('no-agents').hidden = !!rows.length;
-    const quiet = all.filter((s) => s.agents?.length && !s.watch).map((s) => s.name);
+    const quiet = all.filter((s) => s.agents?.length && (!s.watch || s.off)).map((s) => s.name);
     $('agent-note').hidden = !rows.length;
     $('agent-note').textContent = quiet.length
       ? `Authorize only when you have asked the agent. To see it only then, turn on notifications of ${quiet.join(', ')} in Settings, Servers.`
       : 'Authorize shows when an agent asks for Emergency Access.';
 
     $('name-value').textContent = data.name || '';
-    $('key-state').textContent = data.credential ? `${(data.fingerprint || '').slice(0, 9)}\u2026` : 'Not created';
+    $('key-state').textContent = data.credential ? data.fingerprint || '' : 'Not created';
     $('key-none').hidden = !!data.credential;
     $('key-made').hidden = !data.credential;
     $('fingerprint').textContent = data.fingerprint || '';
@@ -74,16 +85,14 @@
       const li = document.createElement('li'), b = textNode('button', 'row chevron', '');
       b.type = 'button';
       b.append(textNode('span', 'name', server.name));
-      b.addEventListener('click', () => { opened = server.id; $('notify-note').textContent = NOTIFY_NOTE; push('server'); });
+      b.addEventListener('click', () => { opened = server.id; $('notify-note').textContent = server.off ? OFF_NOTE : NOTIFY_NOTE; push('server'); });
       li.append(b);
       return li;
     }));
     $('no-servers').hidden = !!all.length;
     const server = all.find((s) => s.id === opened);
     $('server-title').textContent = server?.name || '';
-    const on = !!server?.notify;
-    $('notify-state').textContent = on ? 'On' : 'Off';
-    $('notify-on').textContent = on ? 'Turn on Again' : 'Turn on Notifications';
+    $('notify').checked = !!server?.notify;
     $('app-version').textContent = APP_VERSION;
     if (data.credential && !data.fingerprint) fingerprint(data.spki).then((print) => { save({ ...load(), fingerprint: print }); paint(); }).catch(() => {});
   }
@@ -169,6 +178,7 @@
 
   // Notifications: one subscription and one sending (VAPID) key for the phone, given to every server. Without permission or a push service it is empty and only the asking works.
   const NOTIFY_NOTE = 'You are told when an agent asks, and Authorize is shown only then.';
+  const OFF_NOTE = 'Notifications are off. Authorize is always shown.';
   async function allowNotifications() {
     if (!window.Notification) return false;
     if (Notification.permission === 'default') await Notification.requestPermission().catch(() => {});
@@ -194,7 +204,7 @@
   async function turnOn() {
     const server = serverOf(opened), note = $('notify-note');
     if (!server) return;
-    if (!load().credential) { note.textContent = 'Create your Device Key first.'; return; }
+    if (!load().credential) { note.textContent = 'Create your Device Key first.'; paint(); return; }
     const allowed = await allowNotifications();
     const subscribed = allowed ? await subscription() : '';
     const signed = subscribed ? b64(await crypto.subtle.digest('SHA-256', enc.encode(subscribed))) : '';
@@ -203,23 +213,91 @@
     try { sent = await call(server.address, 'subscribe', { token, push: subscribed }); }
     catch { note.textContent = `${server.name} could not be reached, or its AriaMCP is older and has no notifications.`; return; }
     if (!sent.ok || sent.answer.ok !== true) { note.textContent = `Not turned on: ${String(sent.answer.error || sent.status)}.`; return; }
-    keep({ ...serverOf(server.id), watch: sent.answer.watch, notify: !!sent.answer.push });
+    keep({ ...serverOf(server.id), watch: sent.answer.watch, notify: !!sent.answer.push, off: false });
     paint();
     note.textContent = sent.answer.push ? NOTIFY_NOTE : 'Authorize is now shown only when an agent asks. Notifications are not allowed or not available on this phone.';
+  }
+
+  // Off: the server forgets the address of this phone. The subscription of the browser stays: the other servers use it.
+  async function turnOff() {
+    const server = serverOf(opened), note = $('notify-note');
+    if (!server) return;
+    const token = await signClaim({ s: server.id, p: 'watch', k: 'off' });
+    let sent;
+    try { sent = await call(server.address, 'subscribe', { token, off: true }); }
+    catch { note.textContent = `${server.name} could not be reached.`; return; }
+    if (!sent.ok || sent.answer.ok !== true) { note.textContent = `Not turned off: ${String(sent.answer.error || sent.status)}.`; return; }
+    keep({ ...serverOf(server.id), watch: sent.answer.watch, notify: false, off: true });
+    note.textContent = OFF_NOTE;
+  }
+  async function notifications() {
+    const box = $('notify'), on = box.checked;
+    box.disabled = true;
+    try { await (on ? turnOn() : turnOff()); }
+    finally { box.disabled = false; paint(); }
+  }
+
+  // The screen of an open session: what is left of it, and the Kill Switch.
+  function leaveSession() { if (!closing && stack[stack.length - 1] === 'session') { closing = true; history.back(); } }
+  function tick() {
+    let ended = false;
+    for (const [id, list] of Object.entries(active)) {
+      const left = list.filter((x) => x.until > Date.now());
+      if (left.length !== list.length) { active[id] = left; ended = true; }
+    }
+    if (ended && !document.querySelector('.swipe.open, .swipe.dragging')) paint();
+    if (stack[stack.length - 1] !== 'session' || !session) return;
+    const s = sessionOf(session.id, session.agent);
+    if (!s) { leaveSession(); return; }
+    const seconds = Math.ceil((s.until - Date.now()) / 1000);
+    const clock = (n) => `${String(Math.floor(n / 60)).padStart(2, '0')}:${String(n % 60).padStart(2, '0')}`;
+    $('session-agent').textContent = s.agent;
+    $('session-server').textContent = serverOf(session.id)?.name || '';
+    $('ring-time').textContent = clock(seconds);
+    $('ring-total').textContent = `remaining of ${clock(s.total)}`;
+    $('ring-left').style.strokeDasharray = `${Math.min(100, (seconds / s.total) * 100)} 100`;
+  }
+  async function kill() {
+    const current = session, server = current && serverOf(current.id), note = $('session-message');
+    if (!server || $('kill').disabled) return;
+    const fail = (text) => { note.textContent = text; note.hidden = false; };
+    note.hidden = true;
+    $('kill').disabled = true;
+    try {
+      const token = await signClaim({ s: server.id, a: current.agent, p: 'kill' });
+      let sent;
+      try { sent = await call(server.address, 'kill', { token }); }
+      catch { fail(`${server.name} could not be reached. Use the Kill Switch on the server.`); return; }
+      if (sent.status === 404) { fail(`Emergency Access is off on ${server.name}, or its AriaMCP is older. Use the Kill Switch on the server.`); return; }
+      if (!sent.ok || sent.answer.ok !== true) { fail(`Not closed: ${String(sent.answer.error || sent.status)}.`); return; }
+      active[server.id] = (active[server.id] || []).filter((x) => !sameText(x.agent, current.agent));
+      showResult(`Closed. ${current.agent} has no Emergency Access on ${server.name} now.`, true);
+      leaveSession();
+    } catch (error) {
+      fail(sayError(error));
+    } finally { $('kill').disabled = false; }
   }
 
   // Asks every server that knows this phone whether an agent waits; only while My Agents is on the screen.
   let polling = false;
   async function poll() {
-    if (polling || document.hidden || tab !== 'agents' || stack.length) return;
+    if (polling || document.hidden || tab !== 'agents' || (stack.length && stack[stack.length - 1] !== 'session')) return;
     polling = true;
     let changed = false;
     await Promise.all(serversOf(load()).filter((s) => s.watch && s.agents?.length).map(async (server) => {
       let agents = [];
       try {
         const sent = await call(server.address, 'waiting', { watch: server.watch });
-        if (sent.status === 403) { const now = serverOf(server.id); if (now && now.watch === server.watch) { delete now.watch; delete now.notify; keep(now); changed = true; } }
-        else if (sent.ok) agents = sent.answer.agents || [];
+        if (sent.status === 403) { const now = serverOf(server.id); if (now && now.watch === server.watch) { delete now.watch; delete now.notify; delete now.off; keep(now); changed = true; } }
+        else if (sent.ok) {
+          agents = sent.answer.agents || [];
+          if (sent.answer.active) { // an older server says nothing about sessions
+            const list = sent.answer.active.map((x) => ({ agent: String(x.agent), until: Date.now() + Number(x.seconds) * 1000, total: Number(x.total) }));
+            const names = (l) => JSON.stringify(l.map((x) => x.agent));
+            if (names(list) !== names(active[server.id] || [])) changed = true;
+            active[server.id] = list;
+          }
+        }
       } catch { /* not reached: nobody can be authorized there now either */ }
       if (JSON.stringify(waiting[server.id] || []) !== JSON.stringify(agents)) { waiting[server.id] = agents; changed = true; }
     }));
@@ -296,7 +374,11 @@
     }
     if (code.kind === 'key' && !registering) {
       // the key of this phone is registered from Settings, not from the + of a list
-      await ask('This code registers your key', 'Open Settings and tap Add Key to Server.');
+      await ask('This code registers your key', 'Open the server in Settings, Servers, and tap Register Device Key.');
+      return;
+    }
+    if (code.kind === 'key' && code.id !== opened) {
+      await failed('That is the code of another server', `It is of ${code.name}. Open that server and tap Register Device Key.`);
       return;
     }
     if (code.kind === 'key') {
@@ -309,10 +391,10 @@
       await ask(sent.answer.known ? `This phone is already on ${code.name}` : 'Sent', sent.answer.known ? '' : `Press Accept on ${code.name}.`, { tone: 'good' });
       return;
     }
-    const first = `This phone is not added to ${code.name} yet. On the server press + Add Key, then scan that code from Settings, Add Key to Server.`;
+    const first = `This phone is not added to ${code.name} yet. Add the server with + in Settings, Servers, open it, tap Register Device Key and scan the code of + Add Key.`;
     if (!load().credential) { await failed('Create your Device Key first', 'Settings, Device Key, Create Key.'); return; }
     if (!(await ask(`Add ${code.agent} from ${code.name}`, '', { ok: 'Continue', cancel: true }))) return;
-    const allowed = await allowNotifications();
+    const allowed = !server.off && await allowNotifications();
     const subscribed = allowed ? await subscription() : '';
     const token = await signClaim({ s: code.id, a: code.agent, p: 'link', k: code.secret });
     const sent = await call(code.address, 'link', { token, push: subscribed });
@@ -322,7 +404,7 @@
       return;
     }
     if (!server.agents.some((x) => sameText(x, code.agent))) server.agents = [...server.agents, code.agent];
-    if (sent.answer.watch) { server.watch = sent.answer.watch; server.notify = !!subscribed; }
+    if (sent.answer.watch) { server.watch = sent.answer.watch; server.notify = !!subscribed; server.off = !!server.off; }
     keep(server);
     paint();
     await ask(`${code.agent} added`, '', { tone: 'good' });
@@ -332,10 +414,10 @@
 
   // The camera: a picture of it is read a few times a second, on this phone; nothing of it is kept or sent.
   let camera = null, looking = 0;
-  let registering = false; // the camera was opened from Settings, Add Key to Server
+  let registering = false; // the camera was opened by Register Device Key of a server
   async function scan(title) {
     say('');
-    registering = title === 'Add Key to Server';
+    registering = title === 'Register Device Key';
     $('scan-title').textContent = title;
     $('scan-note').textContent = '';
     $('scanner').hidden = false;
@@ -477,12 +559,16 @@
       const token = await signClaim({ s: server.id, a: agent });
       showResult('Sending\u2026', true);
       let sent;
-      try { sent = await call(server.address, 'approve', { token }); }
+      try { sent = await call(server.address, 'approve', { token, watch: !server.watch }); }
       catch { showResult(`${server.name} could not be reached. Check the connection. If its address changed, scan Register Server to Phone again.`, false); return; }
       if (sent.ok && sent.answer.ok === true) showResult(`Approved. ${agent} can use Emergency Access on ${server.name} for ${Number(sent.answer.minutes)} minutes. Tell the agent.`, true);
       else if (sent.status === 404) showResult(`Not approved: Emergency Access is off on ${server.name}.`, false);
       else showResult(`Not approved: ${String(sent.answer.error || sent.status)}.`, false);
       waiting[server.id] = (waiting[server.id] || []).filter((x) => !sameText(x, agent));
+      if (sent.ok && sent.answer.ok === true && sent.answer.seconds) {
+        if (sent.answer.watch) keep({ ...serverOf(server.id), watch: sent.answer.watch });
+        active[server.id] = [...(active[server.id] || []).filter((x) => !sameText(x.agent, agent)), { agent, until: Date.now() + Number(sent.answer.seconds) * 1000, total: Number(sent.answer.total) }];
+      }
       if (sent.ok) paint();
     } finally { signing = false; }
   }
@@ -492,7 +578,8 @@
     if (!confirm('Forget this key? This phone must then be added to every server again.')) return;
     const data = load();
     delete data.credential; delete data.spki; delete data.publicKey; delete data.fingerprint;
-    for (const s of data.servers || []) { delete s.watch; delete s.notify; }
+    for (const s of data.servers || []) { delete s.watch; delete s.notify; delete s.off; }
+    for (const id of Object.keys(active)) delete active[id];
     save(data);
     paint();
   });
@@ -501,12 +588,14 @@
   $('add-agent').addEventListener('click', run(() => scan('Add Agent')));
   $('add-server').addEventListener('click', run(() => scan('Add Server')));
   $('register-key').addEventListener('click', run(async () => {
-    if (load().credential) { await scan('Add Key to Server'); return; }
+    if (load().credential) { await scan('Register Device Key'); return; }
     await ask('Create your Device Key first', '');
     push('key');
   }));
   $('create-key').addEventListener('click', run(createKey));
-  $('notify-on').addEventListener('click', run(turnOn));
+  $('notify').addEventListener('change', run(notifications));
+  $('kill').addEventListener('click', run(kill));
+  setInterval(tick, 500);
   $('remove-server').addEventListener('click', removeServer);
   for (const b of document.querySelectorAll('[data-page]')) b.addEventListener('click', () => push(b.dataset.page));
   for (const b of document.querySelectorAll('.page .back')) b.addEventListener('click', () => history.back());

@@ -128,3 +128,25 @@ button.row { min-height: 48px; }
 #view-name .row input { text-align: left; color: var(--text); }
 .oneui .row.agent { min-height: 68px; }
 .oneui .row.centred { color: var(--tint); }
+h2 + .group { margin-top: 0; }
+label.row { cursor: pointer; }
+/* an on/off switch, as the phone's own */
+.row input.switch { flex: none; appearance: none; -webkit-appearance: none; position: relative; width: 50px; height: 30px; padding: 0; border-radius: 15px; background: var(--line); cursor: pointer; transition: background .18s ease; }
+.row input.switch::after { content: ""; position: absolute; top: 2px; left: 2px; width: 26px; height: 26px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.35); transition: transform .18s ease; }
+.row input.switch:checked { background: var(--tint); }
+.row input.switch:checked::after { transform: translateX(20px); }
+.row input.switch:disabled { opacity: .5; }
+/* an open session: Connected on its row, then the ring of the time that is left and the Kill Switch */
+.badge { color: #fff; background: var(--red); border-radius: 16px; padding: 4px 12px; font-size: 13px; font-weight: 700; white-space: nowrap; }
+.row.agent[role="button"] { cursor: pointer; }
+.ring { position: relative; width: 208px; margin: 24px auto 0; }
+.ring svg { display: block; width: 208px; height: 208px; fill: none; stroke-width: 12; }
+.ring .track { stroke: var(--line); }
+.ring .left { stroke: var(--red); stroke-linecap: round; transition: stroke-dasharray .5s linear; }
+.ring-text { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.ring-text strong { font-size: 44px; font-weight: 300; font-variant-numeric: tabular-nums; }
+.ring-text span { font-size: 13px; color: var(--muted); }
+.session-server { text-align: center; margin-top: 18px; }
+.note.session-note, .oneui .note.session-note { text-align: center; margin: 2px 16px 0; }
+#session-message { text-align: center; }
+#kill { margin-top: 40px; }
