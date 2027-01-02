@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.256/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21933318,
-      "sha256": "9637f19d8cd84578ffd7f2231de8943498d7296179f85c0113286df56ea09f79",
+      "file": "releases/0.3.257/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21923167,
+      "sha256": "109ec2ca89954b90463e74fdced709ca137ab8ec91c47c5e45e8a539da4c9204",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,33 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.256/AriaMCP-Setup.exe",
-      "sizeBytes": 16609887,
-      "sha256": "28eff20334e3d274934a5deafe78ebc7934155f324efab9d1ef715321140982e"
+      "file": "releases/0.3.257/AriaMCP-Setup.exe",
+      "sizeBytes": 16611655,
+      "sha256": "5359450fb5e74b668d1797338b857d50d91b1d1413003a5f23e86994cc1dffb7"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.256/AriaMCP-Portable.zip",
-      "sizeBytes": 20731086,
-      "sha256": "5bf6e687e1b637f8c8c7a89b930fe1ebf0cc79dcc8aa515170b9ed6106041c4e"
+      "file": "releases/0.3.257/AriaMCP-Portable.zip",
+      "sizeBytes": 20739331,
+      "sha256": "bab3e1f35a08e6b747936ceeba95ae399dd2f0b42994b7803048fab8991dec58"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.256",
+      "released": "2027-01-02",
+      "notes": [
+        {
+          "title": "Emergency Access on the phone: Connected with the time left and a Kill Switch, Notifications switch, Register Device Key inside the server, titled Settings."
+        },
+        {
+          "title": "Add Agent shows the agents as in the list, with a search."
+        }
+      ]
+    },
     {
       "version": "0.3.255",
       "released": "2027-01-01",
@@ -199,34 +211,25 @@
           "title": "PowerShell tools: new Execution tab (Limited or Admin Runner). The separate Admin Runner service is not built yet."
         }
       ]
-    },
-    {
-      "version": "0.3.235",
-      "released": "2026-12-29",
-      "notes": [
-        {
-          "title": "Groundwork for locking the data folder (not switched on)"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Emergency Access on the phone: Connected with the time left and a Kill Switch, Notifications switch, Register Device Key inside the server, titled Settings."
+      "title": "Emergency Access: Extend Access and a notification on the phone while a session is active (phone app 1.16); the bell says when access is extended or closed."
     },
     {
-      "title": "Add Agent shows the agents as in the list, with a search."
+      "title": "Add Agent lists disabled agents; clearer QR code texts; Requests shows that it is loading."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2027-01-02T06:56:59Z",
+  "publishedAt": "2027-01-02T08:03:18Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "3a896eea98aa34c29b4b7a3892ff9870c5278ee12af4d3e3fdaee339e626b98a",
-    "count": 238
+    "sha256": "9b58128798807395e818a9eeeb57354491c31d0d3f138e287b65556f24495072",
+    "count": 239
   },
-  "releaseSequence": 238,
+  "releaseSequence": 239,
   "released": "2027-01-02",
   "schemaVersion": 1,
-  "version": "0.3.256"
+  "version": "0.3.257"
 }

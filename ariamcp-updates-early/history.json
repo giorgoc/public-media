@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.257",
+      "released": "2027-01-02",
+      "notes": [
+        {
+          "title": "Emergency Access: Extend Access and a notification on the phone while a session is active (phone app 1.16); the bell says when access is extended or closed."
+        },
+        {
+          "title": "Add Agent lists disabled agents; clearer QR code texts; Requests shows that it is loading."
+        }
+      ]
+    },
+    {
       "version": "0.3.256",
       "released": "2027-01-02",
       "notes": [
