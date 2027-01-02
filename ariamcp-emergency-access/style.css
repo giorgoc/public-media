@@ -156,6 +156,15 @@ button.plain { display: block; width: 100%; min-height: 50px; margin-top: 10px; 
 .ask { background: var(--card); border-radius: 22px; padding: 18px 16px; margin-top: 24px; text-align: center; }
 .ask strong { font-size: 17px; }
 .ask p { color: var(--muted); margin: 6px 0 4px; overflow-wrap: anywhere; }
+/* Settings: what stands at the end of a row with a switch */
+.row-end { display: flex; align-items: center; gap: 8px; margin-left: auto; }
+.retry { color: var(--tint); min-height: 44px; margin-right: 4px; }
+.row .tick { color: var(--tint); }
+button.row:disabled { opacity: .45; cursor: default; }
+/* the lock of the app */
+#lock { position: fixed; inset: 0; z-index: 9; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 32px; background: var(--bg); padding: 32px; }
+#lock img { width: min(36vw, 160px); }
+#lock button.primary { max-width: 260px; }
 /* the state of a server: answers and on, answers and off, not reached */
 .dot { flex: none; width: 10px; height: 10px; border-radius: 50%; background: #8e8e93; }
 .dot.on { background: #34c759; }

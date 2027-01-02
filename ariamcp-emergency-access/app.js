@@ -12,7 +12,7 @@
   const unb64 = (text) => Uint8Array.from(atob(text.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
   const random = (n) => crypto.getRandomValues(new Uint8Array(n));
   const STORE = 'ariamcp-nuke'; // the name before the rename: kept, so that the phone keeps its key and its servers
-  const APP_VERSION = '1.17'; // version.json holds the same number: raise both, and the cache name in sw.js, with every change
+  const APP_VERSION = '1.18'; // version.json holds the same number: raise both, and the cache name in sw.js, with every change
   const RELEASES = 'https://raw.githubusercontent.com/giorgoc/public-media/main/';
   const load = () => { try { return JSON.parse(localStorage.getItem(STORE)) || {}; } catch { return {}; } };
   const save = (value) => localStorage.setItem(STORE, JSON.stringify(value));
@@ -44,7 +44,7 @@
     const data = load();
     const page = stack[stack.length - 1] || '';
     for (const name of ['agents', 'settings', 'about']) $('view-' + name).hidden = !!page || tab !== name;
-    for (const name of ['name', 'key', 'servers', 'server', 'session', 'extend']) $('view-' + name).hidden = page !== name;
+    for (const name of ['name', 'key', 'servers', 'server', 'security', 'lockafter', 'session', 'extend']) $('view-' + name).hidden = page !== name;
     for (const b of document.querySelectorAll('nav button')) b.toggleAttribute('aria-current', false), b.dataset.tab === tab && b.setAttribute('aria-current', 'page');
     const all = serversOf(data).sort((a, b) => a.name.localeCompare(b.name));
 
@@ -62,8 +62,8 @@
         const open = () => openSession(server.id, agent);
         row.addEventListener('click', open);
         row.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
-      } else if (!server.watch || server.off || (waiting[server.id] || []).some((x) => sameText(x, agent))) {
-        // with notifications on, Authorize is there only while the agent asks; a server that cannot say (none yet) keeps it
+      } else if (!server.watch || notifyChoice(data) === false || (waiting[server.id] || []).some((x) => sameText(x, agent))) {
+        // with notifications not switched off, Authorize is there only while the agent asks; a server that cannot say (none yet) keeps it
         const b = textNode('button', 'sign', 'Authorize');
         b.type = 'button';
         b.addEventListener('click', run(() => authorize(server.id, agent)));
@@ -73,10 +73,11 @@
     }));
     $('search').hidden = !rows.length;
     $('no-agents').hidden = !!rows.length;
-    const quiet = all.filter((s) => s.agents?.length && (!s.watch || s.off)).map((s) => s.name);
+    const choice = notifyChoice(data);
+    const quiet = targets(data).filter((s) => !s.watch || choice === false);
     $('agent-note').hidden = !rows.length;
     $('agent-note').textContent = quiet.length
-      ? `Authorize only when you have asked the agent. To see it only then, turn on notifications of ${quiet.join(', ')} in Settings, Servers.`
+      ? `Authorize only when you have asked the agent. To see it only then, ${choice ? 'tap Retry next to' : 'turn on'} Notifications in Settings.`
       : 'Authorize shows when an agent asks for Emergency Access.';
 
     $('name-value').textContent = data.name || '';
@@ -92,14 +93,30 @@
       dot.setAttribute('role', 'img');
       dot.setAttribute('aria-label', STATE_NAMES[state[server.id] || 'gone']);
       b.append(dot, textNode('span', 'name', server.name));
-      b.addEventListener('click', () => { opened = server.id; $('notify-note').textContent = server.off ? OFF_NOTE : NOTIFY_NOTE; push('server'); });
+      b.addEventListener('click', () => { opened = server.id; push('server'); });
       li.append(b);
       return li;
     }));
     $('no-servers').hidden = !!all.length;
     const server = all.find((s) => s.id === opened);
     $('server-title').textContent = server?.name || '';
-    $('notify').checked = !!server?.notify;
+    const followers = targets(data), missing = choice === undefined ? 0 : followers.filter((s) => !follows(s, choice)).length;
+    $('notify').checked = choice === true;
+    $('notify').disabled = switching;
+    $('notify-count').textContent = `${followers.length - missing} of ${followers.length} \u00b7`;
+    $('notify-count').hidden = $('notify-retry').hidden = !missing || switching;
+    $('lock-state').textContent = lockOn() ? 'On' : 'Off';
+    $('lock-app').checked = lockOn();
+    $('lock-after').disabled = !lockOn();
+    $('lock-after-value').textContent = `${lockAfter()} min`;
+    $('lock-times').replaceChildren(...LOCK_TIMES.map((n) => {
+      const b = textNode('button', 'row', ''), tick = textNode('span', 'tick', n === lockAfter() ? '\u2713' : '');
+      b.type = 'button';
+      b.append(textNode('span', '', n === 1 ? '1 minute' : `${n} minutes`), tick);
+      b.setAttribute('aria-pressed', String(n === lockAfter()));
+      b.addEventListener('click', () => { save({ ...load(), lockAfter: n }); history.back(); });
+      return b;
+    }));
     $('app-version').textContent = APP_VERSION;
     if (data.credential && !data.fingerprint) fingerprint(data.spki).then((print) => { save({ ...load(), fingerprint: print }); paint(); }).catch(() => {});
   }
@@ -186,8 +203,6 @@
   }
 
   // Notifications: one subscription and one sending (VAPID) key for the phone, given to every server. Without permission or a push service it is empty and only the asking works.
-  const NOTIFY_NOTE = 'You are told when an agent asks, and Authorize is shown only then.';
-  const OFF_NOTE = 'Notifications are off. Authorize is always shown.';
   async function allowNotifications() {
     if (!window.Notification) return false;
     if (Notification.permission === 'default') await Notification.requestPermission().catch(() => {});
@@ -210,40 +225,72 @@
       return JSON.stringify({ endpoint: sub.endpoint, p256dh: keys.p256dh, auth: keys.auth, key: vapid.d });
     } catch { return ''; }
   }
-  async function turnOn() {
-    const server = serverOf(opened), note = $('notify-note');
-    if (!server) return;
-    if (!load().credential) { note.textContent = 'Create your Device Key first.'; paint(); return; }
-    const allowed = await allowNotifications();
-    const subscribed = allowed ? await subscription() : '';
-    const signed = subscribed ? b64(await crypto.subtle.digest('SHA-256', enc.encode(subscribed))) : '';
-    const token = await signClaim({ s: server.id, p: 'watch', k: signed });
-    let sent;
-    try { sent = await call(server.address, 'subscribe', { token, push: subscribed }); }
-    catch { note.textContent = `${server.name} could not be reached, or its AriaMCP is older and has no notifications.`; return; }
-    if (!sent.ok || sent.answer.ok !== true) { note.textContent = `Not turned on: ${String(sent.answer.error || sent.status)}.`; return; }
-    keep({ ...serverOf(server.id), watch: sent.answer.watch, notify: !!sent.answer.push, off: false });
-    paint();
-    note.textContent = sent.answer.push ? NOTIFY_NOTE : 'Authorize is now shown only when an agent asks. Notifications are not allowed or not available on this phone.';
+  // One switch for all servers (Settings). Each server takes a signature of its own: a single one for several could be used by one server on another.
+  // With it off, Authorize is always shown. It follows a server that has an agent of this phone; Retry is for those it does not follow yet.
+  const targets = (data) => serversOf(data).filter((s) => s.agents?.length);
+  // before 1.18 each server had its own switch: what was chosen there holds
+  const notifyChoice = (data) => data.notifications ?? (serversOf(data).some((s) => s.notify) ? true : serversOf(data).some((s) => s.off) ? false : undefined);
+  const follows = (server, on) => !!server.notify === on;
+  let switching = false;
+  async function setNotifications(on) {
+    if (switching) return;
+    if (on && !load().credential) { await ask('Create your Device Key first', 'Settings, Device Key, Create Key.'); return; }
+    switching = true;
+    const was = notifyChoice(load());
+    const done = () => targets(load()).filter((s) => follows(s, on)).length;
+    const started = done();
+    const undo = () => { save({ ...load(), notifications: was }); };
+    try {
+      let push = '';
+      if (on) {
+        push = (await allowNotifications()) ? await subscription() : '';
+        if (!push) { undo(); await failed('Notifications are not available', 'Allow the notifications of this app in the settings of the phone.'); return; }
+      }
+      const signed = on ? b64(await crypto.subtle.digest('SHA-256', enc.encode(push))) : 'off';
+      save({ ...load(), notifications: on });
+      for (const server of targets(load()).filter((s) => !follows(s, on))) {
+        if (!(await reached(server))) continue; // no signature is asked for a server that does not answer
+        const token = await signClaim({ s: server.id, p: 'watch', k: signed });
+        let sent;
+        try { sent = await call(server.address, 'subscribe', on ? { token, push } : { token, off: true }); }
+        catch { continue; }
+        if (!sent.ok || sent.answer.ok !== true) continue;
+        const kept = { ...serverOf(server.id), watch: sent.answer.watch, notify: on && !!sent.answer.push };
+        delete kept.off;
+        keep(kept);
+      }
+    } catch (error) {
+      if (done() === started) undo(); // cancelled before anything changed
+      throw error;
+    } finally { switching = false; paint(); }
   }
 
-  // Off: the server forgets the address of this phone. The subscription of the browser stays: the other servers use it.
-  async function turnOff() {
-    const server = serverOf(opened), note = $('notify-note');
-    if (!server) return;
-    const token = await signClaim({ s: server.id, p: 'watch', k: 'off' });
-    let sent;
-    try { sent = await call(server.address, 'subscribe', { token, off: true }); }
-    catch { note.textContent = `${server.name} could not be reached.`; return; }
-    if (!sent.ok || sent.answer.ok !== true) { note.textContent = `Not turned off: ${String(sent.answer.error || sent.status)}.`; return; }
-    keep({ ...serverOf(server.id), watch: sent.answer.watch, notify: false, off: true });
-    note.textContent = OFF_NOTE;
+  // App Security: with Lock App on the screen stays closed until the key of this phone confirms the person. It is a lock of the screen; nothing of it goes to a server.
+  const LOCK_TIMES = [1, 2, 3, 4, 5];
+  const lockOn = () => !!(load().lock && load().credential);
+  const lockAfter = () => (LOCK_TIMES.includes(load().lockAfter) ? load().lockAfter : 1);
+  const verifyPerson = () => navigator.credentials.get({ publicKey: { rpId: location.hostname, challenge: random(32), allowCredentials: [{ type: 'public-key', id: unb64(load().credential) }], userVerification: 'required', timeout: 60000 } });
+  function showLock(on) {
+    $('lock').hidden = !on;
+    for (const part of document.querySelectorAll('main, nav')) part.inert = on;
   }
-  async function notifications() {
-    const box = $('notify'), on = box.checked;
+  let unlocking = false, hiddenAt = 0;
+  async function unlock() {
+    if (unlocking) return;
+    unlocking = true;
+    try { await verifyPerson(); showLock(false); }
+    catch { /* cancelled, or the phone wants a tap first: Unlock stays */ }
+    finally { unlocking = false; }
+  }
+  async function switchLock() {
+    const box = $('lock-app'), on = box.checked;
+    box.checked = !on; // until the person is confirmed
     box.disabled = true;
-    try { await (on ? turnOn() : turnOff()); }
-    finally { box.disabled = false; paint(); }
+    try {
+      if (on && !load().credential) await createKey(); // making the key confirms the person
+      else await verifyPerson();
+      save({ ...load(), lock: on });
+    } finally { box.disabled = false; paint(); }
   }
 
   // The screen of an open session: what is left of it, the Kill Switch and Extend Access.
@@ -366,7 +413,7 @@
           if (hello.ok && hello.answer.id === server.id) now = 'on';
         } else {
           const sent = await call(server.address, 'waiting', { watch: server.watch }, true);
-          if (sent.status === 403) { const kept = serverOf(server.id); if (kept && kept.watch === server.watch) { delete kept.watch; delete kept.notify; delete kept.off; keep(kept); changed = true; } }
+          if (sent.status === 403) { const kept = serverOf(server.id); if (kept && kept.watch === server.watch) { delete kept.watch; delete kept.notify; keep(kept); changed = true; } }
           else if (sent.ok && sent.answer.off) { now = 'off'; if (active[server.id]?.length) { active[server.id] = []; changed = true; } }
           else if (sent.ok) {
             now = 'on';
@@ -478,7 +525,7 @@
     const first = `This phone is not added to ${code.name} yet. Add the server with + in Settings, Servers, open it, tap Register Device Key and scan the code of + Add Key.`;
     if (!load().credential) { await failed('Create your Device Key first', 'Settings, Device Key, Create Key.'); return; }
     if (!(await ask(`Add ${code.agent} from ${code.name}`, '', { ok: 'Continue', cancel: true }))) return;
-    const allowed = !server.off && await allowNotifications();
+    const allowed = notifyChoice(load()) !== false && await allowNotifications();
     const subscribed = allowed ? await subscription() : '';
     const token = await signClaim({ s: code.id, a: code.agent, p: 'link', k: code.secret });
     const sent = await call(code.address, 'link', { token, push: subscribed });
@@ -488,8 +535,9 @@
       return;
     }
     if (!server.agents.some((x) => sameText(x, code.agent))) server.agents = [...server.agents, code.agent];
-    if (sent.answer.watch) { server.watch = sent.answer.watch; server.notify = !!subscribed; server.off = !!server.off; }
+    if (sent.answer.watch) { server.watch = sent.answer.watch; server.notify = !!subscribed; delete server.off; }
     keep(server);
+    if (subscribed && load().notifications === undefined) save({ ...load(), notifications: true });
     paint();
     await ask(`${code.agent} added`, '', { tone: 'good' });
     if (tab !== 'agents' || stack.length) show('agents');
@@ -661,7 +709,7 @@
   $('forget').addEventListener('click', () => {
     if (!confirm('Forget this key? This phone must then be added to every server again.')) return;
     const data = load();
-    delete data.credential; delete data.spki; delete data.publicKey; delete data.fingerprint;
+    delete data.credential; delete data.spki; delete data.publicKey; delete data.fingerprint; delete data.lock; delete data.notifications;
     for (const s of data.servers || []) { delete s.watch; delete s.notify; delete s.off; }
     for (const id of Object.keys(active)) delete active[id];
     save(data);
@@ -677,7 +725,15 @@
     push('key');
   }));
   $('create-key').addEventListener('click', run(createKey));
-  $('notify').addEventListener('change', run(notifications));
+  $('notify').addEventListener('change', run(() => setNotifications($('notify').checked)));
+  $('notify-retry').addEventListener('click', run(() => setNotifications(notifyChoice(load()))));
+  $('lock-app').addEventListener('change', run(switchLock));
+  $('unlock').addEventListener('click', unlock);
+  document.addEventListener('visibilitychange', () => {
+    if (!$('lock').hidden) return;
+    if (document.hidden) { hiddenAt = Date.now(); return; }
+    if (lockOn() && hiddenAt && Date.now() - hiddenAt >= lockAfter() * 60000) { showLock(true); unlock(); }
+  });
   $('kill').addEventListener('click', run(kill));
   $('allow').addEventListener('click', run(async () => { const s = session && sessionOf(session.id, session.agent); if (s?.asks) await extend(s.asks.minutes); }));
   $('not-now').addEventListener('click', run(notNow));
@@ -717,6 +773,7 @@
   if (!window.PublicKeyCredential) say('This browser cannot make a key. Open the page in Safari or Chrome.');
   navigator.serviceWorker?.register('sw.js').catch(() => {});
   navigator.storage?.persist?.().catch(() => {});
+  if (lockOn()) { showLock(true); unlock(); }
   paint();
   poll();
   lookForUpdate();
