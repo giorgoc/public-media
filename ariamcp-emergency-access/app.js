@@ -12,7 +12,7 @@
   const unb64 = (text) => Uint8Array.from(atob(text.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
   const random = (n) => crypto.getRandomValues(new Uint8Array(n));
   const STORE = 'ariamcp-nuke'; // the name before the rename: kept, so that the phone keeps its key and its servers
-  const APP_VERSION = '1.16'; // version.json holds the same number: raise both, and the cache name in sw.js, with every change
+  const APP_VERSION = '1.17'; // version.json holds the same number: raise both, and the cache name in sw.js, with every change
   const RELEASES = 'https://raw.githubusercontent.com/giorgoc/public-media/main/';
   const load = () => { try { return JSON.parse(localStorage.getItem(STORE)) || {}; } catch { return {}; } };
   const save = (value) => localStorage.setItem(STORE, JSON.stringify(value));
@@ -23,6 +23,8 @@
   // stack: the screens opened on top of the tab (Settings: name, key, servers, then a server); opened: the id of that server
   let tab = 'agents', stack = [], opened = '';
   const waiting = {}; // by server id: the agents that wait for an approval, as the server last said
+  const state = {}; // by server id: 'on' (answers, Emergency Access on), 'off' (answers, switched off) or 'gone' (not reached)
+  const STATE_NAMES = { on: 'available', off: 'Emergency Access is off', gone: 'cannot be reached' };
   const active = {}; // by server id: the open sessions of the agents of this phone: { agent, until (ms), total (s) }
   let session = null; // the session whose screen is open: { id, agent }
   let wanted = null; // the session that a tap on a notification asks for, until the server has told of it: { id, agent, until }
@@ -86,7 +88,10 @@
     $('server-list').replaceChildren(...all.map((server) => {
       const li = document.createElement('li'), b = textNode('button', 'row chevron', '');
       b.type = 'button';
-      b.append(textNode('span', 'name', server.name));
+      const dot = textNode('span', `dot ${state[server.id] || 'gone'}`, '');
+      dot.setAttribute('role', 'img');
+      dot.setAttribute('aria-label', STATE_NAMES[state[server.id] || 'gone']);
+      b.append(dot, textNode('span', 'name', server.name));
       b.addEventListener('click', () => { opened = server.id; $('notify-note').textContent = server.off ? OFF_NOTE : NOTIFY_NOTE; push('server'); });
       li.append(b);
       return li;
@@ -167,6 +172,7 @@
     stack.push(page);
     history.pushState({ page }, ''); // so that the phone's Back closes this screen
     paint();
+    if (page === 'servers') poll();
     scrollTo(0, 0);
   }
   function pop() { say(''); stack.pop(); paint(); }
@@ -174,6 +180,7 @@
     say(''); clearResult();
     if (stack.length) { const n = stack.length; stack = []; history.go(-n); }
     tab = name; paint(); scrollTo(0, 0);
+    if (name === 'settings') poll();
     if (name === 'about') versions();
     if (name === 'agents') poll();
   }
@@ -284,6 +291,17 @@
       fail(sayError(error));
     } finally { extending = false; tick(); }
   }
+  const minutesText = (n) => (PERIODS.find(([m]) => m === n) || [n, `${n} minutes`])[1];
+  // "Not Now": the request goes; nothing is added and the session stays as it is
+  async function notNow() {
+    const current = session, server = current && serverOf(current.id);
+    const s = current && sessionOf(current.id, current.agent);
+    if (!server || !s) return;
+    delete s.asks;
+    tick();
+    try { await call(server.address, 'decline', { watch: server.watch, agent: current.agent }); }
+    catch { /* the request dies with the access */ }
+  }
   function tick() {
     let ended = false;
     for (const [id, list] of Object.entries(active)) {
@@ -303,6 +321,12 @@
     $('ring-time').textContent = clock(seconds);
     $('ring-total').textContent = `remaining of ${clock(s.total)}`;
     $('ring-left').style.strokeDasharray = `${Math.min(100, (seconds / s.total) * 100)} 100`;
+    $('ask-box').hidden = !s.asks;
+    if (s.asks) {
+      $('ask-title').textContent = `${s.agent} has requested ${s.asks.minutes === 60 ? '1 more hour' : `${s.asks.minutes} more minutes`}`;
+      $('ask-reason').textContent = s.asks.reason;
+      $('allow').textContent = `Allow ${minutesText(s.asks.minutes).replace(/\b[a-z]/g, (c) => c.toUpperCase())}`;
+    }
   }
   async function kill() {
     const current = session, server = current && serverOf(current.id), note = $('session-message');
@@ -325,31 +349,43 @@
     } finally { $('kill').disabled = false; }
   }
 
-  // Asks every server that knows this phone whether an agent waits; only while My Agents is on the screen.
+  // Asks every server that knows this phone whether an agent waits, while My Agents or a session is on the screen; and for the dot of each server, while the servers are.
   let polling = false;
   async function poll() {
-    if (polling || document.hidden || tab !== 'agents' || (stack.length && !stack.includes('session'))) return;
+    const page = stack[stack.length - 1] || '';
+    const servers = page === 'servers' || page === 'server';
+    const agentsTab = tab === 'agents' && (!stack.length || stack.includes('session'));
+    if (polling || document.hidden || !(servers || agentsTab)) return;
     polling = true;
     let changed = false;
-    await Promise.all(serversOf(load()).filter((s) => s.watch && s.agents?.length).map(async (server) => {
-      let agents = [];
+    await Promise.all(serversOf(load()).filter((s) => servers || (s.watch && s.agents?.length)).map(async (server) => {
+      let agents = [], now = 'gone';
       try {
-        const sent = await call(server.address, 'waiting', { watch: server.watch });
-        if (sent.status === 403) { const now = serverOf(server.id); if (now && now.watch === server.watch) { delete now.watch; delete now.notify; delete now.off; keep(now); changed = true; } }
-        else if (sent.ok) {
-          agents = sent.answer.agents || [];
-          if (sent.answer.active) { // an older server says nothing about sessions
-            const list = sent.answer.active.map((x) => ({ agent: String(x.agent), until: Date.now() + Number(x.seconds) * 1000, total: Number(x.total) }));
-            const names = (l) => JSON.stringify(l.map((x) => [x.agent, x.total]));
-            if (names(list) !== names(active[server.id] || [])) changed = true;
-            active[server.id] = list;
+        if (!server.watch) { // it can only say that it answers and is on; a server that is off looks like one that is not there
+          const hello = await call(server.address, 'hello');
+          if (hello.ok && hello.answer.id === server.id) now = 'on';
+        } else {
+          const sent = await call(server.address, 'waiting', { watch: server.watch }, true);
+          if (sent.status === 403) { const kept = serverOf(server.id); if (kept && kept.watch === server.watch) { delete kept.watch; delete kept.notify; delete kept.off; keep(kept); changed = true; } }
+          else if (sent.ok && sent.answer.off) { now = 'off'; if (active[server.id]?.length) { active[server.id] = []; changed = true; } }
+          else if (sent.ok) {
+            now = 'on';
+            agents = sent.answer.agents || [];
+            if (sent.answer.active) { // an older server says nothing about sessions
+              const list = sent.answer.active.map((x) => ({ agent: String(x.agent), until: Date.now() + Number(x.seconds) * 1000, total: Number(x.total), ...(x.asks ? { asks: { minutes: Number(x.asks.minutes), reason: String(x.asks.reason) } } : {}) }));
+              const names = (l) => JSON.stringify(l.map((x) => [x.agent, x.total]));
+              if (names(list) !== names(active[server.id] || [])) changed = true;
+              active[server.id] = list;
+            }
           }
         }
       } catch { /* not reached: nobody can be authorized there now either */ }
+      if (state[server.id] !== now) { state[server.id] = now; changed = true; }
       if (JSON.stringify(waiting[server.id] || []) !== JSON.stringify(agents)) { waiting[server.id] = agents; changed = true; }
     }));
     polling = false;
     if (changed && !document.querySelector('.swipe.open, .swipe.dragging')) paint();
+    tick();
   }
 
   // The codes of the desktop: AMS1 adds a server, AMP1 adds the key of this phone to it, AMG1 adds one of its agents. Each says the server's id, name and address.
@@ -385,10 +421,11 @@
   const failed = (title, text) => ask(title, text, { tone: 'bad' });
 
   // Calls the server. Nothing of this page's storage and no cookie goes with it.
-  async function call(address, path, body) {
+  // plain: a body the browser sends without asking first (no preflight), so that a server that is off can answer a phone it knows and stay silent to everybody else
+  async function call(address, path, body, plain) {
     const response = await fetch(address + '/emergency-access/' + path, {
       method: body ? 'POST' : 'GET', cache: 'no-store', credentials: 'omit', redirect: 'error', referrerPolicy: 'no-referrer', signal: AbortSignal.timeout(20000),
-      ...(body ? { headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {}),
+      ...(body ? { headers: { 'Content-Type': plain ? 'text/plain' : 'application/json' }, body: JSON.stringify(body) } : {}),
     });
     return { ok: response.ok, status: response.status, answer: await response.json() };
   }
@@ -642,6 +679,8 @@
   $('create-key').addEventListener('click', run(createKey));
   $('notify').addEventListener('change', run(notifications));
   $('kill').addEventListener('click', run(kill));
+  $('allow').addEventListener('click', run(async () => { const s = session && sessionOf(session.id, session.agent); if (s?.asks) await extend(s.asks.minutes); }));
+  $('not-now').addEventListener('click', run(notNow));
   $('extend').addEventListener('click', () => { $('extend-message').hidden = true; push('extend'); });
   $('periods').replaceChildren(...PERIODS.map(([minutes, label]) => { const b = textNode('button', 'row', label); b.type = 'button'; b.addEventListener('click', run(() => extend(minutes))); return b; }));
   // a tap on the notification of a session: the open app is told, a closed one is opened with it in its address

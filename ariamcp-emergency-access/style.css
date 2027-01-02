@@ -152,3 +152,12 @@ label.row { cursor: pointer; }
 #kill { margin-top: 40px; }
 button.plain { display: block; width: 100%; min-height: 50px; margin-top: 10px; border-radius: 12px; font-weight: 600; background: var(--card); }
 .oneui button.plain { border-radius: 26px; min-height: 52px; }
+/* a request of an agent for more time, on the screen of its session */
+.ask { background: var(--card); border-radius: 22px; padding: 18px 16px; margin-top: 24px; text-align: center; }
+.ask strong { font-size: 17px; }
+.ask p { color: var(--muted); margin: 6px 0 4px; overflow-wrap: anywhere; }
+/* the state of a server: answers and on, answers and off, not reached */
+.dot { flex: none; width: 10px; height: 10px; border-radius: 50%; background: #8e8e93; }
+.dot.on { background: #34c759; }
+.dot.off { background: #ff453a; }
+.row .dot + .name { margin-left: 2px; }
