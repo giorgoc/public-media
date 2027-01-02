@@ -150,3 +150,5 @@ label.row { cursor: pointer; }
 .note.session-note, .oneui .note.session-note { text-align: center; margin: 2px 16px 0; }
 #session-message { text-align: center; }
 #kill { margin-top: 40px; }
+button.plain { display: block; width: 100%; min-height: 50px; margin-top: 10px; border-radius: 12px; font-weight: 600; background: var(--card); }
+.oneui button.plain { border-radius: 26px; min-height: 52px; }

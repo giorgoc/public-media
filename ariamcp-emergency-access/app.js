@@ -12,7 +12,7 @@
   const unb64 = (text) => Uint8Array.from(atob(text.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
   const random = (n) => crypto.getRandomValues(new Uint8Array(n));
   const STORE = 'ariamcp-nuke'; // the name before the rename: kept, so that the phone keeps its key and its servers
-  const APP_VERSION = '1.15'; // version.json holds the same number: raise both, and the cache name in sw.js, with every change
+  const APP_VERSION = '1.16'; // version.json holds the same number: raise both, and the cache name in sw.js, with every change
   const RELEASES = 'https://raw.githubusercontent.com/giorgoc/public-media/main/';
   const load = () => { try { return JSON.parse(localStorage.getItem(STORE)) || {}; } catch { return {}; } };
   const save = (value) => localStorage.setItem(STORE, JSON.stringify(value));
@@ -24,7 +24,9 @@
   let tab = 'agents', stack = [], opened = '';
   const waiting = {}; // by server id: the agents that wait for an approval, as the server last said
   const active = {}; // by server id: the open sessions of the agents of this phone: { agent, until (ms), total (s) }
-  let session = null, closing = false; // the session whose screen is open: { id, agent }
+  let session = null; // the session whose screen is open: { id, agent }
+  let wanted = null; // the session that a tap on a notification asks for, until the server has told of it: { id, agent, until }
+  const PERIODS = [[5, '5 minutes'], [10, '10 minutes'], [15, '15 minutes'], [30, '30 minutes'], [60, '1 hour']]; // those of the desktop
   const sessionOf = (id, agent) => (active[id] || []).find((x) => sameText(x.agent, agent) && x.until > Date.now());
   const sameText = (a, b) => a.toLowerCase() === b.toLowerCase();
   const serverOf = (id) => serversOf(load()).find((s) => s.id === id);
@@ -40,7 +42,7 @@
     const data = load();
     const page = stack[stack.length - 1] || '';
     for (const name of ['agents', 'settings', 'about']) $('view-' + name).hidden = !!page || tab !== name;
-    for (const name of ['name', 'key', 'servers', 'server', 'session']) $('view-' + name).hidden = page !== name;
+    for (const name of ['name', 'key', 'servers', 'server', 'session', 'extend']) $('view-' + name).hidden = page !== name;
     for (const b of document.querySelectorAll('nav button')) b.toggleAttribute('aria-current', false), b.dataset.tab === tab && b.setAttribute('aria-current', 'page');
     const all = serversOf(data).sort((a, b) => a.name.localeCompare(b.name));
 
@@ -55,7 +57,7 @@
         row.append(textNode('span', 'badge', 'Connected'));
         row.setAttribute('role', 'button');
         row.tabIndex = 0;
-        const open = () => { session = { id: server.id, agent }; closing = false; $('session-message').hidden = true; push('session'); tick(); };
+        const open = () => openSession(server.id, agent);
         row.addEventListener('click', open);
         row.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
       } else if (!server.watch || server.off || (waiting[server.id] || []).some((x) => sameText(x, agent))) {
@@ -237,8 +239,51 @@
     finally { box.disabled = false; paint(); }
   }
 
-  // The screen of an open session: what is left of it, and the Kill Switch.
-  function leaveSession() { if (!closing && stack[stack.length - 1] === 'session') { closing = true; history.back(); } }
+  // The screen of an open session: what is left of it, the Kill Switch and Extend Access.
+  function openSession(id, agent) { session = { id, agent }; $('session-message').hidden = true; push('session'); tick(); }
+  // leaves the session screen and what was opened over it
+  function leaveSession() {
+    const at = stack.indexOf('session');
+    if (at < 0) return;
+    const n = stack.length - at;
+    stack = stack.slice(0, at);
+    history.go(-n);
+    paint();
+  }
+  // a tap on the notification of a session: its screen opens as soon as the server has told of it
+  function openWanted() {
+    if (!wanted) return;
+    if (Date.now() > wanted.until) { wanted = null; return; }
+    const server = serverOf(wanted.id), agent = (server?.agents || []).find((x) => sameText(x, wanted.agent));
+    if (!agent || !sessionOf(server.id, agent)) return;
+    wanted = null;
+    if (stack.indexOf('session') >= 0 && session && session.id === server.id && sameText(session.agent, agent)) return;
+    if (stack.length) { const n = stack.length; stack = []; history.go(-n); }
+    tab = 'agents';
+    setTimeout(() => openSession(server.id, agent), 50); // after the screens that were open are gone
+  }
+  function want(id, agent) { if (id && agent) { wanted = { id, agent, until: Date.now() + 15000 }; tab = 'agents'; poll(); openWanted(); } }
+  // Extend Access: a signature of this phone over the period; the server adds it to what is left.
+  let extending = false;
+  async function extend(minutes) {
+    const current = session, server = current && serverOf(current.id), note = $('extend-message');
+    if (!server || extending) return;
+    const fail = (text) => { note.textContent = text; note.hidden = false; };
+    note.hidden = true;
+    extending = true;
+    try {
+      const token = await signClaim({ s: server.id, a: current.agent, p: 'extend', k: String(minutes) });
+      let sent;
+      try { sent = await call(server.address, 'extend', { token }); }
+      catch { fail(`${server.name} could not be reached.`); return; }
+      if (sent.status === 404) { fail(`Emergency Access is off on ${server.name}, or its AriaMCP is older.`); return; }
+      if (!sent.ok || sent.answer.ok !== true) { fail(`Not extended: ${String(sent.answer.error || sent.status)}.`); return; }
+      active[server.id] = [...(active[server.id] || []).filter((x) => !sameText(x.agent, current.agent)), { agent: current.agent, until: Date.now() + Number(sent.answer.seconds) * 1000, total: Number(sent.answer.total) }];
+      if (stack[stack.length - 1] === 'extend') history.back();
+    } catch (error) {
+      fail(sayError(error));
+    } finally { extending = false; tick(); }
+  }
   function tick() {
     let ended = false;
     for (const [id, list] of Object.entries(active)) {
@@ -246,11 +291,13 @@
       if (left.length !== list.length) { active[id] = left; ended = true; }
     }
     if (ended && !document.querySelector('.swipe.open, .swipe.dragging')) paint();
-    if (stack[stack.length - 1] !== 'session' || !session) return;
+    openWanted();
+    if (!stack.includes('session') || !session) return;
     const s = sessionOf(session.id, session.agent);
     if (!s) { leaveSession(); return; }
     const seconds = Math.ceil((s.until - Date.now()) / 1000);
-    const clock = (n) => `${String(Math.floor(n / 60)).padStart(2, '0')}:${String(n % 60).padStart(2, '0')}`;
+    const two = (n) => String(n).padStart(2, '0');
+    const clock = (n) => (n >= 3600 ? `${Math.floor(n / 3600)}:${two(Math.floor(n / 60) % 60)}:${two(n % 60)}` : `${two(Math.floor(n / 60))}:${two(n % 60)}`);
     $('session-agent').textContent = s.agent;
     $('session-server').textContent = serverOf(session.id)?.name || '';
     $('ring-time').textContent = clock(seconds);
@@ -281,7 +328,7 @@
   // Asks every server that knows this phone whether an agent waits; only while My Agents is on the screen.
   let polling = false;
   async function poll() {
-    if (polling || document.hidden || tab !== 'agents' || (stack.length && stack[stack.length - 1] !== 'session')) return;
+    if (polling || document.hidden || tab !== 'agents' || (stack.length && !stack.includes('session'))) return;
     polling = true;
     let changed = false;
     await Promise.all(serversOf(load()).filter((s) => s.watch && s.agents?.length).map(async (server) => {
@@ -293,7 +340,7 @@
           agents = sent.answer.agents || [];
           if (sent.answer.active) { // an older server says nothing about sessions
             const list = sent.answer.active.map((x) => ({ agent: String(x.agent), until: Date.now() + Number(x.seconds) * 1000, total: Number(x.total) }));
-            const names = (l) => JSON.stringify(l.map((x) => x.agent));
+            const names = (l) => JSON.stringify(l.map((x) => [x.agent, x.total]));
             if (names(list) !== names(active[server.id] || [])) changed = true;
             active[server.id] = list;
           }
@@ -595,6 +642,10 @@
   $('create-key').addEventListener('click', run(createKey));
   $('notify').addEventListener('change', run(notifications));
   $('kill').addEventListener('click', run(kill));
+  $('extend').addEventListener('click', () => { $('extend-message').hidden = true; push('extend'); });
+  $('periods').replaceChildren(...PERIODS.map(([minutes, label]) => { const b = textNode('button', 'row', label); b.type = 'button'; b.addEventListener('click', run(() => extend(minutes))); return b; }));
+  // a tap on the notification of a session: the open app is told, a closed one is opened with it in its address
+  navigator.serviceWorker?.addEventListener?.('message', (e) => want(e.data?.server, e.data?.agent));
   setInterval(tick, 500);
   $('remove-server').addEventListener('click', removeServer);
   for (const b of document.querySelectorAll('[data-page]')) b.addEventListener('click', () => push(b.dataset.page));
@@ -621,7 +672,9 @@
   }
   $('phone-name').value = load().name || '';
   if (!$('phone-name').value) device().then(({ name }) => { if (!$('phone-name').value) { $('phone-name').value = name.slice(0, 40); rename(); } });
-  history.replaceState(null, '');
+  const asked = /^#session=([^:]*):(.*)$/.exec(location.hash);
+  history.replaceState(null, '', location.pathname + location.search);
+  if (asked) want(decodeURIComponent(asked[1]), decodeURIComponent(asked[2]));
   if (!window.PublicKeyCredential) say('This browser cannot make a key. Open the page in Safari or Chrome.');
   navigator.serviceWorker?.register('sw.js').catch(() => {});
   navigator.storage?.persist?.().catch(() => {});
