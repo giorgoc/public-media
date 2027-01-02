@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.255/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21932714,
-      "sha256": "9da552944ff00191e45c79fca388856a178f6282cdda3db8ce13e8684bc55460",
+      "file": "releases/0.3.256/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21933318,
+      "sha256": "9637f19d8cd84578ffd7f2231de8943498d7296179f85c0113286df56ea09f79",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,30 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.255/AriaMCP-Setup.exe",
-      "sizeBytes": 16604785,
-      "sha256": "17ad1c5e9bbeeaef19ae02b597dab77776b925cb2aa2c9185f636a9f1ae768f0"
+      "file": "releases/0.3.256/AriaMCP-Setup.exe",
+      "sizeBytes": 16609887,
+      "sha256": "28eff20334e3d274934a5deafe78ebc7934155f324efab9d1ef715321140982e"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.255/AriaMCP-Portable.zip",
-      "sizeBytes": 21133710,
-      "sha256": "cd5be36c710369cec281323ff252b51a2866414cdcdf2c912abdce58682f7b46"
+      "file": "releases/0.3.256/AriaMCP-Portable.zip",
+      "sizeBytes": 20731086,
+      "sha256": "5bf6e687e1b637f8c8c7a89b930fe1ebf0cc79dcc8aa515170b9ed6106041c4e"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.255",
+      "released": "2027-01-01",
+      "notes": [
+        {
+          "title": "Emergency Access: the phone Servers screen has a + that adds a server; Register Key to Server is now Add Key to Server."
+        }
+      ]
+    },
     {
       "version": "0.3.254",
       "released": "2027-01-01",
@@ -199,31 +208,25 @@
           "title": "Groundwork for locking the data folder (not switched on)"
         }
       ]
-    },
-    {
-      "version": "0.3.234",
-      "released": "2026-12-29",
-      "notes": [
-        {
-          "title": "The Time Limit field of a tool is a narrow number field"
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Emergency Access: the phone Servers screen has a + that adds a server; Register Key to Server is now Add Key to Server."
+      "title": "Emergency Access on the phone: Connected with the time left and a Kill Switch, Notifications switch, Register Device Key inside the server, titled Settings."
+    },
+    {
+      "title": "Add Agent shows the agents as in the list, with a search."
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2027-01-01T22:39:47Z",
+  "publishedAt": "2027-01-02T06:56:59Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "0349c3880636d77ff151b99a193b87132397eed77ccd58d699f306f2cdd573e9",
-    "count": 237
+    "sha256": "3a896eea98aa34c29b4b7a3892ff9870c5278ee12af4d3e3fdaee339e626b98a",
+    "count": 238
   },
-  "releaseSequence": 237,
-  "released": "2027-01-01",
+  "releaseSequence": 238,
+  "released": "2027-01-02",
   "schemaVersion": 1,
-  "version": "0.3.255"
+  "version": "0.3.256"
 }

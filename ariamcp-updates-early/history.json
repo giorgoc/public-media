@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.256",
+      "released": "2027-01-02",
+      "notes": [
+        {
+          "title": "Emergency Access on the phone: Connected with the time left and a Kill Switch, Notifications switch, Register Device Key inside the server, titled Settings."
+        },
+        {
+          "title": "Add Agent shows the agents as in the list, with a search."
+        }
+      ]
+    },
+    {
       "version": "0.3.255",
       "released": "2027-01-01",
       "notes": [
