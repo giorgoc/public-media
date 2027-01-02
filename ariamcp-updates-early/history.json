@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.3.259",
+      "released": "2027-01-02",
+      "notes": [
+        {
+          "title": "Phone app: App Security locks the app with fingerprint or Face ID"
+        },
+        {
+          "title": "Phone app: one Notifications switch for all servers; Settings is one list"
+        }
+      ]
+    },
+    {
       "version": "0.3.258",
       "released": "2027-01-02",
       "notes": [

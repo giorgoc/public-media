@@ -4,9 +4,9 @@
       "type": "update",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.258/ariamcp-windows-amd64.pkg",
-      "sizeBytes": 21972009,
-      "sha256": "d1c4091c6187fde88107ce492a302ae61792dd3322fa585cdf9e087667e42f14",
+      "file": "releases/0.3.259/ariamcp-windows-amd64.pkg",
+      "sizeBytes": 21972010,
+      "sha256": "cdee8e5356d7b41efffe0a1a5ddd32ad71ac0f96e24e371861adf6ef702ca7b0",
       "encrypted": true,
       "encryptionAlgorithm": "AES-256-GCM"
     },
@@ -14,21 +14,39 @@
       "type": "installer",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.258/AriaMCP-Setup.exe",
-      "sizeBytes": 16621536,
-      "sha256": "94ba7183439fa425b9f5656ec37484e75db13f1a6cac4145244f97bc7b747591"
+      "file": "releases/0.3.259/AriaMCP-Setup.exe",
+      "sizeBytes": 16623754,
+      "sha256": "2c806229b279affd0e07ce1320388e623dea72f41a6193e139879b1422d7a367"
     },
     {
       "type": "portable",
       "platform": "windows",
       "architecture": "amd64",
-      "file": "releases/0.3.258/AriaMCP-Portable.zip",
-      "sizeBytes": 21156177,
-      "sha256": "39807dbe5f3ad80936ad570cf8d6836d0d5a4c578e178e4fe515e5c5a205b511"
+      "file": "releases/0.3.259/AriaMCP-Portable.zip",
+      "sizeBytes": 21156176,
+      "sha256": "e7ec440e917acaf48a4e8fb03462a776f754359cd3fbcd89ac06128749404deb"
     }
   ],
   "channel": "stable",
   "history": [
+    {
+      "version": "0.3.258",
+      "released": "2027-01-02",
+      "notes": [
+        {
+          "title": "Agents can read the Emergency Access time left and ask for more; you allow it on the phone"
+        },
+        {
+          "title": "The phone shows whether each server is on, off or unreachable"
+        },
+        {
+          "title": "Dates are dd/mm/yyyy hh:mm; smaller Emergency Access controls with a countdown ring; QR codes renew themselves"
+        },
+        {
+          "title": "Audit Trail: search is in Customize; new tooltips on the top bar"
+        }
+      ]
+    },
     {
       "version": "0.3.257",
       "released": "2027-01-02",
@@ -205,40 +223,25 @@
           "title": "No second approval for Admin Runner tools, two runner cards in Settings \u003e Service, Execution column and filter in My Apps."
         }
       ]
-    },
-    {
-      "version": "0.3.237",
-      "released": "2026-12-29",
-      "notes": [
-        {
-          "title": "Admin Runner service, two runner cards in Settings \u003e Service, Review suggests the runner and the decision."
-        }
-      ]
     }
   ],
   "notes": [
     {
-      "title": "Agents can read the Emergency Access time left and ask for more; you allow it on the phone"
+      "title": "Phone app: App Security locks the app with fingerprint or Face ID"
     },
     {
-      "title": "The phone shows whether each server is on, off or unreachable"
-    },
-    {
-      "title": "Dates are dd/mm/yyyy hh:mm; smaller Emergency Access controls with a countdown ring; QR codes renew themselves"
-    },
-    {
-      "title": "Audit Trail: search is in Customize; new tooltips on the top bar"
+      "title": "Phone app: one Notifications switch for all servers; Settings is one list"
     }
   ],
   "product": "AriaMCP",
-  "publishedAt": "2027-01-02T10:53:57Z",
+  "publishedAt": "2027-01-02T11:34:01Z",
   "releaseHistory": {
     "file": "history.json",
-    "sha256": "d70c81bffb1e9b9c5e7b3c01243250b18fc20742da147c66d069403c470f1a74",
-    "count": 240
+    "sha256": "77cc231915d40f64e60ded90c1bf2e05a99e9883861706078cf2a8cc6ef8170f",
+    "count": 241
   },
-  "releaseSequence": 240,
+  "releaseSequence": 241,
   "released": "2027-01-02",
   "schemaVersion": 1,
-  "version": "0.3.258"
+  "version": "0.3.259"
 }
